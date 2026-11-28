@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:15:35.385087+00:00",
+  "generated_at": "2026-11-28T21:20:28.378594+00:00",
   "form": {
     "gws": [
       7,
@@ -1326,30 +1326,6 @@
       ]
     },
     {
-      "entry_id": 1966921,
-      "team_name": "FalamBottleKagaj",
-      "manager": "Rijan Bajagain",
-      "starters": [
-        "Trafford",
-        "De Cuyper",
-        "Vuskovic",
-        "Muharemovi\u0107",
-        "Silva",
-        "Palmer",
-        "Rogers",
-        "Mbeumo",
-        "Gro\u00df",
-        "Manzambi",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Dubravka",
-        "Haaland",
-        "Barry",
-        "Konsa"
-      ]
-    },
-    {
       "entry_id": 4048482,
       "team_name": "Bhaire FC",
       "manager": "Saujan Acharya",
@@ -1371,6 +1347,30 @@
         "Belloumi",
         "Egan",
         "Hall"
+      ]
+    },
+    {
+      "entry_id": 1966921,
+      "team_name": "FalamBottleKagaj",
+      "manager": "Rijan Bajagain",
+      "starters": [
+        "Trafford",
+        "De Cuyper",
+        "Vuskovic",
+        "Muharemovi\u0107",
+        "Silva",
+        "Palmer",
+        "Rogers",
+        "Mbeumo",
+        "Gro\u00df",
+        "Manzambi",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Dubravka",
+        "Haaland",
+        "Barry",
+        "Konsa"
       ]
     },
     {
@@ -1779,20 +1779,20 @@
         "points": 4
       },
       {
-        "entry_id": 1966921,
-        "team_name": "FalamBottleKagaj",
-        "manager": "Rijan Bajagain",
-        "element_id": 427,
-        "player_name": "Mbeumo",
-        "points": 1
-      },
-      {
         "entry_id": 4048482,
         "team_name": "Bhaire FC",
         "manager": "Saujan Acharya",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0
+      },
+      {
+        "entry_id": 1966921,
+        "team_name": "FalamBottleKagaj",
+        "manager": "Rijan Bajagain",
+        "element_id": 427,
+        "player_name": "Mbeumo",
+        "points": 1
       },
       {
         "entry_id": 5917809,
