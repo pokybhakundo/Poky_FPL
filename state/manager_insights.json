@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:10:26.030721+00:00",
+  "generated_at": "2026-11-29T21:15:28.140552+00:00",
   "form": {
     "gws": [
       7,
@@ -513,17 +513,6 @@
       ]
     },
     {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 9
-        }
-      ]
-    },
-    {
       "entry_id": 1548786,
       "team_name": "ThunderYeti",
       "manager": "Samir Gyawali",
@@ -539,6 +528,17 @@
         {
           "name": "wildcard",
           "gw": 6
+        }
+      ]
+    },
+    {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 9
         }
       ]
     },
@@ -1086,30 +1086,6 @@
       ]
     },
     {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "starters": [
-        "Kinsky",
-        "Van Hecke",
-        "De Cuyper",
-        "Hill",
-        "Vuskovic",
-        "Rogers",
-        "Gro\u00df",
-        "Tavernier",
-        "Belloumi",
-        "Palmer",
-        "Isak"
-      ],
-      "bench": [
-        "Raya",
-        "N.Jackson",
-        "Barry",
-        "Diop"
-      ]
-    },
-    {
       "entry_id": 1548786,
       "team_name": "ThunderYeti",
       "manager": "Samir Gyawali",
@@ -1131,6 +1107,30 @@
         "Kostoulas",
         "Davis",
         "Thomas"
+      ]
+    },
+    {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "starters": [
+        "Kinsky",
+        "Van Hecke",
+        "De Cuyper",
+        "Hill",
+        "Vuskovic",
+        "Rogers",
+        "Gro\u00df",
+        "Tavernier",
+        "Belloumi",
+        "Palmer",
+        "Isak"
+      ],
+      "bench": [
+        "Raya",
+        "N.Jackson",
+        "Barry",
+        "Diop"
       ]
     },
     {
@@ -1699,20 +1699,20 @@
         "points": 7
       },
       {
-        "entry_id": 1913463,
-        "team_name": "nkzzz_21",
-        "manager": "Nischal Koirala",
-        "element_id": 379,
-        "player_name": "Isak",
-        "points": 2
-      },
-      {
         "entry_id": 1548786,
         "team_name": "ThunderYeti",
         "manager": "Samir Gyawali",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 9
+      },
+      {
+        "entry_id": 1913463,
+        "team_name": "nkzzz_21",
+        "manager": "Nischal Koirala",
+        "element_id": 379,
+        "player_name": "Isak",
+        "points": 2
       },
       {
         "entry_id": 4122498,
