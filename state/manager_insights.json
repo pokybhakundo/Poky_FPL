@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:15:20.918607+00:00",
+  "generated_at": "2026-11-29T13:20:23.338240+00:00",
   "form": {
     "gws": [
       7,
@@ -343,6 +343,17 @@
       ]
     },
     {
+      "entry_id": 2310055,
+      "team_name": "NetSix&Chill FC",
+      "manager": "Sabin Shrestha",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        }
+      ]
+    },
+    {
       "entry_id": 3309536,
       "team_name": "Everest Eleven",
       "manager": "Anil Ghimire",
@@ -354,17 +365,6 @@
         {
           "name": "wildcard",
           "gw": 9
-        }
-      ]
-    },
-    {
-      "entry_id": 2310055,
-      "team_name": "NetSix&Chill FC",
-      "manager": "Sabin Shrestha",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
         }
       ]
     },
@@ -506,6 +506,17 @@
       ]
     },
     {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 9
+        }
+      ]
+    },
+    {
       "entry_id": 228817,
       "team_name": "4toothee1",
       "manager": "shakti karki",
@@ -517,17 +528,6 @@
         {
           "name": "3xc",
           "gw": 7
-        }
-      ]
-    },
-    {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 9
         }
       ]
     },
@@ -822,30 +822,6 @@
       ]
     },
     {
-      "entry_id": 3309536,
-      "team_name": "Everest Eleven",
-      "manager": "Anil Ghimire",
-      "starters": [
-        "Kinsky",
-        "Van Hecke",
-        "Silva",
-        "De Cuyper",
-        "Manzambi",
-        "Tavernier",
-        "Rogers",
-        "Gro\u00df",
-        "Haaland",
-        "N.Jackson",
-        "Evanilson"
-      ],
-      "bench": [
-        "Raya",
-        "McGinn",
-        "Gabriel",
-        "Konsa"
-      ]
-    },
-    {
       "entry_id": 2310055,
       "team_name": "NetSix&Chill FC",
       "manager": "Sabin Shrestha",
@@ -867,6 +843,30 @@
         "Ajer",
         "van Ewijk",
         "Barnes"
+      ]
+    },
+    {
+      "entry_id": 3309536,
+      "team_name": "Everest Eleven",
+      "manager": "Anil Ghimire",
+      "starters": [
+        "Kinsky",
+        "Van Hecke",
+        "Silva",
+        "De Cuyper",
+        "Manzambi",
+        "Tavernier",
+        "Rogers",
+        "Gro\u00df",
+        "Haaland",
+        "N.Jackson",
+        "Evanilson"
+      ],
+      "bench": [
+        "Raya",
+        "McGinn",
+        "Gabriel",
+        "Konsa"
       ]
     },
     {
@@ -1062,30 +1062,6 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
-      "starters": [
-        "Kinsky",
-        "Muharemovi\u0107",
-        "De Cuyper",
-        "Van Hecke",
-        "Tavernier",
-        "Rogers",
-        "B.Fernandes",
-        "Gro\u00df",
-        "Evanilson",
-        "Haaland",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Dubravka",
-        "Calafiori",
-        "Schade",
-        "Egan"
-      ]
-    },
-    {
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
@@ -1107,6 +1083,30 @@
         "N.Jackson",
         "Barry",
         "Diop"
+      ]
+    },
+    {
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
+      "starters": [
+        "Kinsky",
+        "Muharemovi\u0107",
+        "De Cuyper",
+        "Van Hecke",
+        "Tavernier",
+        "Rogers",
+        "B.Fernandes",
+        "Gro\u00df",
+        "Evanilson",
+        "Haaland",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Dubravka",
+        "Calafiori",
+        "Schade",
+        "Egan"
       ]
     },
     {
@@ -1518,30 +1518,6 @@
       ]
     },
     {
-      "entry_id": 558137,
-      "team_name": "Morethrillesschill11",
-      "manager": "Rajiv Bhandari",
-      "starters": [
-        "Kinsky",
-        "De Cuyper",
-        "Van de Ven",
-        "Wan-Bissaka",
-        "Rayan",
-        "Kudus",
-        "Palmer",
-        "Cherki",
-        "Belloumi",
-        "N.Jackson",
-        "Haaland"
-      ],
-      "bench": [
-        "Leno",
-        "Jo\u00e3o Pedro",
-        "Hume",
-        "N.Williams"
-      ]
-    },
-    {
       "entry_id": 2435657,
       "team_name": "HawaHawai",
       "manager": "Rajendra Shrestha",
@@ -1563,6 +1539,30 @@
         "van Ewijk",
         "Hughes",
         "Diop"
+      ]
+    },
+    {
+      "entry_id": 558137,
+      "team_name": "Morethrillesschill11",
+      "manager": "Rajiv Bhandari",
+      "starters": [
+        "Kinsky",
+        "De Cuyper",
+        "Van de Ven",
+        "Wan-Bissaka",
+        "Rayan",
+        "Kudus",
+        "Palmer",
+        "Cherki",
+        "Belloumi",
+        "N.Jackson",
+        "Haaland"
+      ],
+      "bench": [
+        "Leno",
+        "Jo\u00e3o Pedro",
+        "Hume",
+        "N.Williams"
       ]
     },
     {
@@ -1611,17 +1611,17 @@
         "points": 2
       },
       {
-        "entry_id": 3309536,
-        "team_name": "Everest Eleven",
-        "manager": "Anil Ghimire",
+        "entry_id": 2310055,
+        "team_name": "NetSix&Chill FC",
+        "manager": "Sabin Shrestha",
         "element_id": 166,
         "player_name": "N.Jackson",
         "points": 2
       },
       {
-        "entry_id": 2310055,
-        "team_name": "NetSix&Chill FC",
-        "manager": "Sabin Shrestha",
+        "entry_id": 3309536,
+        "team_name": "Everest Eleven",
+        "manager": "Anil Ghimire",
         "element_id": 166,
         "player_name": "N.Jackson",
         "points": 2
@@ -1691,6 +1691,14 @@
         "points": 0
       },
       {
+        "entry_id": 1913463,
+        "team_name": "nkzzz_21",
+        "manager": "Nischal Koirala",
+        "element_id": 379,
+        "player_name": "Isak",
+        "points": 2
+      },
+      {
         "entry_id": 228817,
         "team_name": "4toothee1",
         "manager": "shakti karki",
@@ -1699,20 +1707,12 @@
         "points": 2
       },
       {
-        "entry_id": 1913463,
-        "team_name": "nkzzz_21",
-        "manager": "Nischal Koirala",
-        "element_id": 379,
-        "player_name": "Isak",
-        "points": 1
-      },
-      {
         "entry_id": 254926,
         "team_name": "Vrum Vrummmmmm",
         "manager": "Mahesh Acharya",
         "element_id": 379,
         "player_name": "Isak",
-        "points": 1
+        "points": 2
       },
       {
         "entry_id": 1595343,
@@ -1832,7 +1832,7 @@
         "manager": "MESSI GOAT",
         "element_id": 379,
         "player_name": "Isak",
-        "points": 1
+        "points": 2
       },
       {
         "entry_id": 165293,
@@ -1843,20 +1843,20 @@
         "points": 1
       },
       {
+        "entry_id": 2435657,
+        "team_name": "HawaHawai",
+        "manager": "Rajendra Shrestha",
+        "element_id": 379,
+        "player_name": "Isak",
+        "points": 2
+      },
+      {
         "entry_id": 558137,
         "team_name": "Morethrillesschill11",
         "manager": "Rajiv Bhandari",
         "element_id": 154,
         "player_name": "Palmer",
         "points": 2
-      },
-      {
-        "entry_id": 2435657,
-        "team_name": "HawaHawai",
-        "manager": "Rajendra Shrestha",
-        "element_id": 379,
-        "player_name": "Isak",
-        "points": 1
       },
       {
         "entry_id": 3479050,
@@ -1881,7 +1881,7 @@
       {
         "player_name": "Isak",
         "count": 4,
-        "points": 1
+        "points": 2
       },
       {
         "player_name": "Calvert-Lewin",
