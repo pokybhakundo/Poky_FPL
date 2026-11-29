@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:00:27.732429+00:00",
+  "generated_at": "2026-11-29T16:05:16.700645+00:00",
   "form": {
     "gws": [
       7,
@@ -426,25 +426,6 @@
       ]
     },
     {
-      "entry_id": 1664566,
-      "team_name": "BIR FC",
-      "manager": "Karna Karki",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 5
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
-        }
-      ]
-    },
-    {
       "entry_id": 464574,
       "team_name": "The Carrick Masters",
       "manager": "Mohan S Madai",
@@ -472,6 +453,25 @@
       "team_name": "Janta Tanna Chahncha",
       "manager": "Ankit Bhaukajee",
       "chips": [
+        {
+          "name": "wildcard",
+          "gw": 6
+        }
+      ]
+    },
+    {
+      "entry_id": 1664566,
+      "team_name": "BIR FC",
+      "manager": "Karna Karki",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 5
+        },
         {
           "name": "wildcard",
           "gw": 6
@@ -942,30 +942,6 @@
       ]
     },
     {
-      "entry_id": 1664566,
-      "team_name": "BIR FC",
-      "manager": "Karna Karki",
-      "starters": [
-        "Tzolakis",
-        "Muharemovi\u0107",
-        "De Cuyper",
-        "Van Hecke",
-        "Rogers",
-        "Tavernier",
-        "Gro\u00df",
-        "Palmer",
-        "Haaland",
-        "Evanilson",
-        "Calvert-Lewin"
-      ],
-      "bench": [
-        "Raya",
-        "Hall",
-        "Calafiori",
-        "Barnes"
-      ]
-    },
-    {
       "entry_id": 464574,
       "team_name": "The Carrick Masters",
       "manager": "Mohan S Madai",
@@ -1011,6 +987,30 @@
         "Calafiori",
         "Egan",
         "M.Sangar\u00e9"
+      ]
+    },
+    {
+      "entry_id": 1664566,
+      "team_name": "BIR FC",
+      "manager": "Karna Karki",
+      "starters": [
+        "Tzolakis",
+        "Muharemovi\u0107",
+        "De Cuyper",
+        "Van Hecke",
+        "Rogers",
+        "Tavernier",
+        "Gro\u00df",
+        "Palmer",
+        "Haaland",
+        "Evanilson",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Raya",
+        "Hall",
+        "Calafiori",
+        "Barnes"
       ]
     },
     {
@@ -1651,14 +1651,6 @@
         "points": 0
       },
       {
-        "entry_id": 1664566,
-        "team_name": "BIR FC",
-        "manager": "Karna Karki",
-        "element_id": 115,
-        "player_name": "De Cuyper",
-        "points": 2
-      },
-      {
         "entry_id": 464574,
         "team_name": "The Carrick Masters",
         "manager": "Mohan S Madai",
@@ -1673,6 +1665,14 @@
         "element_id": 68,
         "player_name": "Tavernier",
         "points": 10
+      },
+      {
+        "entry_id": 1664566,
+        "team_name": "BIR FC",
+        "manager": "Karna Karki",
+        "element_id": 115,
+        "player_name": "De Cuyper",
+        "points": 2
       },
       {
         "entry_id": 3769764,
@@ -1904,14 +1904,14 @@
         "points": 1
       },
       {
-        "player_name": "De Cuyper",
-        "count": 1,
-        "points": 2
-      },
-      {
         "player_name": "Tavernier",
         "count": 1,
         "points": 10
+      },
+      {
+        "player_name": "De Cuyper",
+        "count": 1,
+        "points": 2
       },
       {
         "player_name": "Evanilson",
