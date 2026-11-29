@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:30:24.661818+00:00",
+  "generated_at": "2026-11-29T16:35:17.205564+00:00",
   "form": {
     "gws": [
       7,
@@ -369,21 +369,6 @@
       ]
     },
     {
-      "entry_id": 75325,
-      "team_name": "CuledBarca",
-      "manager": "Kaushal Raj Ghimire",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 4
-        }
-      ]
-    },
-    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -403,6 +388,21 @@
         {
           "name": "freehit",
           "gw": 9
+        }
+      ]
+    },
+    {
+      "entry_id": 75325,
+      "team_name": "CuledBarca",
+      "manager": "Kaushal Raj Ghimire",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 4
         }
       ]
     },
@@ -870,30 +870,6 @@
       ]
     },
     {
-      "entry_id": 75325,
-      "team_name": "CuledBarca",
-      "manager": "Kaushal Raj Ghimire",
-      "starters": [
-        "Verbruggen",
-        "Hill",
-        "Muharemovi\u0107",
-        "De Cuyper",
-        "Van Hecke",
-        "Wirtz",
-        "Tavernier",
-        "Gomez",
-        "N.Jackson",
-        "Calvert-Lewin",
-        "Haaland"
-      ],
-      "bench": [
-        "Kinsky",
-        "Palmer",
-        "\u00d8degaard",
-        "Calafiori"
-      ]
-    },
-    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -918,6 +894,30 @@
       ]
     },
     {
+      "entry_id": 75325,
+      "team_name": "CuledBarca",
+      "manager": "Kaushal Raj Ghimire",
+      "starters": [
+        "Verbruggen",
+        "Hill",
+        "Muharemovi\u0107",
+        "De Cuyper",
+        "Van Hecke",
+        "Wirtz",
+        "Tavernier",
+        "Gomez",
+        "N.Jackson",
+        "Calvert-Lewin",
+        "Haaland"
+      ],
+      "bench": [
+        "Kinsky",
+        "Palmer",
+        "\u00d8degaard",
+        "Calafiori"
+      ]
+    },
+    {
       "entry_id": 1575639,
       "team_name": "SpecialOne",
       "manager": "Ganesh Sapkota",
@@ -939,6 +939,30 @@
         "Egan",
         "Thomas",
         "Jo\u00e3o Pedro"
+      ]
+    },
+    {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "starters": [
+        "Kinsky",
+        "Calafiori",
+        "Konsa",
+        "De Cuyper",
+        "Palmer",
+        "Rogers",
+        "Gro\u00df",
+        "Tavernier",
+        "Haaland",
+        "Evanilson",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Verbruggen",
+        "Mbeumo",
+        "Thomas",
+        "Maguire"
       ]
     },
     {
@@ -1011,30 +1035,6 @@
         "Hall",
         "Calafiori",
         "Barnes"
-      ]
-    },
-    {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "starters": [
-        "Kinsky",
-        "Calafiori",
-        "Konsa",
-        "De Cuyper",
-        "Palmer",
-        "Rogers",
-        "Gro\u00df",
-        "Tavernier",
-        "Haaland",
-        "Evanilson",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Verbruggen",
-        "Mbeumo",
-        "Thomas",
-        "Maguire"
       ]
     },
     {
@@ -1627,14 +1627,6 @@
         "points": 2
       },
       {
-        "entry_id": 75325,
-        "team_name": "CuledBarca",
-        "manager": "Kaushal Raj Ghimire",
-        "element_id": 346,
-        "player_name": "Calvert-Lewin",
-        "points": 7
-      },
-      {
         "entry_id": 1843084,
         "team_name": "Gura's Invincibles",
         "manager": "Prashant Guragai",
@@ -1643,12 +1635,28 @@
         "points": 2
       },
       {
+        "entry_id": 75325,
+        "team_name": "CuledBarca",
+        "manager": "Kaushal Raj Ghimire",
+        "element_id": 346,
+        "player_name": "Calvert-Lewin",
+        "points": 7
+      },
+      {
         "entry_id": 1575639,
         "team_name": "SpecialOne",
         "manager": "Ganesh Sapkota",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 0
+        "points": 1
+      },
+      {
+        "entry_id": 3769764,
+        "team_name": "XabiBaby",
+        "manager": "Rikesh Puri",
+        "element_id": 166,
+        "player_name": "N.Jackson",
+        "points": 2
       },
       {
         "entry_id": 464574,
@@ -1672,14 +1680,6 @@
         "manager": "Karna Karki",
         "element_id": 115,
         "player_name": "De Cuyper",
-        "points": 2
-      },
-      {
-        "entry_id": 3769764,
-        "team_name": "XabiBaby",
-        "manager": "Rikesh Puri",
-        "element_id": 166,
-        "player_name": "N.Jackson",
         "points": 2
       },
       {
@@ -1736,7 +1736,7 @@
         "manager": "Samir Gyawali",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 0
+        "points": 1
       },
       {
         "entry_id": 2253554,
@@ -1784,7 +1784,7 @@
         "manager": "Sanjeev Niroula",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 0
+        "points": 1
       },
       {
         "entry_id": 4048482,
@@ -1792,7 +1792,7 @@
         "manager": "Saujan Acharya",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 0
+        "points": 1
       },
       {
         "entry_id": 2546180,
@@ -1800,7 +1800,7 @@
         "manager": "Don theGod",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 0
+        "points": 1
       },
       {
         "entry_id": 1966921,
@@ -1824,7 +1824,7 @@
         "manager": "Aayush Jha",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 0
+        "points": 1
       },
       {
         "entry_id": 2798038,
@@ -1864,7 +1864,7 @@
         "manager": "Prasis Timilsena",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 0
+        "points": 1
       }
     ],
     "summary": [
@@ -1876,7 +1876,7 @@
       {
         "player_name": "Haaland",
         "count": 7,
-        "points": 0
+        "points": 1
       },
       {
         "player_name": "Isak",
