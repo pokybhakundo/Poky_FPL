@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:05:20.355357+00:00",
+  "generated_at": "2026-11-29T15:10:23.259294+00:00",
   "form": {
     "gws": [
       7,
@@ -384,6 +384,25 @@
       ]
     },
     {
+      "entry_id": 1575639,
+      "team_name": "SpecialOne",
+      "manager": "Ganesh Sapkota",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 6
+        }
+      ]
+    },
+    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -403,25 +422,6 @@
         {
           "name": "freehit",
           "gw": 9
-        }
-      ]
-    },
-    {
-      "entry_id": 1575639,
-      "team_name": "SpecialOne",
-      "manager": "Ganesh Sapkota",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
         }
       ]
     },
@@ -449,25 +449,6 @@
       ]
     },
     {
-      "entry_id": 36783,
-      "team_name": "Kids to Unc's FC",
-      "manager": "Bishal Neupane",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
-        }
-      ]
-    },
-    {
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
@@ -479,6 +460,25 @@
         {
           "name": "freehit",
           "gw": 5
+        },
+        {
+          "name": "wildcard",
+          "gw": 6
+        }
+      ]
+    },
+    {
+      "entry_id": 36783,
+      "team_name": "Kids to Unc's FC",
+      "manager": "Bishal Neupane",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
         },
         {
           "name": "wildcard",
@@ -894,30 +894,6 @@
       ]
     },
     {
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
-      "starters": [
-        "Kinsky",
-        "Calafiori",
-        "De Cuyper",
-        "Hall",
-        "Rogers",
-        "\u00d8degaard",
-        "Palmer",
-        "Manzambi",
-        "Haaland",
-        "Evanilson",
-        "Kostoulas"
-      ],
-      "bench": [
-        "Leno",
-        "Cherki",
-        "Konsa",
-        "Mykolenko"
-      ]
-    },
-    {
       "entry_id": 1575639,
       "team_name": "SpecialOne",
       "manager": "Ganesh Sapkota",
@@ -942,27 +918,27 @@
       ]
     },
     {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
       "starters": [
         "Kinsky",
         "Calafiori",
-        "Konsa",
         "De Cuyper",
-        "Palmer",
+        "Hall",
         "Rogers",
-        "Gro\u00df",
-        "Tavernier",
+        "\u00d8degaard",
+        "Palmer",
+        "Manzambi",
         "Haaland",
         "Evanilson",
-        "N.Jackson"
+        "Kostoulas"
       ],
       "bench": [
-        "Verbruggen",
-        "Mbeumo",
-        "Thomas",
-        "Maguire"
+        "Leno",
+        "Cherki",
+        "Konsa",
+        "Mykolenko"
       ]
     },
     {
@@ -990,27 +966,27 @@
       ]
     },
     {
-      "entry_id": 36783,
-      "team_name": "Kids to Unc's FC",
-      "manager": "Bishal Neupane",
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
       "starters": [
-        "Raya",
+        "Kinsky",
         "Calafiori",
+        "Konsa",
         "De Cuyper",
-        "Muharemovi\u0107",
-        "Gro\u00df",
         "Palmer",
         "Rogers",
-        "Manzambi",
+        "Gro\u00df",
+        "Tavernier",
         "Haaland",
-        "Isak",
-        "Calvert-Lewin"
+        "Evanilson",
+        "N.Jackson"
       ],
       "bench": [
-        "Kinsky",
-        "King",
-        "Egan",
-        "Thomas"
+        "Verbruggen",
+        "Mbeumo",
+        "Thomas",
+        "Maguire"
       ]
     },
     {
@@ -1035,6 +1011,30 @@
         "Hall",
         "Calafiori",
         "Barnes"
+      ]
+    },
+    {
+      "entry_id": 36783,
+      "team_name": "Kids to Unc's FC",
+      "manager": "Bishal Neupane",
+      "starters": [
+        "Raya",
+        "Calafiori",
+        "De Cuyper",
+        "Muharemovi\u0107",
+        "Gro\u00df",
+        "Palmer",
+        "Rogers",
+        "Manzambi",
+        "Haaland",
+        "Isak",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Kinsky",
+        "King",
+        "Egan",
+        "Thomas"
       ]
     },
     {
@@ -1635,14 +1635,6 @@
         "points": 7
       },
       {
-        "entry_id": 1843084,
-        "team_name": "Gura's Invincibles",
-        "manager": "Prashant Guragai",
-        "element_id": 154,
-        "player_name": "Palmer",
-        "points": 2
-      },
-      {
         "entry_id": 1575639,
         "team_name": "SpecialOne",
         "manager": "Ganesh Sapkota",
@@ -1651,11 +1643,11 @@
         "points": 0
       },
       {
-        "entry_id": 3769764,
-        "team_name": "XabiBaby",
-        "manager": "Rikesh Puri",
-        "element_id": 166,
-        "player_name": "N.Jackson",
+        "entry_id": 1843084,
+        "team_name": "Gura's Invincibles",
+        "manager": "Prashant Guragai",
+        "element_id": 154,
+        "player_name": "Palmer",
         "points": 2
       },
       {
@@ -1667,12 +1659,12 @@
         "points": 2
       },
       {
-        "entry_id": 36783,
-        "team_name": "Kids to Unc's FC",
-        "manager": "Bishal Neupane",
-        "element_id": 346,
-        "player_name": "Calvert-Lewin",
-        "points": 7
+        "entry_id": 3769764,
+        "team_name": "XabiBaby",
+        "manager": "Rikesh Puri",
+        "element_id": 166,
+        "player_name": "N.Jackson",
+        "points": 2
       },
       {
         "entry_id": 1664566,
@@ -1681,6 +1673,14 @@
         "element_id": 115,
         "player_name": "De Cuyper",
         "points": 1
+      },
+      {
+        "entry_id": 36783,
+        "team_name": "Kids to Unc's FC",
+        "manager": "Bishal Neupane",
+        "element_id": 346,
+        "player_name": "Calvert-Lewin",
+        "points": 7
       },
       {
         "entry_id": 1595343,
