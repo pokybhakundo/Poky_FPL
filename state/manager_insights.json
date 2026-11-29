@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:50:26.063831+00:00",
+  "generated_at": "2026-11-29T15:55:17.108911+00:00",
   "form": {
     "gws": [
       7,
@@ -445,6 +445,17 @@
       ]
     },
     {
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 6
+        }
+      ]
+    },
+    {
       "entry_id": 464574,
       "team_name": "The Carrick Masters",
       "manager": "Mohan S Madai",
@@ -461,17 +472,6 @@
           "name": "freehit",
           "gw": 5
         },
-        {
-          "name": "wildcard",
-          "gw": 6
-        }
-      ]
-    },
-    {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
-      "chips": [
         {
           "name": "wildcard",
           "gw": 6
@@ -543,6 +543,21 @@
       ]
     },
     {
+      "entry_id": 969893,
+      "team_name": "Team Utthan",
+      "manager": "Anit Yadav",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "bboost",
+          "gw": 4
+        }
+      ]
+    },
+    {
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
@@ -587,21 +602,6 @@
         },
         {
           "name": "3xc",
-          "gw": 4
-        }
-      ]
-    },
-    {
-      "entry_id": 969893,
-      "team_name": "Team Utthan",
-      "manager": "Anit Yadav",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "bboost",
           "gw": 4
         }
       ]
@@ -966,27 +966,27 @@
       ]
     },
     {
-      "entry_id": 464574,
-      "team_name": "The Carrick Masters",
-      "manager": "Mohan S Madai",
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
       "starters": [
-        "Verbruggen",
+        "Kinsky",
         "Calafiori",
-        "Van Hecke",
+        "Konsa",
         "De Cuyper",
-        "B.Fernandes",
+        "Palmer",
         "Rogers",
-        "Tavernier",
         "Gro\u00df",
-        "McGinn",
-        "N.Jackson",
-        "Haaland"
+        "Tavernier",
+        "Haaland",
+        "Evanilson",
+        "N.Jackson"
       ],
       "bench": [
-        "Palmer",
-        "Gonzalo",
-        "Affengruber",
-        "Thomas"
+        "Verbruggen",
+        "Mbeumo",
+        "Thomas",
+        "Maguire"
       ]
     },
     {
@@ -1014,27 +1014,27 @@
       ]
     },
     {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
+      "entry_id": 464574,
+      "team_name": "The Carrick Masters",
+      "manager": "Mohan S Madai",
       "starters": [
-        "Kinsky",
+        "Verbruggen",
         "Calafiori",
-        "Konsa",
+        "Van Hecke",
         "De Cuyper",
-        "Palmer",
+        "B.Fernandes",
         "Rogers",
-        "Gro\u00df",
         "Tavernier",
-        "Haaland",
-        "Evanilson",
-        "N.Jackson"
+        "Gro\u00df",
+        "McGinn",
+        "N.Jackson",
+        "Haaland"
       ],
       "bench": [
-        "Verbruggen",
-        "Mbeumo",
-        "Thomas",
-        "Maguire"
+        "Palmer",
+        "Gonzalo",
+        "Affengruber",
+        "Thomas"
       ]
     },
     {
@@ -1134,6 +1134,30 @@
       ]
     },
     {
+      "entry_id": 969893,
+      "team_name": "Team Utthan",
+      "manager": "Anit Yadav",
+      "starters": [
+        "Kinsky",
+        "Jacquet",
+        "De Cuyper",
+        "Silva",
+        "Palmer",
+        "Rogers",
+        "Gro\u00df",
+        "Tavernier",
+        "Haaland",
+        "Evanilson",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Verbruggen",
+        "Gibbs-White",
+        "Calafiori",
+        "Konsa"
+      ]
+    },
+    {
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
@@ -1203,30 +1227,6 @@
         "Belloumi",
         "Kayode",
         "Calafiori"
-      ]
-    },
-    {
-      "entry_id": 969893,
-      "team_name": "Team Utthan",
-      "manager": "Anit Yadav",
-      "starters": [
-        "Kinsky",
-        "Jacquet",
-        "De Cuyper",
-        "Silva",
-        "Palmer",
-        "Rogers",
-        "Gro\u00df",
-        "Tavernier",
-        "Haaland",
-        "Evanilson",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Verbruggen",
-        "Gibbs-White",
-        "Calafiori",
-        "Konsa"
       ]
     },
     {
@@ -1659,9 +1659,9 @@
         "points": 0
       },
       {
-        "entry_id": 464574,
-        "team_name": "The Carrick Masters",
-        "manager": "Mohan S Madai",
+        "entry_id": 3769764,
+        "team_name": "XabiBaby",
+        "manager": "Rikesh Puri",
         "element_id": 166,
         "player_name": "N.Jackson",
         "points": 2
@@ -1675,9 +1675,9 @@
         "points": 10
       },
       {
-        "entry_id": 3769764,
-        "team_name": "XabiBaby",
-        "manager": "Rikesh Puri",
+        "entry_id": 464574,
+        "team_name": "The Carrick Masters",
+        "manager": "Mohan S Madai",
         "element_id": 166,
         "player_name": "N.Jackson",
         "points": 2
@@ -1715,6 +1715,14 @@
         "points": 2
       },
       {
+        "entry_id": 969893,
+        "team_name": "Team Utthan",
+        "manager": "Anit Yadav",
+        "element_id": 166,
+        "player_name": "N.Jackson",
+        "points": 2
+      },
+      {
         "entry_id": 254926,
         "team_name": "Vrum Vrummmmmm",
         "manager": "Mahesh Acharya",
@@ -1737,14 +1745,6 @@
         "element_id": 428,
         "player_name": "Cunha",
         "points": 1
-      },
-      {
-        "entry_id": 969893,
-        "team_name": "Team Utthan",
-        "manager": "Anit Yadav",
-        "element_id": 166,
-        "player_name": "N.Jackson",
-        "points": 2
       },
       {
         "entry_id": 395170,
