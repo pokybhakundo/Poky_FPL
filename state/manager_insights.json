@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:25:26.635905+00:00",
+  "generated_at": "2026-11-29T14:30:23.836053+00:00",
   "form": {
     "gws": [
       7,
@@ -369,9 +369,24 @@
       ]
     },
     {
-      "entry_id": 36783,
-      "team_name": "Kids to Unc's FC",
-      "manager": "Bishal Neupane",
+      "entry_id": 75325,
+      "team_name": "CuledBarca",
+      "manager": "Kaushal Raj Ghimire",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 4
+        }
+      ]
+    },
+    {
+      "entry_id": 1575639,
+      "team_name": "SpecialOne",
+      "manager": "Ganesh Sapkota",
       "chips": [
         {
           "name": "bboost",
@@ -384,21 +399,6 @@
         {
           "name": "wildcard",
           "gw": 6
-        }
-      ]
-    },
-    {
-      "entry_id": 75325,
-      "team_name": "CuledBarca",
-      "manager": "Kaushal Raj Ghimire",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 4
         }
       ]
     },
@@ -422,25 +422,6 @@
         {
           "name": "freehit",
           "gw": 9
-        }
-      ]
-    },
-    {
-      "entry_id": 1575639,
-      "team_name": "SpecialOne",
-      "manager": "Ganesh Sapkota",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
         }
       ]
     },
@@ -487,32 +468,32 @@
       ]
     },
     {
-      "entry_id": 4122498,
-      "team_name": "The Dawgsss",
-      "manager": "Rosham Sharma",
+      "entry_id": 36783,
+      "team_name": "Kids to Unc's FC",
+      "manager": "Bishal Neupane",
       "chips": [
         {
           "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
           "gw": 3
         },
         {
           "name": "wildcard",
-          "gw": 5
-        },
-        {
-          "name": "freehit",
-          "gw": 9
+          "gw": 6
         }
       ]
     },
     {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
       "chips": [
         {
           "name": "wildcard",
-          "gw": 9
+          "gw": 6
         }
       ]
     },
@@ -528,6 +509,36 @@
         {
           "name": "3xc",
           "gw": 7
+        }
+      ]
+    },
+    {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 9
+        }
+      ]
+    },
+    {
+      "entry_id": 4122498,
+      "team_name": "The Dawgsss",
+      "manager": "Rosham Sharma",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 5
+        },
+        {
+          "name": "freehit",
+          "gw": 9
         }
       ]
     },
@@ -566,17 +577,6 @@
       ]
     },
     {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 6
-        }
-      ]
-    },
-    {
       "entry_id": 2253554,
       "team_name": "Soraaa",
       "manager": "Subigya Shah",
@@ -587,6 +587,21 @@
         },
         {
           "name": "3xc",
+          "gw": 4
+        }
+      ]
+    },
+    {
+      "entry_id": 969893,
+      "team_name": "Team Utthan",
+      "manager": "Anit Yadav",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "bboost",
           "gw": 4
         }
       ]
@@ -603,21 +618,6 @@
         {
           "name": "wildcard",
           "gw": 3
-        }
-      ]
-    },
-    {
-      "entry_id": 969893,
-      "team_name": "Team Utthan",
-      "manager": "Anit Yadav",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "bboost",
-          "gw": 4
         }
       ]
     },
@@ -667,6 +667,21 @@
       ]
     },
     {
+      "entry_id": 2546180,
+      "team_name": "Pharaoh's Team",
+      "manager": "Don theGod",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 7
+        }
+      ]
+    },
+    {
       "entry_id": 1966921,
       "team_name": "FalamBottleKagaj",
       "manager": "Rijan Bajagain",
@@ -690,17 +705,17 @@
       ]
     },
     {
-      "entry_id": 2546180,
-      "team_name": "Pharaoh's Team",
-      "manager": "Don theGod",
+      "entry_id": 1955412,
+      "team_name": "MAGA",
+      "manager": "MESSI GOAT",
       "chips": [
         {
-          "name": "3xc",
-          "gw": 3
+          "name": "bboost",
+          "gw": 1
         },
         {
           "name": "wildcard",
-          "gw": 7
+          "gw": 9
         }
       ]
     },
@@ -716,21 +731,6 @@
         {
           "name": "3xc",
           "gw": 7
-        }
-      ]
-    },
-    {
-      "entry_id": 1955412,
-      "team_name": "MAGA",
-      "manager": "MESSI GOAT",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 9
         }
       ]
     },
@@ -870,30 +870,6 @@
       ]
     },
     {
-      "entry_id": 36783,
-      "team_name": "Kids to Unc's FC",
-      "manager": "Bishal Neupane",
-      "starters": [
-        "Raya",
-        "Calafiori",
-        "De Cuyper",
-        "Muharemovi\u0107",
-        "Gro\u00df",
-        "Palmer",
-        "Rogers",
-        "Manzambi",
-        "Haaland",
-        "Isak",
-        "Calvert-Lewin"
-      ],
-      "bench": [
-        "Kinsky",
-        "King",
-        "Egan",
-        "Thomas"
-      ]
-    },
-    {
       "entry_id": 75325,
       "team_name": "CuledBarca",
       "manager": "Kaushal Raj Ghimire",
@@ -915,30 +891,6 @@
         "Palmer",
         "\u00d8degaard",
         "Calafiori"
-      ]
-    },
-    {
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
-      "starters": [
-        "Kinsky",
-        "Calafiori",
-        "De Cuyper",
-        "Hall",
-        "Rogers",
-        "\u00d8degaard",
-        "Palmer",
-        "Manzambi",
-        "Haaland",
-        "Evanilson",
-        "Kostoulas"
-      ],
-      "bench": [
-        "Leno",
-        "Cherki",
-        "Konsa",
-        "Mykolenko"
       ]
     },
     {
@@ -966,6 +918,30 @@
       ]
     },
     {
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
+      "starters": [
+        "Kinsky",
+        "Calafiori",
+        "De Cuyper",
+        "Hall",
+        "Rogers",
+        "\u00d8degaard",
+        "Palmer",
+        "Manzambi",
+        "Haaland",
+        "Evanilson",
+        "Kostoulas"
+      ],
+      "bench": [
+        "Leno",
+        "Cherki",
+        "Konsa",
+        "Mykolenko"
+      ]
+    },
+    {
       "entry_id": 464574,
       "team_name": "The Carrick Masters",
       "manager": "Mohan S Madai",
@@ -987,30 +963,6 @@
         "Gonzalo",
         "Affengruber",
         "Thomas"
-      ]
-    },
-    {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "starters": [
-        "Kinsky",
-        "Calafiori",
-        "Konsa",
-        "De Cuyper",
-        "Palmer",
-        "Rogers",
-        "Gro\u00df",
-        "Tavernier",
-        "Haaland",
-        "Evanilson",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Verbruggen",
-        "Mbeumo",
-        "Thomas",
-        "Maguire"
       ]
     },
     {
@@ -1038,27 +990,99 @@
       ]
     },
     {
-      "entry_id": 4122498,
-      "team_name": "The Dawgsss",
-      "manager": "Rosham Sharma",
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
       "starters": [
-        "Martinez",
-        "Muharemovi\u0107",
-        "Gabriel",
+        "Kinsky",
+        "Calafiori",
+        "Konsa",
         "De Cuyper",
-        "Tavernier",
         "Palmer",
         "Rogers",
-        "Cherki",
-        "Barry",
+        "Gro\u00df",
+        "Tavernier",
         "Haaland",
-        "Kostoulas"
+        "Evanilson",
+        "N.Jackson"
       ],
       "bench": [
-        "Zetterer",
-        "Slater",
-        "Konsa",
-        "Davis"
+        "Verbruggen",
+        "Mbeumo",
+        "Thomas",
+        "Maguire"
+      ]
+    },
+    {
+      "entry_id": 36783,
+      "team_name": "Kids to Unc's FC",
+      "manager": "Bishal Neupane",
+      "starters": [
+        "Raya",
+        "Calafiori",
+        "De Cuyper",
+        "Muharemovi\u0107",
+        "Gro\u00df",
+        "Palmer",
+        "Rogers",
+        "Manzambi",
+        "Haaland",
+        "Isak",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Kinsky",
+        "King",
+        "Egan",
+        "Thomas"
+      ]
+    },
+    {
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "starters": [
+        "Kinsky",
+        "De Cuyper",
+        "Muharemovi\u0107",
+        "Van Hecke",
+        "Rogers",
+        "Tavernier",
+        "Gro\u00df",
+        "Wirtz",
+        "Evanilson",
+        "Haaland",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Raya",
+        "Calafiori",
+        "Egan",
+        "M.Sangar\u00e9"
+      ]
+    },
+    {
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
+      "starters": [
+        "Kinsky",
+        "Muharemovi\u0107",
+        "De Cuyper",
+        "Van Hecke",
+        "Tavernier",
+        "Rogers",
+        "B.Fernandes",
+        "Gro\u00df",
+        "Evanilson",
+        "Haaland",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Dubravka",
+        "Calafiori",
+        "Schade",
+        "Egan"
       ]
     },
     {
@@ -1086,27 +1110,27 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
+      "entry_id": 4122498,
+      "team_name": "The Dawgsss",
+      "manager": "Rosham Sharma",
       "starters": [
-        "Kinsky",
+        "Martinez",
         "Muharemovi\u0107",
+        "Gabriel",
         "De Cuyper",
-        "Van Hecke",
         "Tavernier",
+        "Palmer",
         "Rogers",
-        "B.Fernandes",
-        "Gro\u00df",
-        "Evanilson",
+        "Cherki",
+        "Barry",
         "Haaland",
-        "N.Jackson"
+        "Kostoulas"
       ],
       "bench": [
-        "Dubravka",
-        "Calafiori",
-        "Schade",
-        "Egan"
+        "Zetterer",
+        "Slater",
+        "Konsa",
+        "Davis"
       ]
     },
     {
@@ -1158,30 +1182,6 @@
       ]
     },
     {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
-      "starters": [
-        "Kinsky",
-        "De Cuyper",
-        "Muharemovi\u0107",
-        "Van Hecke",
-        "Rogers",
-        "Tavernier",
-        "Gro\u00df",
-        "Wirtz",
-        "Evanilson",
-        "Haaland",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Raya",
-        "Calafiori",
-        "Egan",
-        "M.Sangar\u00e9"
-      ]
-    },
-    {
       "entry_id": 2253554,
       "team_name": "Soraaa",
       "manager": "Subigya Shah",
@@ -1206,30 +1206,6 @@
       ]
     },
     {
-      "entry_id": 395170,
-      "team_name": "Idaho Potatoes XI",
-      "manager": "Rajesh Baduwal",
-      "starters": [
-        "Verbruggen",
-        "Calafiori",
-        "Konsa",
-        "Van Hecke",
-        "Manzambi",
-        "Rogers",
-        "Palmer",
-        "Cunha",
-        "Evanilson",
-        "Haaland",
-        "Isak"
-      ],
-      "bench": [
-        "Steele",
-        "Hall",
-        "Davis",
-        "M.Sangar\u00e9"
-      ]
-    },
-    {
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
@@ -1251,6 +1227,30 @@
         "Gibbs-White",
         "Calafiori",
         "Konsa"
+      ]
+    },
+    {
+      "entry_id": 395170,
+      "team_name": "Idaho Potatoes XI",
+      "manager": "Rajesh Baduwal",
+      "starters": [
+        "Verbruggen",
+        "Calafiori",
+        "Konsa",
+        "Van Hecke",
+        "Manzambi",
+        "Rogers",
+        "Palmer",
+        "Cunha",
+        "Evanilson",
+        "Haaland",
+        "Isak"
+      ],
+      "bench": [
+        "Steele",
+        "Hall",
+        "Davis",
+        "M.Sangar\u00e9"
       ]
     },
     {
@@ -1350,6 +1350,30 @@
       ]
     },
     {
+      "entry_id": 2546180,
+      "team_name": "Pharaoh's Team",
+      "manager": "Don theGod",
+      "starters": [
+        "Kinsky",
+        "Egan",
+        "Calafiori",
+        "Vuskovic",
+        "Tavernier",
+        "Gro\u00df",
+        "\u00d8degaard",
+        "Mbeumo",
+        "N.Jackson",
+        "Haaland",
+        "Isak"
+      ],
+      "bench": [
+        "Dubravka",
+        "McGinn",
+        "Gu\u00e9hi",
+        "Davis"
+      ]
+    },
+    {
       "entry_id": 1966921,
       "team_name": "FalamBottleKagaj",
       "manager": "Rijan Bajagain",
@@ -1398,51 +1422,27 @@
       ]
     },
     {
-      "entry_id": 2546180,
-      "team_name": "Pharaoh's Team",
-      "manager": "Don theGod",
+      "entry_id": 1955412,
+      "team_name": "MAGA",
+      "manager": "MESSI GOAT",
       "starters": [
-        "Kinsky",
-        "Egan",
+        "Suzuki",
         "Calafiori",
-        "Vuskovic",
-        "Tavernier",
-        "Gro\u00df",
-        "\u00d8degaard",
-        "Mbeumo",
-        "N.Jackson",
-        "Haaland",
-        "Isak"
-      ],
-      "bench": [
-        "Dubravka",
-        "McGinn",
-        "Gu\u00e9hi",
-        "Davis"
-      ]
-    },
-    {
-      "entry_id": 2659214,
-      "team_name": "Yoro Wizard Harry",
-      "manager": "Aayush Jha",
-      "starters": [
-        "Raya",
-        "De Cuyper",
-        "Hall",
-        "Konsa",
-        "Calafiori",
-        "Mbeumo",
-        "Gro\u00df",
+        "Silva",
+        "Van Hecke",
         "Rogers",
+        "Gro\u00df",
+        "Tavernier",
+        "Palmer",
         "N.Jackson",
-        "Haaland",
-        "Barry"
+        "Isak",
+        "Evanilson"
       ],
       "bench": [
-        "Dubravka",
-        "M.Sangar\u00e9",
-        "Gvardiol",
-        "Belloumi"
+        "Kinsky",
+        "Manzambi",
+        "Lewis",
+        "Konsa"
       ]
     },
     {
@@ -1470,27 +1470,27 @@
       ]
     },
     {
-      "entry_id": 1955412,
-      "team_name": "MAGA",
-      "manager": "MESSI GOAT",
+      "entry_id": 2659214,
+      "team_name": "Yoro Wizard Harry",
+      "manager": "Aayush Jha",
       "starters": [
-        "Suzuki",
+        "Raya",
+        "De Cuyper",
+        "Hall",
+        "Konsa",
         "Calafiori",
-        "Silva",
-        "Van Hecke",
-        "Rogers",
+        "Mbeumo",
         "Gro\u00df",
-        "Tavernier",
-        "Palmer",
+        "Rogers",
         "N.Jackson",
-        "Isak",
-        "Evanilson"
+        "Haaland",
+        "Barry"
       ],
       "bench": [
-        "Kinsky",
-        "Manzambi",
-        "Lewis",
-        "Konsa"
+        "Dubravka",
+        "M.Sangar\u00e9",
+        "Gvardiol",
+        "Belloumi"
       ]
     },
     {
@@ -1627,28 +1627,12 @@
         "points": 2
       },
       {
-        "entry_id": 36783,
-        "team_name": "Kids to Unc's FC",
-        "manager": "Bishal Neupane",
-        "element_id": 346,
-        "player_name": "Calvert-Lewin",
-        "points": 7
-      },
-      {
         "entry_id": 75325,
         "team_name": "CuledBarca",
         "manager": "Kaushal Raj Ghimire",
         "element_id": 346,
         "player_name": "Calvert-Lewin",
         "points": 7
-      },
-      {
-        "entry_id": 1843084,
-        "team_name": "Gura's Invincibles",
-        "manager": "Prashant Guragai",
-        "element_id": 154,
-        "player_name": "Palmer",
-        "points": 2
       },
       {
         "entry_id": 1575639,
@@ -1659,17 +1643,17 @@
         "points": 0
       },
       {
-        "entry_id": 464574,
-        "team_name": "The Carrick Masters",
-        "manager": "Mohan S Madai",
-        "element_id": 166,
-        "player_name": "N.Jackson",
+        "entry_id": 1843084,
+        "team_name": "Gura's Invincibles",
+        "manager": "Prashant Guragai",
+        "element_id": 154,
+        "player_name": "Palmer",
         "points": 2
       },
       {
-        "entry_id": 3769764,
-        "team_name": "XabiBaby",
-        "manager": "Rikesh Puri",
+        "entry_id": 464574,
+        "team_name": "The Carrick Masters",
+        "manager": "Mohan S Madai",
         "element_id": 166,
         "player_name": "N.Jackson",
         "points": 2
@@ -1683,11 +1667,35 @@
         "points": 1
       },
       {
-        "entry_id": 4122498,
-        "team_name": "The Dawgsss",
-        "manager": "Rosham Sharma",
-        "element_id": 154,
-        "player_name": "Palmer",
+        "entry_id": 3769764,
+        "team_name": "XabiBaby",
+        "manager": "Rikesh Puri",
+        "element_id": 166,
+        "player_name": "N.Jackson",
+        "points": 2
+      },
+      {
+        "entry_id": 36783,
+        "team_name": "Kids to Unc's FC",
+        "manager": "Bishal Neupane",
+        "element_id": 346,
+        "player_name": "Calvert-Lewin",
+        "points": 7
+      },
+      {
+        "entry_id": 1595343,
+        "team_name": "Janta Tanna Chahncha",
+        "manager": "Ankit Bhaukajee",
+        "element_id": 68,
+        "player_name": "Tavernier",
+        "points": 9
+      },
+      {
+        "entry_id": 228817,
+        "team_name": "4toothee1",
+        "manager": "shakti karki",
+        "element_id": 166,
+        "player_name": "N.Jackson",
         "points": 2
       },
       {
@@ -1699,11 +1707,11 @@
         "points": 2
       },
       {
-        "entry_id": 228817,
-        "team_name": "4toothee1",
-        "manager": "shakti karki",
-        "element_id": 166,
-        "player_name": "N.Jackson",
+        "entry_id": 4122498,
+        "team_name": "The Dawgsss",
+        "manager": "Rosham Sharma",
+        "element_id": 154,
+        "player_name": "Palmer",
         "points": 2
       },
       {
@@ -1723,25 +1731,9 @@
         "points": 0
       },
       {
-        "entry_id": 1595343,
-        "team_name": "Janta Tanna Chahncha",
-        "manager": "Ankit Bhaukajee",
-        "element_id": 68,
-        "player_name": "Tavernier",
-        "points": 1
-      },
-      {
         "entry_id": 2253554,
         "team_name": "Soraaa",
         "manager": "Subigya Shah",
-        "element_id": 428,
-        "player_name": "Cunha",
-        "points": 1
-      },
-      {
-        "entry_id": 395170,
-        "team_name": "Idaho Potatoes XI",
-        "manager": "Rajesh Baduwal",
         "element_id": 428,
         "player_name": "Cunha",
         "points": 1
@@ -1753,6 +1745,14 @@
         "element_id": 166,
         "player_name": "N.Jackson",
         "points": 2
+      },
+      {
+        "entry_id": 395170,
+        "team_name": "Idaho Potatoes XI",
+        "manager": "Rajesh Baduwal",
+        "element_id": 428,
+        "player_name": "Cunha",
+        "points": 1
       },
       {
         "entry_id": 1845615,
@@ -1768,7 +1768,7 @@
         "manager": "Aayush Palikhel",
         "element_id": 79,
         "player_name": "Evanilson",
-        "points": 1
+        "points": 6
       },
       {
         "entry_id": 500535,
@@ -1782,6 +1782,14 @@
         "entry_id": 4048482,
         "team_name": "Bhaire FC",
         "manager": "Saujan Acharya",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0
+      },
+      {
+        "entry_id": 2546180,
+        "team_name": "Pharaoh's Team",
+        "manager": "Don theGod",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0
@@ -1803,20 +1811,12 @@
         "points": 0
       },
       {
-        "entry_id": 2546180,
-        "team_name": "Pharaoh's Team",
-        "manager": "Don theGod",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0
-      },
-      {
-        "entry_id": 2659214,
-        "team_name": "Yoro Wizard Harry",
-        "manager": "Aayush Jha",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0
+        "entry_id": 1955412,
+        "team_name": "MAGA",
+        "manager": "MESSI GOAT",
+        "element_id": 379,
+        "player_name": "Isak",
+        "points": 2
       },
       {
         "entry_id": 2798038,
@@ -1827,12 +1827,12 @@
         "points": 2
       },
       {
-        "entry_id": 1955412,
-        "team_name": "MAGA",
-        "manager": "MESSI GOAT",
-        "element_id": 379,
-        "player_name": "Isak",
-        "points": 2
+        "entry_id": 2659214,
+        "team_name": "Yoro Wizard Harry",
+        "manager": "Aayush Jha",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0
       },
       {
         "entry_id": 165293,
@@ -1911,12 +1911,12 @@
       {
         "player_name": "Tavernier",
         "count": 1,
-        "points": 1
+        "points": 9
       },
       {
         "player_name": "Evanilson",
         "count": 1,
-        "points": 1
+        "points": 6
       },
       {
         "player_name": "B.Fernandes",

@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-11-29T14:25:20.015068+00:00",
+  "generated_at": "2026-11-29T14:30:21.621232+00:00",
   "next_deadline": "2026-12-01T18:30:00Z",
   "current_gw": 12,
   "current_gw_finalized": false,
@@ -165,14 +165,14 @@
     },
     {
       "gw": 12,
-      "points": 39,
+      "points": 50,
       "shared": false,
       "provisional": true,
       "winners": [
         {
-          "entry_id": 36783,
-          "team_name": "Kids to Unc's FC",
-          "manager": "Bishal Neupane"
+          "entry_id": 1595343,
+          "team_name": "Janta Tanna Chahncha",
+          "manager": "Ankit Bhaukajee"
         }
       ]
     }
@@ -238,7 +238,7 @@
     {
       "month": "November",
       "label": "November",
-      "points": 150,
+      "points": 155,
       "shared": false,
       "provisional": true,
       "gameweeks": [
