@@ -1,6 +1,6 @@
 {
   "gw": 12,
-  "generated_at": "2026-11-29T17:10:27.063565+00:00",
+  "generated_at": "2026-11-29T17:15:20.631906+00:00",
   "classic": [
     {
       "rank": 1,
@@ -180,19 +180,19 @@
     },
     {
       "rank": 23,
-      "entry_id": 4048482,
-      "team_name": "Bhaire FC",
-      "manager": "Saujan Acharya",
-      "gw_points": 51,
-      "total_points": 673
-    },
-    {
-      "rank": 24,
       "entry_id": 5917809,
       "team_name": "Sanjeev's Team",
       "manager": "Sanjeev Niroula",
       "gw_points": 52,
       "total_points": 672
+    },
+    {
+      "rank": 24,
+      "entry_id": 4048482,
+      "team_name": "Bhaire FC",
+      "manager": "Saujan Acharya",
+      "gw_points": 49,
+      "total_points": 671
     },
     {
       "rank": 25,
@@ -228,19 +228,19 @@
     },
     {
       "rank": 29,
-      "entry_id": 2798038,
-      "team_name": "CookedRice",
-      "manager": "Abhishek Jaiswal",
-      "gw_points": 43,
-      "total_points": 649
-    },
-    {
-      "rank": 30,
       "entry_id": 1955412,
       "team_name": "MAGA",
       "manager": "MESSI GOAT",
       "gw_points": 42,
       "total_points": 649
+    },
+    {
+      "rank": 30,
+      "entry_id": 2798038,
+      "team_name": "CookedRice",
+      "manager": "Abhishek Jaiswal",
+      "gw_points": 42,
+      "total_points": 648
     },
     {
       "rank": 31,
@@ -271,8 +271,8 @@
       "entry_id": 2435657,
       "team_name": "HawaHawai",
       "manager": "Rajendra Shrestha",
-      "gw_points": 30,
-      "total_points": 606
+      "gw_points": 29,
+      "total_points": 605
     }
   ],
   "h2h": [
