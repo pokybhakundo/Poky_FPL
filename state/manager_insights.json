@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:45:25.852054+00:00",
+  "generated_at": "2026-11-29T15:50:26.063831+00:00",
   "form": {
     "gws": [
       7,
@@ -369,21 +369,6 @@
       ]
     },
     {
-      "entry_id": 75325,
-      "team_name": "CuledBarca",
-      "manager": "Kaushal Raj Ghimire",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 4
-        }
-      ]
-    },
-    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -403,6 +388,21 @@
         {
           "name": "freehit",
           "gw": 9
+        }
+      ]
+    },
+    {
+      "entry_id": 75325,
+      "team_name": "CuledBarca",
+      "manager": "Kaushal Raj Ghimire",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 4
         }
       ]
     },
@@ -870,30 +870,6 @@
       ]
     },
     {
-      "entry_id": 75325,
-      "team_name": "CuledBarca",
-      "manager": "Kaushal Raj Ghimire",
-      "starters": [
-        "Verbruggen",
-        "Hill",
-        "Muharemovi\u0107",
-        "De Cuyper",
-        "Van Hecke",
-        "Wirtz",
-        "Tavernier",
-        "Gomez",
-        "N.Jackson",
-        "Calvert-Lewin",
-        "Haaland"
-      ],
-      "bench": [
-        "Kinsky",
-        "Palmer",
-        "\u00d8degaard",
-        "Calafiori"
-      ]
-    },
-    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -915,6 +891,30 @@
         "Cherki",
         "Konsa",
         "Mykolenko"
+      ]
+    },
+    {
+      "entry_id": 75325,
+      "team_name": "CuledBarca",
+      "manager": "Kaushal Raj Ghimire",
+      "starters": [
+        "Verbruggen",
+        "Hill",
+        "Muharemovi\u0107",
+        "De Cuyper",
+        "Van Hecke",
+        "Wirtz",
+        "Tavernier",
+        "Gomez",
+        "N.Jackson",
+        "Calvert-Lewin",
+        "Haaland"
+      ],
+      "bench": [
+        "Kinsky",
+        "Palmer",
+        "\u00d8degaard",
+        "Calafiori"
       ]
     },
     {
@@ -1350,6 +1350,30 @@
       ]
     },
     {
+      "entry_id": 5917809,
+      "team_name": "Sanjeev's Team",
+      "manager": "Sanjeev Niroula",
+      "starters": [
+        "Raya",
+        "Calafiori",
+        "Mitchell",
+        "Davis",
+        "Palmer",
+        "B.Fernandes",
+        "Gro\u00df",
+        "Slater",
+        "Jo\u00e3o Pedro",
+        "Haaland",
+        "Delap"
+      ],
+      "bench": [
+        "Palmer",
+        "Gomez",
+        "Gu\u00e9hi",
+        "van Ewijk"
+      ]
+    },
+    {
       "entry_id": 4048482,
       "team_name": "Bhaire FC",
       "manager": "Saujan Acharya",
@@ -1395,30 +1419,6 @@
         "Haaland",
         "Barry",
         "Konsa"
-      ]
-    },
-    {
-      "entry_id": 5917809,
-      "team_name": "Sanjeev's Team",
-      "manager": "Sanjeev Niroula",
-      "starters": [
-        "Raya",
-        "Calafiori",
-        "Mitchell",
-        "Davis",
-        "Palmer",
-        "B.Fernandes",
-        "Gro\u00df",
-        "Slater",
-        "Jo\u00e3o Pedro",
-        "Haaland",
-        "Delap"
-      ],
-      "bench": [
-        "Palmer",
-        "Gomez",
-        "Gu\u00e9hi",
-        "van Ewijk"
       ]
     },
     {
@@ -1627,20 +1627,20 @@
         "points": 2
       },
       {
-        "entry_id": 75325,
-        "team_name": "CuledBarca",
-        "manager": "Kaushal Raj Ghimire",
-        "element_id": 346,
-        "player_name": "Calvert-Lewin",
-        "points": 7
-      },
-      {
         "entry_id": 1843084,
         "team_name": "Gura's Invincibles",
         "manager": "Prashant Guragai",
         "element_id": 154,
         "player_name": "Palmer",
         "points": 2
+      },
+      {
+        "entry_id": 75325,
+        "team_name": "CuledBarca",
+        "manager": "Kaushal Raj Ghimire",
+        "element_id": 346,
+        "player_name": "Calvert-Lewin",
+        "points": 7
       },
       {
         "entry_id": 1664566,
@@ -1787,6 +1787,14 @@
         "points": 0
       },
       {
+        "entry_id": 5917809,
+        "team_name": "Sanjeev's Team",
+        "manager": "Sanjeev Niroula",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0
+      },
+      {
         "entry_id": 4048482,
         "team_name": "Bhaire FC",
         "manager": "Saujan Acharya",
@@ -1801,14 +1809,6 @@
         "element_id": 427,
         "player_name": "Mbeumo",
         "points": 1
-      },
-      {
-        "entry_id": 5917809,
-        "team_name": "Sanjeev's Team",
-        "manager": "Sanjeev Niroula",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0
       },
       {
         "entry_id": 1955412,
