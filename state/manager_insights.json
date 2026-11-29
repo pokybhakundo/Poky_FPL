@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:50:20.440890+00:00",
+  "generated_at": "2026-11-29T17:55:22.123976+00:00",
   "form": {
     "gws": [
       7,
@@ -942,6 +942,30 @@
       ]
     },
     {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "starters": [
+        "Kinsky",
+        "Calafiori",
+        "Konsa",
+        "De Cuyper",
+        "Palmer",
+        "Rogers",
+        "Gro\u00df",
+        "Tavernier",
+        "Haaland",
+        "Evanilson",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Verbruggen",
+        "Mbeumo",
+        "Thomas",
+        "Maguire"
+      ]
+    },
+    {
       "entry_id": 464574,
       "team_name": "The Carrick Masters",
       "manager": "Mohan S Madai",
@@ -1011,30 +1035,6 @@
         "Hall",
         "Calafiori",
         "Barnes"
-      ]
-    },
-    {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "starters": [
-        "Kinsky",
-        "Calafiori",
-        "Konsa",
-        "De Cuyper",
-        "Palmer",
-        "Rogers",
-        "Gro\u00df",
-        "Tavernier",
-        "Haaland",
-        "Evanilson",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Verbruggen",
-        "Mbeumo",
-        "Thomas",
-        "Maguire"
       ]
     },
     {
@@ -1446,30 +1446,6 @@
       ]
     },
     {
-      "entry_id": 1955412,
-      "team_name": "MAGA",
-      "manager": "MESSI GOAT",
-      "starters": [
-        "Suzuki",
-        "Calafiori",
-        "Silva",
-        "Van Hecke",
-        "Rogers",
-        "Gro\u00df",
-        "Tavernier",
-        "Palmer",
-        "N.Jackson",
-        "Isak",
-        "Evanilson"
-      ],
-      "bench": [
-        "Kinsky",
-        "Manzambi",
-        "Lewis",
-        "Konsa"
-      ]
-    },
-    {
       "entry_id": 2798038,
       "team_name": "CookedRice",
       "manager": "Abhishek Jaiswal",
@@ -1491,6 +1467,30 @@
         "\u00d8degaard",
         "Maguire",
         "Calafiori"
+      ]
+    },
+    {
+      "entry_id": 1955412,
+      "team_name": "MAGA",
+      "manager": "MESSI GOAT",
+      "starters": [
+        "Suzuki",
+        "Calafiori",
+        "Silva",
+        "Van Hecke",
+        "Rogers",
+        "Gro\u00df",
+        "Tavernier",
+        "Palmer",
+        "N.Jackson",
+        "Isak",
+        "Evanilson"
+      ],
+      "bench": [
+        "Kinsky",
+        "Manzambi",
+        "Lewis",
+        "Konsa"
       ]
     },
     {
@@ -1632,7 +1632,7 @@
         "manager": "Ganesh Sapkota",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 8
+        "points": 9
       },
       {
         "entry_id": 1843084,
@@ -1649,6 +1649,14 @@
         "element_id": 346,
         "player_name": "Calvert-Lewin",
         "points": 7
+      },
+      {
+        "entry_id": 3769764,
+        "team_name": "XabiBaby",
+        "manager": "Rikesh Puri",
+        "element_id": 166,
+        "player_name": "N.Jackson",
+        "points": 2
       },
       {
         "entry_id": 464574,
@@ -1672,14 +1680,6 @@
         "manager": "Karna Karki",
         "element_id": 115,
         "player_name": "De Cuyper",
-        "points": 2
-      },
-      {
-        "entry_id": 3769764,
-        "team_name": "XabiBaby",
-        "manager": "Rikesh Puri",
-        "element_id": 166,
-        "player_name": "N.Jackson",
         "points": 2
       },
       {
@@ -1712,7 +1712,7 @@
         "manager": "Samir Gyawali",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 8
+        "points": 9
       },
       {
         "entry_id": 4122498,
@@ -1776,7 +1776,7 @@
         "manager": "Sanjeev Niroula",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 8
+        "points": 9
       },
       {
         "entry_id": 4048482,
@@ -1784,7 +1784,7 @@
         "manager": "Saujan Acharya",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 8
+        "points": 9
       },
       {
         "entry_id": 2546180,
@@ -1792,7 +1792,7 @@
         "manager": "Don theGod",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 8
+        "points": 9
       },
       {
         "entry_id": 500535,
@@ -1808,7 +1808,7 @@
         "manager": "Aayush Jha",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 8
+        "points": 9
       },
       {
         "entry_id": 1966921,
@@ -1819,19 +1819,19 @@
         "points": 1
       },
       {
-        "entry_id": 1955412,
-        "team_name": "MAGA",
-        "manager": "MESSI GOAT",
-        "element_id": 379,
-        "player_name": "Isak",
-        "points": 2
-      },
-      {
         "entry_id": 2798038,
         "team_name": "CookedRice",
         "manager": "Abhishek Jaiswal",
         "element_id": 40,
         "player_name": "Rogers",
+        "points": 2
+      },
+      {
+        "entry_id": 1955412,
+        "team_name": "MAGA",
+        "manager": "MESSI GOAT",
+        "element_id": 379,
+        "player_name": "Isak",
         "points": 2
       },
       {
@@ -1856,7 +1856,7 @@
         "manager": "Prasis Timilsena",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 8
+        "points": 9
       },
       {
         "entry_id": 2435657,
@@ -1876,7 +1876,7 @@
       {
         "player_name": "Haaland",
         "count": 7,
-        "points": 8
+        "points": 9
       },
       {
         "player_name": "Isak",
