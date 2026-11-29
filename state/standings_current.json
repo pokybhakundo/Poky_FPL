@@ -1,6 +1,6 @@
 {
   "gw": 12,
-  "generated_at": "2026-11-29T15:35:17.923271+00:00",
+  "generated_at": "2026-11-29T15:40:25.819305+00:00",
   "classic": [
     {
       "rank": 1,
@@ -36,19 +36,19 @@
     },
     {
       "rank": 5,
+      "entry_id": 75325,
+      "team_name": "CuledBarca",
+      "manager": "Kaushal Raj Ghimire",
+      "gw_points": 58,
+      "total_points": 730
+    },
+    {
+      "rank": 6,
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
       "gw_points": 39,
       "total_points": 729
-    },
-    {
-      "rank": 6,
-      "entry_id": 75325,
-      "team_name": "CuledBarca",
-      "manager": "Kaushal Raj Ghimire",
-      "gw_points": 56,
-      "total_points": 728
     },
     {
       "rank": 7,
@@ -95,8 +95,8 @@
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
-      "gw_points": 41,
-      "total_points": 717
+      "gw_points": 43,
+      "total_points": 719
     },
     {
       "rank": 13,
@@ -164,18 +164,18 @@
     },
     {
       "rank": 21,
-      "entry_id": 2017811,
-      "team_name": "HeavyMetal Areola",
-      "manager": "Aayush Palikhel",
-      "gw_points": 40,
-      "total_points": 686
-    },
-    {
-      "rank": 22,
       "entry_id": 1845615,
       "team_name": "Kylian Dictator",
       "manager": "Rakesh Itani",
       "gw_points": 41,
+      "total_points": 685
+    },
+    {
+      "rank": 22,
+      "entry_id": 2017811,
+      "team_name": "HeavyMetal Areola",
+      "manager": "Aayush Palikhel",
+      "gw_points": 39,
       "total_points": 685
     },
     {
