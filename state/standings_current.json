@@ -1,6 +1,6 @@
 {
   "gw": 12,
-  "generated_at": "2026-11-29T12:20:29.149358+00:00",
+  "generated_at": "2026-11-29T12:25:17.121516+00:00",
   "classic": [
     {
       "rank": 1,
@@ -52,19 +52,19 @@
     },
     {
       "rank": 7,
+      "entry_id": 75325,
+      "team_name": "CuledBarca",
+      "manager": "Kaushal Raj Ghimire",
+      "gw_points": 30,
+      "total_points": 702
+    },
+    {
+      "rank": 8,
       "entry_id": 1575639,
       "team_name": "SpecialOne",
       "manager": "Ganesh Sapkota",
       "gw_points": 15,
       "total_points": 701
-    },
-    {
-      "rank": 8,
-      "entry_id": 75325,
-      "team_name": "CuledBarca",
-      "manager": "Kaushal Raj Ghimire",
-      "gw_points": 28,
-      "total_points": 700
     },
     {
       "rank": 9,
@@ -119,11 +119,19 @@
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
-      "gw_points": 17,
-      "total_points": 678
+      "gw_points": 19,
+      "total_points": 680
     },
     {
       "rank": 16,
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "gw_points": 18,
+      "total_points": 675
+    },
+    {
+      "rank": 17,
       "entry_id": 395170,
       "team_name": "Idaho Potatoes XI",
       "manager": "Rajesh Baduwal",
@@ -131,19 +139,11 @@
       "total_points": 674
     },
     {
-      "rank": 17,
+      "rank": 18,
       "entry_id": 1548786,
       "team_name": "ThunderYeti",
       "manager": "Samir Gyawali",
       "gw_points": 8,
-      "total_points": 673
-    },
-    {
-      "rank": 17,
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
-      "gw_points": 16,
       "total_points": 673
     },
     {
@@ -247,8 +247,8 @@
       "entry_id": 165293,
       "team_name": "Power",
       "manager": "Arjun Prasai",
-      "gw_points": 13,
-      "total_points": 611
+      "gw_points": 16,
+      "total_points": 614
     },
     {
       "rank": 32,
