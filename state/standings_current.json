@@ -1,6 +1,6 @@
 {
   "gw": 13,
-  "generated_at": "2026-12-01T21:35:23.892084+00:00",
+  "generated_at": "2026-12-01T21:40:29.230497+00:00",
   "classic": [
     {
       "rank": 1,
@@ -52,14 +52,6 @@
     },
     {
       "rank": 7,
-      "entry_id": 464574,
-      "team_name": "The Carrick Masters",
-      "manager": "Mohan S Madai",
-      "gw_points": 10,
-      "total_points": 739
-    },
-    {
-      "rank": 8,
       "entry_id": 75325,
       "team_name": "CuledBarca",
       "manager": "Kaushal Raj Ghimire",
@@ -67,12 +59,20 @@
       "total_points": 739
     },
     {
+      "rank": 8,
+      "entry_id": 464574,
+      "team_name": "The Carrick Masters",
+      "manager": "Mohan S Madai",
+      "gw_points": 8,
+      "total_points": 737
+    },
+    {
       "rank": 9,
       "entry_id": 36783,
       "team_name": "Kids to Unc's FC",
       "manager": "Bishal Neupane",
-      "gw_points": 10,
-      "total_points": 732
+      "gw_points": 8,
+      "total_points": 730
     },
     {
       "rank": 10,
@@ -247,8 +247,8 @@
       "entry_id": 165293,
       "team_name": "Power",
       "manager": "Arjun Prasai",
-      "gw_points": 13,
-      "total_points": 645
+      "gw_points": 11,
+      "total_points": 643
     },
     {
       "rank": 32,
