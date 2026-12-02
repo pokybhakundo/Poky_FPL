@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:45:30.516930+00:00",
+  "generated_at": "2026-12-02T01:50:22.327184+00:00",
   "form": {
     "gws": [
       8,
@@ -716,21 +716,6 @@
       ]
     },
     {
-      "entry_id": 1955412,
-      "team_name": "MAGA",
-      "manager": "MESSI GOAT",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 9
-        }
-      ]
-    },
-    {
       "entry_id": 165293,
       "team_name": "Power",
       "manager": "Arjun Prasai",
@@ -746,6 +731,21 @@
         {
           "name": "bboost",
           "gw": 13
+        }
+      ]
+    },
+    {
+      "entry_id": 1955412,
+      "team_name": "MAGA",
+      "manager": "MESSI GOAT",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "wildcard",
+          "gw": 9
         }
       ]
     },
@@ -1450,30 +1450,6 @@
       ]
     },
     {
-      "entry_id": 1955412,
-      "team_name": "MAGA",
-      "manager": "MESSI GOAT",
-      "starters": [
-        "Kinsky",
-        "Calafiori",
-        "Silva",
-        "Van Hecke",
-        "Gibbs-White",
-        "Manzambi",
-        "Tavernier",
-        "Palmer",
-        "N.Jackson",
-        "Isak",
-        "Evanilson"
-      ],
-      "bench": [
-        "Suzuki",
-        "Gro\u00df",
-        "Lewis",
-        "Konsa"
-      ]
-    },
-    {
       "entry_id": 165293,
       "team_name": "Power",
       "manager": "Arjun Prasai",
@@ -1495,6 +1471,30 @@
         "Rudoni",
         "Thomas",
         "Coyle"
+      ]
+    },
+    {
+      "entry_id": 1955412,
+      "team_name": "MAGA",
+      "manager": "MESSI GOAT",
+      "starters": [
+        "Kinsky",
+        "Calafiori",
+        "Silva",
+        "Van Hecke",
+        "Gibbs-White",
+        "Manzambi",
+        "Tavernier",
+        "Palmer",
+        "N.Jackson",
+        "Isak",
+        "Evanilson"
+      ],
+      "bench": [
+        "Suzuki",
+        "Gro\u00df",
+        "Lewis",
+        "Konsa"
       ]
     },
     {
@@ -1823,19 +1823,19 @@
         "points": 0
       },
       {
-        "entry_id": 1955412,
-        "team_name": "MAGA",
-        "manager": "MESSI GOAT",
-        "element_id": 379,
-        "player_name": "Isak",
-        "points": 0
-      },
-      {
         "entry_id": 165293,
         "team_name": "Power",
         "manager": "Arjun Prasai",
         "element_id": 411,
         "player_name": "Haaland",
+        "points": 0
+      },
+      {
+        "entry_id": 1955412,
+        "team_name": "MAGA",
+        "manager": "MESSI GOAT",
+        "element_id": 379,
+        "player_name": "Isak",
         "points": 0
       },
       {
