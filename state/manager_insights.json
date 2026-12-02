@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:40:27.547329+00:00",
+  "generated_at": "2026-12-02T21:45:26.203494+00:00",
   "form": {
     "gws": [
       8,
@@ -350,17 +350,6 @@
       ]
     },
     {
-      "entry_id": 2310055,
-      "team_name": "NetSix&Chill FC",
-      "manager": "Sabin Shrestha",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        }
-      ]
-    },
-    {
       "entry_id": 75325,
       "team_name": "CuledBarca",
       "manager": "Kaushal Raj Ghimire",
@@ -372,6 +361,17 @@
         {
           "name": "wildcard",
           "gw": 4
+        }
+      ]
+    },
+    {
+      "entry_id": 2310055,
+      "team_name": "NetSix&Chill FC",
+      "manager": "Sabin Shrestha",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
         }
       ]
     },
@@ -437,25 +437,6 @@
       ]
     },
     {
-      "entry_id": 1548786,
-      "team_name": "ThunderYeti",
-      "manager": "Samir Gyawali",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
-        }
-      ]
-    },
-    {
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
@@ -475,10 +456,18 @@
       ]
     },
     {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
+      "entry_id": 1548786,
+      "team_name": "ThunderYeti",
+      "manager": "Samir Gyawali",
       "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
         {
           "name": "wildcard",
           "gw": 6
@@ -502,6 +491,17 @@
           "name": "freehit",
           "gw": 5
         },
+        {
+          "name": "wildcard",
+          "gw": 6
+        }
+      ]
+    },
+    {
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "chips": [
         {
           "name": "wildcard",
           "gw": 6
@@ -543,21 +543,6 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 4
-        },
-        {
-          "name": "3xc",
-          "gw": 7
-        }
-      ]
-    },
-    {
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
@@ -569,6 +554,21 @@
         {
           "name": "wildcard",
           "gw": 3
+        }
+      ]
+    },
+    {
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 4
+        },
+        {
+          "name": "3xc",
+          "gw": 7
         }
       ]
     },
@@ -850,30 +850,6 @@
       ]
     },
     {
-      "entry_id": 2310055,
-      "team_name": "NetSix&Chill FC",
-      "manager": "Sabin Shrestha",
-      "starters": [
-        "Raya",
-        "De Cuyper",
-        "Van Hecke",
-        "Calafiori",
-        "Tavernier",
-        "Palmer",
-        "Gro\u00df",
-        "Manzambi",
-        "N.Jackson",
-        "Isak",
-        "Haaland"
-      ],
-      "bench": [
-        "Austin",
-        "Ajer",
-        "van Ewijk",
-        "Barnes"
-      ]
-    },
-    {
       "entry_id": 75325,
       "team_name": "CuledBarca",
       "manager": "Kaushal Raj Ghimire",
@@ -895,6 +871,30 @@
         "\u00d8degaard",
         "Calvert-Lewin",
         "Muharemovi\u0107"
+      ]
+    },
+    {
+      "entry_id": 2310055,
+      "team_name": "NetSix&Chill FC",
+      "manager": "Sabin Shrestha",
+      "starters": [
+        "Raya",
+        "De Cuyper",
+        "Van Hecke",
+        "Calafiori",
+        "Tavernier",
+        "Palmer",
+        "Gro\u00df",
+        "Manzambi",
+        "N.Jackson",
+        "Isak",
+        "Haaland"
+      ],
+      "bench": [
+        "Austin",
+        "Ajer",
+        "van Ewijk",
+        "Barnes"
       ]
     },
     {
@@ -970,30 +970,6 @@
       ]
     },
     {
-      "entry_id": 1548786,
-      "team_name": "ThunderYeti",
-      "manager": "Samir Gyawali",
-      "starters": [
-        "Raya",
-        "Silva",
-        "Jacquet",
-        "De Cuyper",
-        "B.Fernandes",
-        "Gro\u00df",
-        "Rogers",
-        "Barnes",
-        "Tavernier",
-        "Haaland",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Phillips",
-        "Kostoulas",
-        "Davis",
-        "Thomas"
-      ]
-    },
-    {
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
@@ -1018,27 +994,27 @@
       ]
     },
     {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
+      "entry_id": 1548786,
+      "team_name": "ThunderYeti",
+      "manager": "Samir Gyawali",
       "starters": [
-        "Kinsky",
+        "Raya",
+        "Silva",
+        "Jacquet",
         "De Cuyper",
-        "Calafiori",
-        "Van Hecke",
-        "Rogers",
-        "Tavernier",
+        "B.Fernandes",
         "Gro\u00df",
-        "Wirtz",
-        "Evanilson",
+        "Rogers",
+        "Barnes",
+        "Tavernier",
         "Haaland",
         "N.Jackson"
       ],
       "bench": [
-        "Raya",
-        "Muharemovi\u0107",
-        "Egan",
-        "M.Sangar\u00e9"
+        "Phillips",
+        "Kostoulas",
+        "Davis",
+        "Thomas"
       ]
     },
     {
@@ -1063,6 +1039,30 @@
         "Gonzalo",
         "De Cuyper",
         "Affengruber"
+      ]
+    },
+    {
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "starters": [
+        "Kinsky",
+        "De Cuyper",
+        "Calafiori",
+        "Van Hecke",
+        "Rogers",
+        "Tavernier",
+        "Gro\u00df",
+        "Wirtz",
+        "Evanilson",
+        "Haaland",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Raya",
+        "Muharemovi\u0107",
+        "Egan",
+        "M.Sangar\u00e9"
       ]
     },
     {
@@ -1114,6 +1114,30 @@
       ]
     },
     {
+      "entry_id": 254926,
+      "team_name": "Vrum Vrummmmmm",
+      "manager": "Mahesh Acharya",
+      "starters": [
+        "Verbruggen",
+        "Davis",
+        "Calafiori",
+        "Van Hecke",
+        "Tavernier",
+        "Gro\u00df",
+        "Rogers",
+        "Wirtz",
+        "Mbeumo",
+        "Isak",
+        "Haaland"
+      ],
+      "bench": [
+        "Forster",
+        "Barry",
+        "Konsa",
+        "Muharemovi\u0107"
+      ]
+    },
+    {
       "entry_id": 228817,
       "team_name": "4toothee1",
       "manager": "shakti karki",
@@ -1159,30 +1183,6 @@
         "Mbeumo",
         "Thomas",
         "Maguire"
-      ]
-    },
-    {
-      "entry_id": 254926,
-      "team_name": "Vrum Vrummmmmm",
-      "manager": "Mahesh Acharya",
-      "starters": [
-        "Verbruggen",
-        "Davis",
-        "Calafiori",
-        "Van Hecke",
-        "Tavernier",
-        "Gro\u00df",
-        "Rogers",
-        "Wirtz",
-        "Mbeumo",
-        "Isak",
-        "Haaland"
-      ],
-      "bench": [
-        "Forster",
-        "Barry",
-        "Konsa",
-        "Muharemovi\u0107"
       ]
     },
     {
@@ -1623,20 +1623,20 @@
         "points": 8
       },
       {
-        "entry_id": 2310055,
-        "team_name": "NetSix&Chill FC",
-        "manager": "Sabin Shrestha",
-        "element_id": 166,
-        "player_name": "N.Jackson",
-        "points": 2
-      },
-      {
         "entry_id": 75325,
         "team_name": "CuledBarca",
         "manager": "Kaushal Raj Ghimire",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 8
+      },
+      {
+        "entry_id": 2310055,
+        "team_name": "NetSix&Chill FC",
+        "manager": "Sabin Shrestha",
+        "element_id": 166,
+        "player_name": "N.Jackson",
+        "points": 2
       },
       {
         "entry_id": 4122498,
@@ -1663,6 +1663,14 @@
         "points": 8
       },
       {
+        "entry_id": 1664566,
+        "team_name": "BIR FC",
+        "manager": "Karna Karki",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 8
+      },
+      {
         "entry_id": 1548786,
         "team_name": "ThunderYeti",
         "manager": "Samir Gyawali",
@@ -1671,9 +1679,9 @@
         "points": 8
       },
       {
-        "entry_id": 1664566,
-        "team_name": "BIR FC",
-        "manager": "Karna Karki",
+        "entry_id": 464574,
+        "team_name": "The Carrick Masters",
+        "manager": "Mohan S Madai",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 8
@@ -1687,14 +1695,6 @@
         "points": 10
       },
       {
-        "entry_id": 464574,
-        "team_name": "The Carrick Masters",
-        "manager": "Mohan S Madai",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 8
-      },
-      {
         "entry_id": 36783,
         "team_name": "Kids to Unc's FC",
         "manager": "Bishal Neupane",
@@ -1706,6 +1706,14 @@
         "entry_id": 2253554,
         "team_name": "Soraaa",
         "manager": "Subigya Shah",
+        "element_id": 366,
+        "player_name": "Wirtz",
+        "points": 10
+      },
+      {
+        "entry_id": 254926,
+        "team_name": "Vrum Vrummmmmm",
+        "manager": "Mahesh Acharya",
         "element_id": 366,
         "player_name": "Wirtz",
         "points": 10
@@ -1725,14 +1733,6 @@
         "element_id": 166,
         "player_name": "N.Jackson",
         "points": 2
-      },
-      {
-        "entry_id": 254926,
-        "team_name": "Vrum Vrummmmmm",
-        "manager": "Mahesh Acharya",
-        "element_id": 366,
-        "player_name": "Wirtz",
-        "points": 10
       },
       {
         "entry_id": 1845615,
