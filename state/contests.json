@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-02T19:50:20.543653+00:00",
+  "generated_at": "2026-12-02T19:55:19.255679+00:00",
   "next_deadline": "2026-12-05T11:00:00Z",
   "current_gw": 13,
   "current_gw_finalized": false,
@@ -179,14 +179,14 @@
     },
     {
       "gw": 13,
-      "points": 25,
+      "points": 26,
       "shared": false,
       "provisional": true,
       "winners": [
         {
-          "entry_id": 165293,
-          "team_name": "Power",
-          "manager": "Arjun Prasai"
+          "entry_id": 500535,
+          "team_name": "Jhol Momo",
+          "manager": "Akash Shrestha"
         }
       ]
     }
@@ -271,13 +271,18 @@
     {
       "month": "December",
       "label": "December",
-      "points": 25,
-      "shared": false,
+      "points": 26,
+      "shared": true,
       "provisional": true,
       "gameweeks": [
         13
       ],
       "winners": [
+        {
+          "entry_id": 500535,
+          "team_name": "Jhol Momo",
+          "manager": "Akash Shrestha"
+        },
         {
           "entry_id": 165293,
           "team_name": "Power",
