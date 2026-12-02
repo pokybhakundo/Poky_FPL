@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:45:26.203494+00:00",
+  "generated_at": "2026-12-02T21:50:25.949253+00:00",
   "form": {
     "gws": [
       8,
@@ -350,6 +350,17 @@
       ]
     },
     {
+      "entry_id": 2310055,
+      "team_name": "NetSix&Chill FC",
+      "manager": "Sabin Shrestha",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        }
+      ]
+    },
+    {
       "entry_id": 75325,
       "team_name": "CuledBarca",
       "manager": "Kaushal Raj Ghimire",
@@ -361,17 +372,6 @@
         {
           "name": "wildcard",
           "gw": 4
-        }
-      ]
-    },
-    {
-      "entry_id": 2310055,
-      "team_name": "NetSix&Chill FC",
-      "manager": "Sabin Shrestha",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
         }
       ]
     },
@@ -850,30 +850,6 @@
       ]
     },
     {
-      "entry_id": 75325,
-      "team_name": "CuledBarca",
-      "manager": "Kaushal Raj Ghimire",
-      "starters": [
-        "Kinsky",
-        "Hill",
-        "Virgil",
-        "De Cuyper",
-        "Van Hecke",
-        "Wirtz",
-        "Tavernier",
-        "Gomez",
-        "Palmer",
-        "N.Jackson",
-        "Haaland"
-      ],
-      "bench": [
-        "Verbruggen",
-        "\u00d8degaard",
-        "Calvert-Lewin",
-        "Muharemovi\u0107"
-      ]
-    },
-    {
       "entry_id": 2310055,
       "team_name": "NetSix&Chill FC",
       "manager": "Sabin Shrestha",
@@ -895,6 +871,30 @@
         "Ajer",
         "van Ewijk",
         "Barnes"
+      ]
+    },
+    {
+      "entry_id": 75325,
+      "team_name": "CuledBarca",
+      "manager": "Kaushal Raj Ghimire",
+      "starters": [
+        "Kinsky",
+        "Hill",
+        "Virgil",
+        "De Cuyper",
+        "Van Hecke",
+        "Wirtz",
+        "Tavernier",
+        "Gomez",
+        "Palmer",
+        "N.Jackson",
+        "Haaland"
+      ],
+      "bench": [
+        "Verbruggen",
+        "\u00d8degaard",
+        "Calvert-Lewin",
+        "Muharemovi\u0107"
       ]
     },
     {
@@ -1623,20 +1623,20 @@
         "points": 8
       },
       {
-        "entry_id": 75325,
-        "team_name": "CuledBarca",
-        "manager": "Kaushal Raj Ghimire",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 8
-      },
-      {
         "entry_id": 2310055,
         "team_name": "NetSix&Chill FC",
         "manager": "Sabin Shrestha",
         "element_id": 166,
         "player_name": "N.Jackson",
         "points": 2
+      },
+      {
+        "entry_id": 75325,
+        "team_name": "CuledBarca",
+        "manager": "Kaushal Raj Ghimire",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 8
       },
       {
         "entry_id": 4122498,
