@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-02T21:55:16.206648+00:00",
+  "generated_at": "2026-12-02T22:00:28.902605+00:00",
   "next_deadline": "2026-12-05T11:00:00Z",
   "current_gw": 13,
   "current_gw_finalized": false,
@@ -179,14 +179,14 @@
     },
     {
       "gw": 13,
-      "points": 65,
+      "points": 66,
       "shared": false,
       "provisional": true,
       "winners": [
         {
-          "entry_id": 165293,
-          "team_name": "Power",
-          "manager": "Arjun Prasai"
+          "entry_id": 1845615,
+          "team_name": "Kylian Dictator",
+          "manager": "Rakesh Itani"
         }
       ]
     }
@@ -271,7 +271,7 @@
     {
       "month": "December",
       "label": "December",
-      "points": 65,
+      "points": 66,
       "shared": false,
       "provisional": true,
       "gameweeks": [
@@ -279,9 +279,9 @@
       ],
       "winners": [
         {
-          "entry_id": 165293,
-          "team_name": "Power",
-          "manager": "Arjun Prasai"
+          "entry_id": 1845615,
+          "team_name": "Kylian Dictator",
+          "manager": "Rakesh Itani"
         }
       ]
     }
