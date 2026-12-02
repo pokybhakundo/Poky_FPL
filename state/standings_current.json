@@ -1,6 +1,6 @@
 {
   "gw": 13,
-  "generated_at": "2026-12-02T19:40:24.293413+00:00",
+  "generated_at": "2026-12-02T19:45:24.169722+00:00",
   "classic": [
     {
       "rank": 1,
@@ -15,16 +15,16 @@
       "entry_id": 33334,
       "team_name": "Not too Xabi",
       "manager": "Swapnil Tiwari",
-      "gw_points": 6,
-      "total_points": 792
+      "gw_points": 11,
+      "total_points": 797
     },
     {
       "rank": 3,
       "entry_id": 3309536,
       "team_name": "Everest Eleven",
       "manager": "Anil Ghimire",
-      "gw_points": 5,
-      "total_points": 775
+      "gw_points": 10,
+      "total_points": 780
     },
     {
       "rank": 4,
@@ -36,19 +36,19 @@
     },
     {
       "rank": 5,
+      "entry_id": 75325,
+      "team_name": "CuledBarca",
+      "manager": "Kaushal Raj Ghimire",
+      "gw_points": 10,
+      "total_points": 749
+    },
+    {
+      "rank": 6,
       "entry_id": 1575639,
       "team_name": "SpecialOne",
       "manager": "Ganesh Sapkota",
       "gw_points": 4,
       "total_points": 746
-    },
-    {
-      "rank": 6,
-      "entry_id": 75325,
-      "team_name": "CuledBarca",
-      "manager": "Kaushal Raj Ghimire",
-      "gw_points": 5,
-      "total_points": 744
     },
     {
       "rank": 7,
@@ -60,6 +60,14 @@
     },
     {
       "rank": 8,
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "gw_points": 14,
+      "total_points": 743
+    },
+    {
+      "rank": 9,
       "entry_id": 464574,
       "team_name": "The Carrick Masters",
       "manager": "Mohan S Madai",
@@ -67,7 +75,15 @@
       "total_points": 740
     },
     {
-      "rank": 9,
+      "rank": 10,
+      "entry_id": 4122498,
+      "team_name": "The Dawgsss",
+      "manager": "Rosham Sharma",
+      "gw_points": 11,
+      "total_points": 739
+    },
+    {
+      "rank": 11,
       "entry_id": 36783,
       "team_name": "Kids to Unc's FC",
       "manager": "Bishal Neupane",
@@ -75,28 +91,12 @@
       "total_points": 736
     },
     {
-      "rank": 10,
+      "rank": 12,
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
       "gw_points": 5,
       "total_points": 734
-    },
-    {
-      "rank": 10,
-      "entry_id": 4122498,
-      "team_name": "The Dawgsss",
-      "manager": "Rosham Sharma",
-      "gw_points": 6,
-      "total_points": 734
-    },
-    {
-      "rank": 12,
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
-      "gw_points": 4,
-      "total_points": 733
     },
     {
       "rank": 13,
@@ -116,6 +116,22 @@
     },
     {
       "rank": 15,
+      "entry_id": 254926,
+      "team_name": "Vrum Vrummmmmm",
+      "manager": "Mahesh Acharya",
+      "gw_points": 16,
+      "total_points": 729
+    },
+    {
+      "rank": 16,
+      "entry_id": 969893,
+      "team_name": "Team Utthan",
+      "manager": "Anit Yadav",
+      "gw_points": 11,
+      "total_points": 725
+    },
+    {
+      "rank": 17,
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
@@ -123,7 +139,7 @@
       "total_points": 724
     },
     {
-      "rank": 16,
+      "rank": 18,
       "entry_id": 1548786,
       "team_name": "ThunderYeti",
       "manager": "Samir Gyawali",
@@ -131,44 +147,28 @@
       "total_points": 723
     },
     {
-      "rank": 17,
-      "entry_id": 969893,
-      "team_name": "Team Utthan",
-      "manager": "Anit Yadav",
-      "gw_points": 6,
-      "total_points": 720
-    },
-    {
-      "rank": 18,
-      "entry_id": 254926,
-      "team_name": "Vrum Vrummmmmm",
-      "manager": "Mahesh Acharya",
-      "gw_points": 6,
-      "total_points": 719
-    },
-    {
       "rank": 19,
-      "entry_id": 395170,
-      "team_name": "Idaho Potatoes XI",
-      "manager": "Rajesh Baduwal",
-      "gw_points": 16,
-      "total_points": 717
-    },
-    {
-      "rank": 20,
       "entry_id": 2253554,
       "team_name": "Soraaa",
       "manager": "Subigya Shah",
-      "gw_points": 5,
-      "total_points": 713
+      "gw_points": 15,
+      "total_points": 723
+    },
+    {
+      "rank": 20,
+      "entry_id": 395170,
+      "team_name": "Idaho Potatoes XI",
+      "manager": "Rajesh Baduwal",
+      "gw_points": 21,
+      "total_points": 722
     },
     {
       "rank": 21,
       "entry_id": 2017811,
       "team_name": "HeavyMetal Areola",
       "manager": "Aayush Palikhel",
-      "gw_points": 7,
-      "total_points": 710
+      "gw_points": 12,
+      "total_points": 715
     },
     {
       "rank": 22,
@@ -180,6 +180,22 @@
     },
     {
       "rank": 23,
+      "entry_id": 2546180,
+      "team_name": "Pharaoh's Team",
+      "manager": "Don theGod",
+      "gw_points": 15,
+      "total_points": 686
+    },
+    {
+      "rank": 24,
+      "entry_id": 4048482,
+      "team_name": "Bhaire FC",
+      "manager": "Saujan Acharya",
+      "gw_points": 12,
+      "total_points": 686
+    },
+    {
+      "rank": 25,
       "entry_id": 5917809,
       "team_name": "Sanjeev's Team",
       "manager": "Sanjeev Niroula",
@@ -187,28 +203,12 @@
       "total_points": 684
     },
     {
-      "rank": 24,
-      "entry_id": 4048482,
-      "team_name": "Bhaire FC",
-      "manager": "Saujan Acharya",
-      "gw_points": 7,
-      "total_points": 681
-    },
-    {
-      "rank": 25,
-      "entry_id": 2546180,
-      "team_name": "Pharaoh's Team",
-      "manager": "Don theGod",
-      "gw_points": 5,
-      "total_points": 676
-    },
-    {
       "rank": 26,
       "entry_id": 500535,
       "team_name": "Jhol Momo",
       "manager": "Akash Shrestha",
-      "gw_points": 6,
-      "total_points": 671
+      "gw_points": 16,
+      "total_points": 681
     },
     {
       "rank": 27,
