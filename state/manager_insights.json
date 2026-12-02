@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:30:24.144980+00:00",
+  "generated_at": "2026-12-02T20:35:20.155190+00:00",
   "form": {
     "gws": [
       8,
@@ -607,17 +607,6 @@
       ]
     },
     {
-      "entry_id": 2017811,
-      "team_name": "HeavyMetal Areola",
-      "manager": "Aayush Palikhel",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        }
-      ]
-    },
-    {
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
@@ -625,6 +614,17 @@
         {
           "name": "wildcard",
           "gw": 9
+        }
+      ]
+    },
+    {
+      "entry_id": 2017811,
+      "team_name": "HeavyMetal Areola",
+      "manager": "Aayush Palikhel",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
         }
       ]
     },
@@ -1234,30 +1234,6 @@
       ]
     },
     {
-      "entry_id": 2017811,
-      "team_name": "HeavyMetal Areola",
-      "manager": "Aayush Palikhel",
-      "starters": [
-        "Roefs",
-        "Calafiori",
-        "De Cuyper",
-        "Davis",
-        "Wirtz",
-        "Neto",
-        "Tavernier",
-        "Gro\u00df",
-        "Isak",
-        "Evanilson",
-        "Haaland"
-      ],
-      "bench": [
-        "Palmer",
-        "Rice",
-        "Justin",
-        "van Ewijk"
-      ]
-    },
-    {
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
@@ -1279,6 +1255,30 @@
         "N.Jackson",
         "Barry",
         "Diop"
+      ]
+    },
+    {
+      "entry_id": 2017811,
+      "team_name": "HeavyMetal Areola",
+      "manager": "Aayush Palikhel",
+      "starters": [
+        "Roefs",
+        "Calafiori",
+        "De Cuyper",
+        "Davis",
+        "Wirtz",
+        "Neto",
+        "Tavernier",
+        "Gro\u00df",
+        "Isak",
+        "Evanilson",
+        "Haaland"
+      ],
+      "bench": [
+        "Palmer",
+        "Rice",
+        "Justin",
+        "van Ewijk"
       ]
     },
     {
@@ -1751,17 +1751,17 @@
         "points": 1
       },
       {
-        "entry_id": 2017811,
-        "team_name": "HeavyMetal Areola",
-        "manager": "Aayush Palikhel",
+        "entry_id": 1913463,
+        "team_name": "nkzzz_21",
+        "manager": "Nischal Koirala",
         "element_id": 379,
         "player_name": "Isak",
         "points": 1
       },
       {
-        "entry_id": 1913463,
-        "team_name": "nkzzz_21",
-        "manager": "Nischal Koirala",
+        "entry_id": 2017811,
+        "team_name": "HeavyMetal Areola",
+        "manager": "Aayush Palikhel",
         "element_id": 379,
         "player_name": "Isak",
         "points": 1
@@ -1828,7 +1828,7 @@
         "manager": "Rijan Bajagain",
         "element_id": 40,
         "player_name": "Rogers",
-        "points": 2
+        "points": 4
       },
       {
         "entry_id": 2798038,
@@ -1836,7 +1836,7 @@
         "manager": "Abhishek Jaiswal",
         "element_id": 40,
         "player_name": "Rogers",
-        "points": 2
+        "points": 4
       },
       {
         "entry_id": 1955412,
@@ -1895,7 +1895,7 @@
       {
         "player_name": "Rogers",
         "count": 2,
-        "points": 2
+        "points": 4
       }
     ]
   }
