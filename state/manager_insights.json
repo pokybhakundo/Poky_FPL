@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:10:25.792862+00:00",
+  "generated_at": "2026-12-02T21:15:20.093653+00:00",
   "form": {
     "gws": [
       8,
@@ -437,6 +437,17 @@
       ]
     },
     {
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 6
+        }
+      ]
+    },
+    {
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
@@ -449,17 +460,6 @@
           "name": "freehit",
           "gw": 5
         },
-        {
-          "name": "wildcard",
-          "gw": 6
-        }
-      ]
-    },
-    {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
-      "chips": [
         {
           "name": "wildcard",
           "gw": 6
@@ -630,17 +630,6 @@
       ]
     },
     {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 9
-        }
-      ]
-    },
-    {
       "entry_id": 2017811,
       "team_name": "HeavyMetal Areola",
       "manager": "Aayush Palikhel",
@@ -648,6 +637,17 @@
         {
           "name": "3xc",
           "gw": 3
+        }
+      ]
+    },
+    {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 9
         }
       ]
     },
@@ -970,30 +970,6 @@
       ]
     },
     {
-      "entry_id": 1664566,
-      "team_name": "BIR FC",
-      "manager": "Karna Karki",
-      "starters": [
-        "Kinsky",
-        "Hall",
-        "Van Hecke",
-        "De Cuyper",
-        "Rogers",
-        "Tavernier",
-        "Barnes",
-        "Palmer",
-        "Haaland",
-        "Calvert-Lewin",
-        "Evanilson"
-      ],
-      "bench": [
-        "Raya",
-        "Muharemovi\u0107",
-        "Calafiori",
-        "Gro\u00df"
-      ]
-    },
-    {
       "entry_id": 1595343,
       "team_name": "Janta Tanna Chahncha",
       "manager": "Ankit Bhaukajee",
@@ -1015,6 +991,30 @@
         "Muharemovi\u0107",
         "Egan",
         "M.Sangar\u00e9"
+      ]
+    },
+    {
+      "entry_id": 1664566,
+      "team_name": "BIR FC",
+      "manager": "Karna Karki",
+      "starters": [
+        "Kinsky",
+        "Hall",
+        "Van Hecke",
+        "De Cuyper",
+        "Rogers",
+        "Tavernier",
+        "Barnes",
+        "Palmer",
+        "Haaland",
+        "Calvert-Lewin",
+        "Evanilson"
+      ],
+      "bench": [
+        "Raya",
+        "Muharemovi\u0107",
+        "Calafiori",
+        "Gro\u00df"
       ]
     },
     {
@@ -1138,30 +1138,6 @@
       ]
     },
     {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "starters": [
-        "Kinsky",
-        "Calafiori",
-        "Konsa",
-        "De Cuyper",
-        "Palmer",
-        "Rogers",
-        "Gro\u00df",
-        "Tavernier",
-        "Haaland",
-        "Evanilson",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Verbruggen",
-        "Mbeumo",
-        "Thomas",
-        "Maguire"
-      ]
-    },
-    {
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
@@ -1183,6 +1159,30 @@
         "Barry",
         "Konsa",
         "Muharemovi\u0107"
+      ]
+    },
+    {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "starters": [
+        "Kinsky",
+        "Calafiori",
+        "Konsa",
+        "De Cuyper",
+        "Palmer",
+        "Rogers",
+        "Gro\u00df",
+        "Tavernier",
+        "Haaland",
+        "Evanilson",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Verbruggen",
+        "Mbeumo",
+        "Thomas",
+        "Maguire"
       ]
     },
     {
@@ -1258,30 +1258,6 @@
       ]
     },
     {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "starters": [
-        "Kinsky",
-        "Van Hecke",
-        "De Cuyper",
-        "Hill",
-        "Vuskovic",
-        "Rogers",
-        "Gro\u00df",
-        "Tavernier",
-        "Belloumi",
-        "Palmer",
-        "Isak"
-      ],
-      "bench": [
-        "Raya",
-        "N.Jackson",
-        "Barry",
-        "Diop"
-      ]
-    },
-    {
       "entry_id": 2017811,
       "team_name": "HeavyMetal Areola",
       "manager": "Aayush Palikhel",
@@ -1303,6 +1279,30 @@
         "Rice",
         "Justin",
         "van Ewijk"
+      ]
+    },
+    {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "starters": [
+        "Kinsky",
+        "Van Hecke",
+        "De Cuyper",
+        "Hill",
+        "Vuskovic",
+        "Rogers",
+        "Gro\u00df",
+        "Tavernier",
+        "Belloumi",
+        "Palmer",
+        "Isak"
+      ],
+      "bench": [
+        "Raya",
+        "N.Jackson",
+        "Barry",
+        "Diop"
       ]
     },
     {
@@ -1663,20 +1663,20 @@
         "points": 8
       },
       {
-        "entry_id": 1664566,
-        "team_name": "BIR FC",
-        "manager": "Karna Karki",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 8
-      },
-      {
         "entry_id": 1595343,
         "team_name": "Janta Tanna Chahncha",
         "manager": "Ankit Bhaukajee",
         "element_id": 366,
         "player_name": "Wirtz",
         "points": 10
+      },
+      {
+        "entry_id": 1664566,
+        "team_name": "BIR FC",
+        "manager": "Karna Karki",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 8
       },
       {
         "entry_id": 464574,
@@ -1719,20 +1719,20 @@
         "points": 8
       },
       {
-        "entry_id": 3769764,
-        "team_name": "XabiBaby",
-        "manager": "Rikesh Puri",
-        "element_id": 166,
-        "player_name": "N.Jackson",
-        "points": 1
-      },
-      {
         "entry_id": 254926,
         "team_name": "Vrum Vrummmmmm",
         "manager": "Mahesh Acharya",
         "element_id": 366,
         "player_name": "Wirtz",
         "points": 10
+      },
+      {
+        "entry_id": 3769764,
+        "team_name": "XabiBaby",
+        "manager": "Rikesh Puri",
+        "element_id": 166,
+        "player_name": "N.Jackson",
+        "points": 1
       },
       {
         "entry_id": 2253554,
@@ -1759,17 +1759,17 @@
         "points": 8
       },
       {
-        "entry_id": 1913463,
-        "team_name": "nkzzz_21",
-        "manager": "Nischal Koirala",
+        "entry_id": 2017811,
+        "team_name": "HeavyMetal Areola",
+        "manager": "Aayush Palikhel",
         "element_id": 379,
         "player_name": "Isak",
         "points": 2
       },
       {
-        "entry_id": 2017811,
-        "team_name": "HeavyMetal Areola",
-        "manager": "Aayush Palikhel",
+        "entry_id": 1913463,
+        "team_name": "nkzzz_21",
+        "manager": "Nischal Koirala",
         "element_id": 379,
         "player_name": "Isak",
         "points": 2
