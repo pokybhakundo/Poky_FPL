@@ -1,6 +1,6 @@
 {
   "gw": 13,
-  "generated_at": "2026-12-03T21:35:18.281200+00:00",
+  "generated_at": "2026-12-03T21:40:25.105844+00:00",
   "classic": [
     {
       "rank": 1,
@@ -23,16 +23,16 @@
       "entry_id": 3309536,
       "team_name": "Everest Eleven",
       "manager": "Anil Ghimire",
-      "gw_points": 40,
-      "total_points": 810
+      "gw_points": 41,
+      "total_points": 811
     },
     {
       "rank": 4,
       "entry_id": 75325,
       "team_name": "CuledBarca",
       "manager": "Kaushal Raj Ghimire",
-      "gw_points": 51,
-      "total_points": 790
+      "gw_points": 52,
+      "total_points": 791
     },
     {
       "rank": 5,
@@ -44,6 +44,14 @@
     },
     {
       "rank": 6,
+      "entry_id": 1664566,
+      "team_name": "BIR FC",
+      "manager": "Karna Karki",
+      "gw_points": 51,
+      "total_points": 780
+    },
+    {
+      "rank": 7,
       "entry_id": 1548786,
       "team_name": "ThunderYeti",
       "manager": "Samir Gyawali",
@@ -51,15 +59,15 @@
       "total_points": 779
     },
     {
-      "rank": 7,
-      "entry_id": 1664566,
-      "team_name": "BIR FC",
-      "manager": "Karna Karki",
-      "gw_points": 50,
-      "total_points": 779
+      "rank": 8,
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
+      "gw_points": 38,
+      "total_points": 778
     },
     {
-      "rank": 8,
+      "rank": 9,
       "entry_id": 1575639,
       "team_name": "SpecialOne",
       "manager": "Ganesh Sapkota",
@@ -67,15 +75,15 @@
       "total_points": 777
     },
     {
-      "rank": 9,
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
-      "gw_points": 37,
-      "total_points": 777
+      "rank": 10,
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "gw_points": 46,
+      "total_points": 775
     },
     {
-      "rank": 10,
+      "rank": 11,
       "entry_id": 4122498,
       "team_name": "The Dawgsss",
       "manager": "Rosham Sharma",
@@ -83,18 +91,10 @@
       "total_points": 775
     },
     {
-      "rank": 11,
+      "rank": 12,
       "entry_id": 464574,
       "team_name": "The Carrick Masters",
       "manager": "Mohan S Madai",
-      "gw_points": 45,
-      "total_points": 774
-    },
-    {
-      "rank": 11,
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
       "gw_points": 45,
       "total_points": 774
     },
@@ -103,11 +103,19 @@
       "entry_id": 36783,
       "team_name": "Kids to Unc's FC",
       "manager": "Bishal Neupane",
-      "gw_points": 44,
-      "total_points": 766
+      "gw_points": 45,
+      "total_points": 767
     },
     {
       "rank": 14,
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
+      "gw_points": 39,
+      "total_points": 765
+    },
+    {
+      "rank": 15,
       "entry_id": 2253554,
       "team_name": "Soraaa",
       "manager": "Subigya Shah",
@@ -115,7 +123,7 @@
       "total_points": 764
     },
     {
-      "rank": 15,
+      "rank": 16,
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
@@ -123,28 +131,20 @@
       "total_points": 764
     },
     {
-      "rank": 16,
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
-      "gw_points": 38,
-      "total_points": 764
-    },
-    {
       "rank": 17,
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
-      "gw_points": 48,
-      "total_points": 762
+      "gw_points": 49,
+      "total_points": 763
     },
     {
       "rank": 18,
       "entry_id": 3769764,
       "team_name": "XabiBaby",
       "manager": "Rikesh Puri",
-      "gw_points": 29,
-      "total_points": 759
+      "gw_points": 30,
+      "total_points": 760
     },
     {
       "rank": 19,
@@ -159,8 +159,8 @@
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
-      "gw_points": 34,
-      "total_points": 753
+      "gw_points": 35,
+      "total_points": 754
     },
     {
       "rank": 21,
@@ -180,19 +180,19 @@
     },
     {
       "rank": 23,
+      "entry_id": 2546180,
+      "team_name": "Pharaoh's Team",
+      "manager": "Don theGod",
+      "gw_points": 49,
+      "total_points": 720
+    },
+    {
+      "rank": 24,
       "entry_id": 4048482,
       "team_name": "Bhaire FC",
       "manager": "Saujan Acharya",
       "gw_points": 46,
       "total_points": 720
-    },
-    {
-      "rank": 24,
-      "entry_id": 2546180,
-      "team_name": "Pharaoh's Team",
-      "manager": "Don theGod",
-      "gw_points": 48,
-      "total_points": 719
     },
     {
       "rank": 25,
@@ -204,18 +204,18 @@
     },
     {
       "rank": 26,
+      "entry_id": 165293,
+      "team_name": "Power",
+      "manager": "Arjun Prasai",
+      "gw_points": 74,
+      "total_points": 706
+    },
+    {
+      "rank": 27,
       "entry_id": 5917809,
       "team_name": "Sanjeev's Team",
       "manager": "Sanjeev Niroula",
       "gw_points": 28,
-      "total_points": 705
-    },
-    {
-      "rank": 27,
-      "entry_id": 165293,
-      "team_name": "Power",
-      "manager": "Arjun Prasai",
-      "gw_points": 73,
       "total_points": 705
     },
     {
@@ -247,16 +247,16 @@
       "entry_id": 1955412,
       "team_name": "MAGA",
       "manager": "MESSI GOAT",
-      "gw_points": 32,
-      "total_points": 681
+      "gw_points": 33,
+      "total_points": 682
     },
     {
       "rank": 32,
       "entry_id": 558137,
       "team_name": "Morethrillesschill11",
       "manager": "Rajiv Bhandari",
-      "gw_points": 43,
-      "total_points": 666
+      "gw_points": 44,
+      "total_points": 667
     },
     {
       "rank": 33,
