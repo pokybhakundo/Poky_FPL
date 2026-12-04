@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:20:28.534935+00:00",
+  "generated_at": "2026-12-04T10:25:25.669357+00:00",
   "form": {
     "gws": [
       8,
@@ -783,20 +783,20 @@
       "manager": "Biraj Shakya",
       "starters": [
         "Raya",
-        "Van Hecke",
         "Virgil",
-        "Konsa",
+        "Van Hecke",
         "De Cuyper",
-        "Rogers",
-        "Tavernier",
+        "Gro\u00df",
         "Palmer",
-        "Calvert-Lewin",
+        "Tavernier",
+        "Rogers",
         "N.Jackson",
-        "Haaland"
+        "Haaland",
+        "Calvert-Lewin"
       ],
       "bench": [
         "Lecomte",
-        "Gro\u00df",
+        "Konsa",
         "Muharemovi\u0107",
         "Slater"
       ]
@@ -833,18 +833,18 @@
         "Kinsky",
         "Van Hecke",
         "Virgil",
-        "Konsa",
-        "Wirtz",
-        "Tavernier",
+        "De Cuyper",
         "Rogers",
         "Gro\u00df",
+        "Tavernier",
+        "Wirtz",
         "Haaland",
-        "N.Jackson",
-        "Evanilson"
+        "Evanilson",
+        "N.Jackson"
       ],
       "bench": [
         "Raya",
-        "De Cuyper",
+        "Konsa",
         "Manzambi",
         "Silva"
       ]
@@ -879,20 +879,20 @@
       "manager": "Sabin Shrestha",
       "starters": [
         "Raya",
-        "De Cuyper",
         "Van Hecke",
-        "Calafiori",
+        "De Cuyper",
+        "Ajer",
         "Tavernier",
         "Palmer",
-        "Gro\u00df",
         "Manzambi",
-        "N.Jackson",
+        "Gro\u00df",
         "Isak",
-        "Haaland"
+        "Haaland",
+        "N.Jackson"
       ],
       "bench": [
         "Austin",
-        "Ajer",
+        "Calafiori",
         "van Ewijk",
         "Barnes"
       ]
@@ -951,21 +951,21 @@
       "manager": "Prashant Guragai",
       "starters": [
         "Kinsky",
-        "Konsa",
         "De Cuyper",
         "Hall",
+        "Mykolenko",
+        "Tavernier",
         "Rogers",
         "\u00d8degaard",
-        "Palmer",
         "Manzambi",
-        "Tavernier",
+        "Palmer",
         "Haaland",
         "Evanilson"
       ],
       "bench": [
         "Leno",
         "Calafiori",
-        "Mykolenko",
+        "Konsa",
         "Kostoulas"
       ]
     },
@@ -975,21 +975,21 @@
       "manager": "Ganesh Sapkota",
       "starters": [
         "Raya",
+        "Thomas",
         "Van Hecke",
-        "Calafiori",
         "De Cuyper",
         "Palmer",
-        "Rogers",
-        "Gro\u00df",
         "Tavernier",
         "Manzambi",
+        "Rogers",
+        "Gro\u00df",
         "Haaland",
         "N.Jackson"
       ],
       "bench": [
         "Dubravka",
         "Egan",
-        "Thomas",
+        "Calafiori",
         "Jo\u00e3o Pedro"
       ]
     },
@@ -1000,19 +1000,19 @@
       "starters": [
         "Kinsky",
         "De Cuyper",
-        "Calafiori",
+        "Muharemovi\u0107",
         "Van Hecke",
         "Rogers",
         "Tavernier",
-        "Gro\u00df",
         "Wirtz",
-        "Evanilson",
+        "Gro\u00df",
+        "N.Jackson",
         "Haaland",
-        "N.Jackson"
+        "Evanilson"
       ],
       "bench": [
         "Raya",
-        "Muharemovi\u0107",
+        "Calafiori",
         "Egan",
         "M.Sangar\u00e9"
       ]
@@ -1023,21 +1023,21 @@
       "manager": "Rosham Sharma",
       "starters": [
         "Martinez",
-        "Konsa",
+        "Davis",
         "Gabriel",
         "De Cuyper",
         "Tavernier",
-        "Palmer",
-        "Rogers",
         "Wirtz",
+        "Rogers",
+        "Palmer",
+        "Kostoulas",
         "Barry",
-        "Haaland",
-        "Kostoulas"
+        "Haaland"
       ],
       "bench": [
         "Zetterer",
         "Slater",
-        "Davis",
+        "Konsa",
         "Muharemovi\u0107"
       ]
     },
@@ -1047,21 +1047,21 @@
       "manager": "Mohan S Madai",
       "starters": [
         "Verbruggen",
-        "Calafiori",
         "Van Hecke",
         "Thomas",
-        "B.Fernandes",
-        "Rogers",
-        "Tavernier",
-        "Gro\u00df",
+        "De Cuyper",
         "McGinn",
-        "N.Jackson",
-        "Haaland"
+        "B.Fernandes",
+        "Tavernier",
+        "Rogers",
+        "Gro\u00df",
+        "Haaland",
+        "N.Jackson"
       ],
       "bench": [
         "Palmer",
         "Gonzalo",
-        "De Cuyper",
+        "Calafiori",
         "Affengruber"
       ]
     },
@@ -1071,7 +1071,7 @@
       "manager": "Bishal Neupane",
       "starters": [
         "Kinsky",
-        "Calafiori",
+        "Muharemovi\u0107",
         "De Cuyper",
         "Thomas",
         "Gro\u00df",
@@ -1085,7 +1085,7 @@
       "bench": [
         "Raya",
         "King",
-        "Muharemovi\u0107",
+        "Calafiori",
         "Egan"
       ]
     },
@@ -1119,21 +1119,21 @@
       "manager": "Subigya Shah",
       "starters": [
         "Verbruggen",
-        "Calafiori",
         "Ajayi",
+        "Justin",
         "De Cuyper",
-        "Cunha",
-        "Gro\u00df",
-        "Wirtz",
         "Tavernier",
-        "Haaland",
+        "Cunha",
+        "Wirtz",
+        "Gro\u00df",
         "Evanilson",
-        "Isak"
+        "Isak",
+        "Haaland"
       ],
       "bench": [
         "Kelleher",
         "Belloumi",
-        "Justin",
+        "Calafiori",
         "Kayode"
       ]
     },
@@ -1143,22 +1143,22 @@
       "manager": "Mahesh Acharya",
       "starters": [
         "Verbruggen",
-        "Davis",
-        "Calafiori",
+        "Muharemovi\u0107",
         "Van Hecke",
-        "Tavernier",
-        "Gro\u00df",
-        "Rogers",
-        "Wirtz",
+        "Davis",
         "Mbeumo",
-        "Isak",
-        "Haaland"
+        "Rogers",
+        "Gro\u00df",
+        "Wirtz",
+        "Tavernier",
+        "Haaland",
+        "Isak"
       ],
       "bench": [
         "Forster",
         "Barry",
         "Konsa",
-        "Muharemovi\u0107"
+        "Calafiori"
       ]
     },
     {
@@ -1167,22 +1167,22 @@
       "manager": "Anit Yadav",
       "starters": [
         "Kinsky",
+        "Silva",
+        "De Cuyper",
         "Jacquet",
-        "Calafiori",
-        "Konsa",
-        "Wirtz",
-        "Rogers",
-        "Gro\u00df",
         "Gibbs-White",
+        "Gro\u00df",
         "Tavernier",
+        "Rogers",
+        "Wirtz",
         "Haaland",
         "Evanilson"
       ],
       "bench": [
         "Verbruggen",
         "N.Jackson",
-        "Silva",
-        "De Cuyper"
+        "Calafiori",
+        "Konsa"
       ]
     },
     {
@@ -1191,21 +1191,21 @@
       "manager": "Rikesh Puri",
       "starters": [
         "Kinsky",
-        "Calafiori",
+        "Thomas",
         "Konsa",
         "De Cuyper",
         "Palmer",
         "Rogers",
-        "Gro\u00df",
         "Tavernier",
+        "Gro\u00df",
         "Haaland",
-        "Evanilson",
-        "N.Jackson"
+        "N.Jackson",
+        "Evanilson"
       ],
       "bench": [
         "Verbruggen",
         "Mbeumo",
-        "Thomas",
+        "Calafiori",
         "Maguire"
       ]
     },
@@ -1215,21 +1215,21 @@
       "manager": "Rakesh Itani",
       "starters": [
         "Raya",
-        "De Cuyper",
+        "Mykolenko",
         "Gvardiol",
-        "Calafiori",
-        "Gro\u00df",
+        "De Cuyper",
+        "Barnes",
         "Tavernier",
         "Gibbs-White",
-        "Barnes",
-        "Haaland",
+        "Gro\u00df",
         "Evanilson",
+        "Haaland",
         "N.Jackson"
       ],
       "bench": [
         "Horn\u00ed\u010dek",
         "Gomez",
-        "Mykolenko",
+        "Calafiori",
         "Mitchell"
       ]
     },
@@ -1287,21 +1287,21 @@
       "manager": "Aayush Palikhel",
       "starters": [
         "Roefs",
-        "Calafiori",
-        "De Cuyper",
+        "Justin",
         "Davis",
+        "De Cuyper",
         "Wirtz",
-        "Neto",
-        "Tavernier",
         "Gro\u00df",
+        "Tavernier",
+        "Neto",
         "Isak",
-        "Evanilson",
-        "Haaland"
+        "Haaland",
+        "Evanilson"
       ],
       "bench": [
         "Palmer",
         "Rice",
-        "Justin",
+        "Calafiori",
         "van Ewijk"
       ]
     },
@@ -1311,22 +1311,22 @@
       "manager": "Don theGod",
       "starters": [
         "Kinsky",
-        "Egan",
-        "Calafiori",
+        "Davis",
         "Gu\u00e9hi",
-        "McGinn",
+        "Vuskovic",
         "Tavernier",
-        "\u00d8degaard",
         "Wirtz",
-        "N.Jackson",
+        "\u00d8degaard",
+        "McGinn",
         "Haaland",
-        "Isak"
+        "Isak",
+        "N.Jackson"
       ],
       "bench": [
         "Dubravka",
         "Gro\u00df",
-        "Davis",
-        "Vuskovic"
+        "Calafiori",
+        "Egan"
       ]
     },
     {
@@ -1335,21 +1335,21 @@
       "manager": "Saujan Acharya",
       "starters": [
         "Sels",
-        "Konsa",
         "Virgil",
-        "Calafiori",
+        "Ajer",
+        "Hall",
         "Wirtz",
-        "Gro\u00df",
         "Belloumi",
+        "Gro\u00df",
         "Ndiaye",
-        "N.Jackson",
         "Evanilson",
-        "Haaland"
+        "Haaland",
+        "N.Jackson"
       ],
       "bench": [
         "Verbruggen",
-        "Ajer",
-        "Hall",
+        "Konsa",
+        "Calafiori",
         "E.Le F\u00e9e"
       ]
     },
@@ -1359,22 +1359,22 @@
       "manager": "Akash Shrestha",
       "starters": [
         "Tzolakis",
-        "De Cuyper",
+        "Thomas",
         "Jacquet",
-        "Calafiori",
+        "De Cuyper",
         "B.Fernandes",
         "Manzambi",
         "Wirtz",
         "Rogers",
-        "Haaland",
         "Barry",
+        "Haaland",
         "Evanilson"
       ],
       "bench": [
         "Verbruggen",
         "Belloumi",
         "Egan",
-        "Thomas"
+        "Calafiori"
       ]
     },
     {
@@ -1407,21 +1407,21 @@
       "manager": "Sanjeev Niroula",
       "starters": [
         "Raya",
-        "Calafiori",
+        "Gu\u00e9hi",
         "Mitchell",
         "Davis",
         "Palmer",
         "B.Fernandes",
         "Gro\u00df",
         "Slater",
-        "Jo\u00e3o Pedro",
+        "Gomez",
         "Haaland",
         "Delap"
       ],
       "bench": [
         "Palmer",
-        "Gomez",
-        "Gu\u00e9hi",
+        "Jo\u00e3o Pedro",
+        "Calafiori",
         "van Ewijk"
       ]
     },
@@ -1433,8 +1433,8 @@
         "Raya",
         "De Cuyper",
         "Hall",
-        "Konsa",
-        "Calafiori",
+        "Gvardiol",
+        "M.Sangar\u00e9",
         "Mbeumo",
         "Gro\u00df",
         "Rogers",
@@ -1444,8 +1444,8 @@
       ],
       "bench": [
         "Dubravka",
-        "M.Sangar\u00e9",
-        "Gvardiol",
+        "Calafiori",
+        "Konsa",
         "Belloumi"
       ]
     },
@@ -1455,21 +1455,21 @@
       "manager": "Rijan Bajagain",
       "starters": [
         "Trafford",
-        "De Cuyper",
-        "Konsa",
+        "Vuskovic",
         "Silva",
-        "Palmer",
-        "Rogers",
+        "De Cuyper",
         "Szoboszlai",
         "Gro\u00df",
         "Manzambi",
+        "Rogers",
+        "Palmer",
         "Haaland",
         "N.Jackson"
       ],
       "bench": [
         "Dubravka",
         "Barry",
-        "Vuskovic",
+        "Konsa",
         "Muharemovi\u0107"
       ]
     },
@@ -1479,20 +1479,20 @@
       "manager": "Abhishek Jaiswal",
       "starters": [
         "Verbruggen",
+        "Egan",
         "Bogle",
         "Gvardiol",
-        "Egan",
-        "Mbeumo",
+        "\u00d8degaard",
         "Rogers",
+        "Mbeumo",
         "Tavernier",
-        "Gakpo",
-        "Calvert-Lewin",
         "Haaland",
-        "Jo\u00e3o Pedro"
+        "Jo\u00e3o Pedro",
+        "Calvert-Lewin"
       ],
       "bench": [
         "Kinsky",
-        "\u00d8degaard",
+        "Gakpo",
         "Maguire",
         "Calafiori"
       ]
@@ -1527,22 +1527,22 @@
       "manager": "Rajiv Bhandari",
       "starters": [
         "Kinsky",
-        "De Cuyper",
+        "Hume",
         "Van de Ven",
-        "Wan-Bissaka",
-        "Rayan",
-        "Kudus",
-        "Palmer",
-        "Cherki",
+        "De Cuyper",
+        "N.Williams",
         "Amad",
-        "N.Jackson",
-        "Haaland"
+        "Rayan",
+        "Palmer",
+        "Kudus",
+        "Haaland",
+        "N.Jackson"
       ],
       "bench": [
         "Leno",
         "Jo\u00e3o Pedro",
-        "Hume",
-        "N.Williams"
+        "Wan-Bissaka",
+        "Cherki"
       ]
     },
     {
@@ -1553,20 +1553,20 @@
         "Suzuki",
         "De Cuyper",
         "Van Hecke",
-        "Calafiori",
+        "van Ewijk",
+        "Ajayi",
         "Rogers",
         "Palmer",
-        "Cherki",
-        "Gro\u00df",
         "Cunha",
-        "Jo\u00e3o Pedro",
+        "Gro\u00df",
+        "Delap",
         "Haaland"
       ],
       "bench": [
         "Austin",
-        "Delap",
-        "van Ewijk",
-        "Ajayi"
+        "Cherki",
+        "Calafiori",
+        "Jo\u00e3o Pedro"
       ]
     },
     {
@@ -1575,8 +1575,8 @@
       "manager": "Rajendra Shrestha",
       "starters": [
         "Tzolakis",
-        "Calafiori",
-        "Konsa",
+        "van Ewijk",
+        "Diop",
         "Justin",
         "Rogers",
         "B.Fernandes",
@@ -1588,8 +1588,8 @@
       ],
       "bench": [
         "Verbruggen",
-        "van Ewijk",
-        "Diop",
+        "Calafiori",
+        "Konsa",
         "Hughes"
       ]
     }
