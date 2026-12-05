@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:35:20.268760+00:00",
+  "generated_at": "2026-12-05T15:40:26.983938+00:00",
   "form": {
     "gws": [
       9,
@@ -521,17 +521,6 @@
       ]
     },
     {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 6
-        }
-      ]
-    },
-    {
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
@@ -543,6 +532,17 @@
         {
           "name": "bboost",
           "gw": 4
+        }
+      ]
+    },
+    {
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 6
         }
       ]
     },
@@ -577,21 +577,6 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 4
-        },
-        {
-          "name": "3xc",
-          "gw": 7
-        }
-      ]
-    },
-    {
       "entry_id": 2253554,
       "team_name": "Soraaa",
       "manager": "Subigya Shah",
@@ -603,6 +588,21 @@
         {
           "name": "3xc",
           "gw": 4
+        }
+      ]
+    },
+    {
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 4
+        },
+        {
+          "name": "3xc",
+          "gw": 7
         }
       ]
     },
@@ -1097,30 +1097,6 @@
       ]
     },
     {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
-      "starters": [
-        "Kinsky",
-        "Hall",
-        "Silva",
-        "Muharemovi\u0107",
-        "Barnes",
-        "Tavernier",
-        "Gro\u00df",
-        "Wirtz",
-        "Evanilson",
-        "Haaland",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Raya",
-        "De Cuyper",
-        "Van Hecke",
-        "M.Sangar\u00e9"
-      ]
-    },
-    {
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
@@ -1142,6 +1118,30 @@
         "Gibbs-White",
         "Calafiori",
         "Konsa"
+      ]
+    },
+    {
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "starters": [
+        "Kinsky",
+        "Hall",
+        "Silva",
+        "Muharemovi\u0107",
+        "Barnes",
+        "Tavernier",
+        "Gro\u00df",
+        "Wirtz",
+        "Evanilson",
+        "Haaland",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Raya",
+        "De Cuyper",
+        "Van Hecke",
+        "M.Sangar\u00e9"
       ]
     },
     {
@@ -1193,30 +1193,6 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
-      "starters": [
-        "Petrovi\u0107",
-        "Jacquet",
-        "De Cuyper",
-        "Muharemovi\u0107",
-        "Tavernier",
-        "Rogers",
-        "B.Fernandes",
-        "Gro\u00df",
-        "Evanilson",
-        "Haaland",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Kinsky",
-        "Schade",
-        "Van Hecke",
-        "Egan"
-      ]
-    },
-    {
       "entry_id": 2253554,
       "team_name": "Soraaa",
       "manager": "Subigya Shah",
@@ -1238,6 +1214,30 @@
         "Belloumi",
         "Justin",
         "Kayode"
+      ]
+    },
+    {
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
+      "starters": [
+        "Petrovi\u0107",
+        "Jacquet",
+        "De Cuyper",
+        "Muharemovi\u0107",
+        "Tavernier",
+        "Rogers",
+        "B.Fernandes",
+        "Gro\u00df",
+        "Evanilson",
+        "Haaland",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Kinsky",
+        "Schade",
+        "Van Hecke",
+        "Egan"
       ]
     },
     {
@@ -1385,30 +1385,6 @@
       ]
     },
     {
-      "entry_id": 2659214,
-      "team_name": "Yoro Wizard Harry",
-      "manager": "Aayush Jha",
-      "starters": [
-        "Trafford",
-        "Silva",
-        "Muharemovi\u0107",
-        "Hill",
-        "Hall",
-        "Wirtz",
-        "Barnes",
-        "Tavernier",
-        "N.Jackson",
-        "Haaland",
-        "Calvert-Lewin"
-      ],
-      "bench": [
-        "Kelleher",
-        "Maguire",
-        "Mbeumo",
-        "Alysson"
-      ]
-    },
-    {
       "entry_id": 4048482,
       "team_name": "Bhaire FC",
       "manager": "Saujan Acharya",
@@ -1430,6 +1406,30 @@
         "Ajer",
         "Hall",
         "E.Le F\u00e9e"
+      ]
+    },
+    {
+      "entry_id": 2659214,
+      "team_name": "Yoro Wizard Harry",
+      "manager": "Aayush Jha",
+      "starters": [
+        "Trafford",
+        "Silva",
+        "Muharemovi\u0107",
+        "Hill",
+        "Hall",
+        "Wirtz",
+        "Barnes",
+        "Tavernier",
+        "N.Jackson",
+        "Haaland",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Kelleher",
+        "Maguire",
+        "Mbeumo",
+        "Alysson"
       ]
     },
     {
@@ -1481,30 +1481,6 @@
       ]
     },
     {
-      "entry_id": 1966921,
-      "team_name": "FalamBottleKagaj",
-      "manager": "Rijan Bajagain",
-      "starters": [
-        "Trafford",
-        "De Cuyper",
-        "Muharemovi\u0107",
-        "Silva",
-        "Tavernier",
-        "Szoboszlai",
-        "Gro\u00df",
-        "Manzambi",
-        "Haaland",
-        "N.Jackson",
-        "Barry"
-      ],
-      "bench": [
-        "Dubravka",
-        "Rogers",
-        "Vuskovic",
-        "Konsa"
-      ]
-    },
-    {
       "entry_id": 2798038,
       "team_name": "CookedRice",
       "manager": "Abhishek Jaiswal",
@@ -1526,6 +1502,30 @@
         "\u00d8degaard",
         "Maguire",
         "Calafiori"
+      ]
+    },
+    {
+      "entry_id": 1966921,
+      "team_name": "FalamBottleKagaj",
+      "manager": "Rijan Bajagain",
+      "starters": [
+        "Trafford",
+        "De Cuyper",
+        "Muharemovi\u0107",
+        "Silva",
+        "Tavernier",
+        "Szoboszlai",
+        "Gro\u00df",
+        "Manzambi",
+        "Haaland",
+        "N.Jackson",
+        "Barry"
+      ],
+      "bench": [
+        "Dubravka",
+        "Rogers",
+        "Vuskovic",
+        "Konsa"
       ]
     },
     {
@@ -1726,17 +1726,17 @@
         "points": 0
       },
       {
-        "entry_id": 1595343,
-        "team_name": "Janta Tanna Chahncha",
-        "manager": "Ankit Bhaukajee",
+        "entry_id": 969893,
+        "team_name": "Team Utthan",
+        "manager": "Anit Yadav",
         "element_id": 453,
         "player_name": "Barnes",
         "points": 0
       },
       {
-        "entry_id": 969893,
-        "team_name": "Team Utthan",
-        "manager": "Anit Yadav",
+        "entry_id": 1595343,
+        "team_name": "Janta Tanna Chahncha",
+        "manager": "Ankit Bhaukajee",
         "element_id": 453,
         "player_name": "Barnes",
         "points": 0
@@ -1758,20 +1758,20 @@
         "points": 0
       },
       {
-        "entry_id": 228817,
-        "team_name": "4toothee1",
-        "manager": "shakti karki",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 0
-      },
-      {
         "entry_id": 2253554,
         "team_name": "Soraaa",
         "manager": "Subigya Shah",
         "element_id": 366,
         "player_name": "Wirtz",
         "points": 2
+      },
+      {
+        "entry_id": 228817,
+        "team_name": "4toothee1",
+        "manager": "shakti karki",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 0
       },
       {
         "entry_id": 1845615,
@@ -1803,7 +1803,7 @@
         "manager": "Rajesh Baduwal",
         "element_id": 68,
         "player_name": "Tavernier",
-        "points": 3
+        "points": 2
       },
       {
         "entry_id": 2546180,
@@ -1822,17 +1822,17 @@
         "points": 0
       },
       {
-        "entry_id": 2659214,
-        "team_name": "Yoro Wizard Harry",
-        "manager": "Aayush Jha",
+        "entry_id": 4048482,
+        "team_name": "Bhaire FC",
+        "manager": "Saujan Acharya",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0
       },
       {
-        "entry_id": 4048482,
-        "team_name": "Bhaire FC",
-        "manager": "Saujan Acharya",
+        "entry_id": 2659214,
+        "team_name": "Yoro Wizard Harry",
+        "manager": "Aayush Jha",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0
@@ -1854,20 +1854,20 @@
         "points": 0
       },
       {
-        "entry_id": 1966921,
-        "team_name": "FalamBottleKagaj",
-        "manager": "Rijan Bajagain",
-        "element_id": 68,
-        "player_name": "Tavernier",
-        "points": 3
-      },
-      {
         "entry_id": 2798038,
         "team_name": "CookedRice",
         "manager": "Abhishek Jaiswal",
         "element_id": 40,
         "player_name": "Rogers",
         "points": 3
+      },
+      {
+        "entry_id": 1966921,
+        "team_name": "FalamBottleKagaj",
+        "manager": "Rijan Bajagain",
+        "element_id": 68,
+        "player_name": "Tavernier",
+        "points": 2
       },
       {
         "entry_id": 1955412,
@@ -1921,7 +1921,7 @@
       {
         "player_name": "Tavernier",
         "count": 2,
-        "points": 3
+        "points": 2
       },
       {
         "player_name": "Wirtz",
