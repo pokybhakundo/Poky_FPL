@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:45:22.328810+00:00",
+  "generated_at": "2026-12-05T21:50:24.183858+00:00",
   "form": {
     "gws": [
       9,
@@ -1361,30 +1361,6 @@
       ]
     },
     {
-      "entry_id": 2546180,
-      "team_name": "Pharaoh's Team",
-      "manager": "Don theGod",
-      "starters": [
-        "Petrovi\u0107",
-        "Vuskovic",
-        "Calafiori",
-        "Gu\u00e9hi",
-        "McGinn",
-        "Tavernier",
-        "\u00d8degaard",
-        "Wirtz",
-        "N.Jackson",
-        "Haaland",
-        "Isak"
-      ],
-      "bench": [
-        "Kinsky",
-        "Gro\u00df",
-        "Davis",
-        "Egan"
-      ]
-    },
-    {
       "entry_id": 4048482,
       "team_name": "Bhaire FC",
       "manager": "Saujan Acharya",
@@ -1406,6 +1382,30 @@
         "Ajer",
         "Hall",
         "E.Le F\u00e9e"
+      ]
+    },
+    {
+      "entry_id": 2546180,
+      "team_name": "Pharaoh's Team",
+      "manager": "Don theGod",
+      "starters": [
+        "Petrovi\u0107",
+        "Vuskovic",
+        "Calafiori",
+        "Gu\u00e9hi",
+        "McGinn",
+        "Tavernier",
+        "\u00d8degaard",
+        "Wirtz",
+        "N.Jackson",
+        "Haaland",
+        "Isak"
+      ],
+      "bench": [
+        "Kinsky",
+        "Gro\u00df",
+        "Davis",
+        "Egan"
       ]
     },
     {
@@ -1814,17 +1814,17 @@
         "points": 2
       },
       {
-        "entry_id": 2546180,
-        "team_name": "Pharaoh's Team",
-        "manager": "Don theGod",
+        "entry_id": 4048482,
+        "team_name": "Bhaire FC",
+        "manager": "Saujan Acharya",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 6
       },
       {
-        "entry_id": 4048482,
-        "team_name": "Bhaire FC",
-        "manager": "Saujan Acharya",
+        "entry_id": 2546180,
+        "team_name": "Pharaoh's Team",
+        "manager": "Don theGod",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 6
