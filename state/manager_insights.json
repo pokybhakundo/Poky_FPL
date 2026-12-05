@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:00:28.348372+00:00",
+  "generated_at": "2026-12-05T18:05:22.477782+00:00",
   "form": {
     "gws": [
       9,
@@ -331,21 +331,6 @@
       ]
     },
     {
-      "entry_id": 2310055,
-      "team_name": "NetSix&Chill FC",
-      "manager": "Sabin Shrestha",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 14
-        }
-      ]
-    },
-    {
       "entry_id": 3309536,
       "team_name": "Everest Eleven",
       "manager": "Anil Ghimire",
@@ -376,6 +361,21 @@
         {
           "name": "wildcard",
           "gw": 6
+        }
+      ]
+    },
+    {
+      "entry_id": 2310055,
+      "team_name": "NetSix&Chill FC",
+      "manager": "Sabin Shrestha",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 14
         }
       ]
     },
@@ -524,29 +524,6 @@
       ]
     },
     {
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 4
-        },
-        {
-          "name": "freehit",
-          "gw": 9
-        }
-      ]
-    },
-    {
       "entry_id": 4122498,
       "team_name": "The Dawgsss",
       "manager": "Rosham Sharma",
@@ -596,13 +573,25 @@
       ]
     },
     {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
       "chips": [
         {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
           "name": "wildcard",
-          "gw": 14
+          "gw": 4
+        },
+        {
+          "name": "freehit",
+          "gw": 9
         }
       ]
     },
@@ -617,6 +606,17 @@
         },
         {
           "name": "3xc",
+          "gw": 14
+        }
+      ]
+    },
+    {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "chips": [
+        {
+          "name": "wildcard",
           "gw": 14
         }
       ]
@@ -720,25 +720,6 @@
       ]
     },
     {
-      "entry_id": 1955412,
-      "team_name": "MAGA",
-      "manager": "MESSI GOAT",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 9
-        },
-        {
-          "name": "freehit",
-          "gw": 14
-        }
-      ]
-    },
-    {
       "entry_id": 165293,
       "team_name": "Power",
       "manager": "Arjun Prasai",
@@ -754,6 +735,25 @@
         {
           "name": "bboost",
           "gw": 13
+        }
+      ]
+    },
+    {
+      "entry_id": 1955412,
+      "team_name": "MAGA",
+      "manager": "MESSI GOAT",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "wildcard",
+          "gw": 9
+        },
+        {
+          "name": "freehit",
+          "gw": 14
         }
       ]
     },
@@ -857,30 +857,6 @@
       ]
     },
     {
-      "entry_id": 2310055,
-      "team_name": "NetSix&Chill FC",
-      "manager": "Sabin Shrestha",
-      "starters": [
-        "Trafford",
-        "Hill",
-        "Gabriel",
-        "Muharemovi\u0107",
-        "Tavernier",
-        "Barnes",
-        "B.Fernandes",
-        "Mbeumo",
-        "N.Jackson",
-        "Calvert-Lewin",
-        "Haaland"
-      ],
-      "bench": [
-        "Bentley",
-        "Hughes",
-        "Greaves",
-        "Diop"
-      ]
-    },
-    {
       "entry_id": 3309536,
       "team_name": "Everest Eleven",
       "manager": "Anil Ghimire",
@@ -926,6 +902,30 @@
         "Rogers",
         "Van Hecke",
         "Egan"
+      ]
+    },
+    {
+      "entry_id": 2310055,
+      "team_name": "NetSix&Chill FC",
+      "manager": "Sabin Shrestha",
+      "starters": [
+        "Trafford",
+        "Hill",
+        "Gabriel",
+        "Muharemovi\u0107",
+        "Tavernier",
+        "Barnes",
+        "B.Fernandes",
+        "Mbeumo",
+        "N.Jackson",
+        "Calvert-Lewin",
+        "Haaland"
+      ],
+      "bench": [
+        "Bentley",
+        "Hughes",
+        "Greaves",
+        "Diop"
       ]
     },
     {
@@ -1121,30 +1121,6 @@
       ]
     },
     {
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
-      "starters": [
-        "Leno",
-        "Mykolenko",
-        "De Cuyper",
-        "Hall",
-        "Rogers",
-        "\u00d8degaard",
-        "Wirtz",
-        "Manzambi",
-        "Tavernier",
-        "Haaland",
-        "Evanilson"
-      ],
-      "bench": [
-        "Kinsky",
-        "Calafiori",
-        "Kostoulas",
-        "Konsa"
-      ]
-    },
-    {
       "entry_id": 4122498,
       "team_name": "The Dawgsss",
       "manager": "Rosham Sharma",
@@ -1217,27 +1193,27 @@
       ]
     },
     {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
       "starters": [
-        "Trafford",
-        "Hill",
+        "Leno",
+        "Mykolenko",
+        "De Cuyper",
         "Hall",
-        "Muharemovi\u0107",
+        "Rogers",
+        "\u00d8degaard",
         "Wirtz",
-        "Barnes",
-        "Gibbs-White",
+        "Manzambi",
         "Tavernier",
         "Haaland",
-        "Evanilson",
-        "N.Jackson"
+        "Evanilson"
       ],
       "bench": [
-        "Verbruggen",
-        "Rudoni",
-        "De Cuyper",
-        "Thomas"
+        "Kinsky",
+        "Calafiori",
+        "Kostoulas",
+        "Konsa"
       ]
     },
     {
@@ -1261,6 +1237,30 @@
         "Tzolakis",
         "Belloumi",
         "Egan",
+        "Thomas"
+      ]
+    },
+    {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "starters": [
+        "Trafford",
+        "Hill",
+        "Hall",
+        "Muharemovi\u0107",
+        "Wirtz",
+        "Barnes",
+        "Gibbs-White",
+        "Tavernier",
+        "Haaland",
+        "Evanilson",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Verbruggen",
+        "Rudoni",
+        "De Cuyper",
         "Thomas"
       ]
     },
@@ -1385,30 +1385,6 @@
       ]
     },
     {
-      "entry_id": 2546180,
-      "team_name": "Pharaoh's Team",
-      "manager": "Don theGod",
-      "starters": [
-        "Petrovi\u0107",
-        "Vuskovic",
-        "Calafiori",
-        "Gu\u00e9hi",
-        "McGinn",
-        "Tavernier",
-        "\u00d8degaard",
-        "Wirtz",
-        "N.Jackson",
-        "Haaland",
-        "Isak"
-      ],
-      "bench": [
-        "Kinsky",
-        "Gro\u00df",
-        "Davis",
-        "Egan"
-      ]
-    },
-    {
       "entry_id": 4048482,
       "team_name": "Bhaire FC",
       "manager": "Saujan Acharya",
@@ -1433,6 +1409,30 @@
       ]
     },
     {
+      "entry_id": 2546180,
+      "team_name": "Pharaoh's Team",
+      "manager": "Don theGod",
+      "starters": [
+        "Petrovi\u0107",
+        "Vuskovic",
+        "Calafiori",
+        "Gu\u00e9hi",
+        "McGinn",
+        "Tavernier",
+        "\u00d8degaard",
+        "Wirtz",
+        "N.Jackson",
+        "Haaland",
+        "Isak"
+      ],
+      "bench": [
+        "Kinsky",
+        "Gro\u00df",
+        "Davis",
+        "Egan"
+      ]
+    },
+    {
       "entry_id": 2659214,
       "team_name": "Yoro Wizard Harry",
       "manager": "Aayush Jha",
@@ -1454,30 +1454,6 @@
         "Maguire",
         "Mbeumo",
         "Alysson"
-      ]
-    },
-    {
-      "entry_id": 1955412,
-      "team_name": "MAGA",
-      "manager": "MESSI GOAT",
-      "starters": [
-        "Petrovi\u0107",
-        "Muharemovi\u0107",
-        "Silva",
-        "Hall",
-        "Gibbs-White",
-        "Barnes",
-        "Tavernier",
-        "B.Fernandes",
-        "Calvert-Lewin",
-        "Haaland",
-        "Barry"
-      ],
-      "bench": [
-        "Dubravka",
-        "Manzambi",
-        "Kipr\u00e9",
-        "Greaves"
       ]
     },
     {
@@ -1526,6 +1502,30 @@
         "\u00d8degaard",
         "Maguire",
         "Calafiori"
+      ]
+    },
+    {
+      "entry_id": 1955412,
+      "team_name": "MAGA",
+      "manager": "MESSI GOAT",
+      "starters": [
+        "Petrovi\u0107",
+        "Muharemovi\u0107",
+        "Silva",
+        "Hall",
+        "Gibbs-White",
+        "Barnes",
+        "Tavernier",
+        "B.Fernandes",
+        "Calvert-Lewin",
+        "Haaland",
+        "Barry"
+      ],
+      "bench": [
+        "Dubravka",
+        "Manzambi",
+        "Kipr\u00e9",
+        "Greaves"
       ]
     },
     {
@@ -1646,14 +1646,6 @@
         "points": 0
       },
       {
-        "entry_id": 2310055,
-        "team_name": "NetSix&Chill FC",
-        "manager": "Sabin Shrestha",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0
-      },
-      {
         "entry_id": 3309536,
         "team_name": "Everest Eleven",
         "manager": "Anil Ghimire",
@@ -1665,6 +1657,14 @@
         "entry_id": 1575639,
         "team_name": "SpecialOne",
         "manager": "Ganesh Sapkota",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0
+      },
+      {
+        "entry_id": 2310055,
+        "team_name": "NetSix&Chill FC",
+        "manager": "Sabin Shrestha",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0
@@ -1734,14 +1734,6 @@
         "points": 0
       },
       {
-        "entry_id": 1843084,
-        "team_name": "Gura's Invincibles",
-        "manager": "Prashant Guragai",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0
-      },
-      {
         "entry_id": 4122498,
         "team_name": "The Dawgsss",
         "manager": "Rosham Sharma",
@@ -1766,9 +1758,9 @@
         "points": 0
       },
       {
-        "entry_id": 3769764,
-        "team_name": "XabiBaby",
-        "manager": "Rikesh Puri",
+        "entry_id": 1843084,
+        "team_name": "Gura's Invincibles",
+        "manager": "Prashant Guragai",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0
@@ -1780,6 +1772,14 @@
         "element_id": 426,
         "player_name": "B.Fernandes",
         "points": 16
+      },
+      {
+        "entry_id": 3769764,
+        "team_name": "XabiBaby",
+        "manager": "Rikesh Puri",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0
       },
       {
         "entry_id": 395170,
@@ -1822,17 +1822,17 @@
         "points": 0
       },
       {
-        "entry_id": 2546180,
-        "team_name": "Pharaoh's Team",
-        "manager": "Don theGod",
+        "entry_id": 4048482,
+        "team_name": "Bhaire FC",
+        "manager": "Saujan Acharya",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0
       },
       {
-        "entry_id": 4048482,
-        "team_name": "Bhaire FC",
-        "manager": "Saujan Acharya",
+        "entry_id": 2546180,
+        "team_name": "Pharaoh's Team",
+        "manager": "Don theGod",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0
@@ -1843,14 +1843,6 @@
         "manager": "Aayush Jha",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 0
-      },
-      {
-        "entry_id": 1955412,
-        "team_name": "MAGA",
-        "manager": "MESSI GOAT",
-        "element_id": 453,
-        "player_name": "Barnes",
         "points": 0
       },
       {
@@ -1868,6 +1860,14 @@
         "element_id": 40,
         "player_name": "Rogers",
         "points": 3
+      },
+      {
+        "entry_id": 1955412,
+        "team_name": "MAGA",
+        "manager": "MESSI GOAT",
+        "element_id": 453,
+        "player_name": "Barnes",
+        "points": 0
       },
       {
         "entry_id": 1966921,
