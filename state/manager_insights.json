@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:40:31.871152+00:00",
+  "generated_at": "2026-12-05T11:45:20.865859+00:00",
   "form": {
     "gws": [
       9,
@@ -414,6 +414,25 @@
       ]
     },
     {
+      "entry_id": 1548786,
+      "team_name": "ThunderYeti",
+      "manager": "Samir Gyawali",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 6
+        }
+      ]
+    },
+    {
       "entry_id": 464574,
       "team_name": "The Carrick Masters",
       "manager": "Mohan S Madai",
@@ -429,25 +448,6 @@
         {
           "name": "freehit",
           "gw": 5
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
-        }
-      ]
-    },
-    {
-      "entry_id": 1548786,
-      "team_name": "ThunderYeti",
-      "manager": "Samir Gyawali",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
         },
         {
           "name": "wildcard",
@@ -641,6 +641,17 @@
       ]
     },
     {
+      "entry_id": 2017811,
+      "team_name": "HeavyMetal Areola",
+      "manager": "Aayush Palikhel",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        }
+      ]
+    },
+    {
       "entry_id": 395170,
       "team_name": "Idaho Potatoes XI",
       "manager": "Rajesh Baduwal",
@@ -656,17 +667,6 @@
         {
           "name": "freehit",
           "gw": 13
-        }
-      ]
-    },
-    {
-      "entry_id": 2017811,
-      "team_name": "HeavyMetal Areola",
-      "manager": "Aayush Palikhel",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
         }
       ]
     },
@@ -977,30 +977,6 @@
       ]
     },
     {
-      "entry_id": 464574,
-      "team_name": "The Carrick Masters",
-      "manager": "Mohan S Madai",
-      "starters": [
-        "Verbruggen",
-        "Calafiori",
-        "Silva",
-        "De Cuyper",
-        "B.Fernandes",
-        "Barnes",
-        "Tavernier",
-        "McGinn",
-        "N.Jackson",
-        "Haaland",
-        "Evanilson"
-      ],
-      "bench": [
-        "Palmer",
-        "Gro\u00df",
-        "Thomas",
-        "Van Hecke"
-      ]
-    },
-    {
       "entry_id": 1548786,
       "team_name": "ThunderYeti",
       "manager": "Samir Gyawali",
@@ -1022,6 +998,30 @@
         "Kostoulas",
         "Davis",
         "Thomas"
+      ]
+    },
+    {
+      "entry_id": 464574,
+      "team_name": "The Carrick Masters",
+      "manager": "Mohan S Madai",
+      "starters": [
+        "Verbruggen",
+        "Calafiori",
+        "Silva",
+        "De Cuyper",
+        "B.Fernandes",
+        "Barnes",
+        "Tavernier",
+        "McGinn",
+        "N.Jackson",
+        "Haaland",
+        "Evanilson"
+      ],
+      "bench": [
+        "Palmer",
+        "Gro\u00df",
+        "Thomas",
+        "Van Hecke"
       ]
     },
     {
@@ -1289,30 +1289,6 @@
       ]
     },
     {
-      "entry_id": 395170,
-      "team_name": "Idaho Potatoes XI",
-      "manager": "Rajesh Baduwal",
-      "starters": [
-        "Verbruggen",
-        "Muharemovi\u0107",
-        "Hall",
-        "De Cuyper",
-        "Rogers",
-        "Manzambi",
-        "Tavernier",
-        "Cunha",
-        "Evanilson",
-        "Haaland",
-        "Isak"
-      ],
-      "bench": [
-        "Steele",
-        "Konsa",
-        "Van Hecke",
-        "M.Sangar\u00e9"
-      ]
-    },
-    {
       "entry_id": 2017811,
       "team_name": "HeavyMetal Areola",
       "manager": "Aayush Palikhel",
@@ -1334,6 +1310,30 @@
         "Rice",
         "Justin",
         "van Ewijk"
+      ]
+    },
+    {
+      "entry_id": 395170,
+      "team_name": "Idaho Potatoes XI",
+      "manager": "Rajesh Baduwal",
+      "starters": [
+        "Verbruggen",
+        "Muharemovi\u0107",
+        "Hall",
+        "De Cuyper",
+        "Rogers",
+        "Manzambi",
+        "Tavernier",
+        "Cunha",
+        "Evanilson",
+        "Haaland",
+        "Isak"
+      ],
+      "bench": [
+        "Steele",
+        "Konsa",
+        "Van Hecke",
+        "M.Sangar\u00e9"
       ]
     },
     {
@@ -1686,19 +1686,19 @@
         "points": 0
       },
       {
-        "entry_id": 464574,
-        "team_name": "The Carrick Masters",
-        "manager": "Mohan S Madai",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 0
-      },
-      {
         "entry_id": 1548786,
         "team_name": "ThunderYeti",
         "manager": "Samir Gyawali",
         "element_id": 411,
         "player_name": "Haaland",
+        "points": 0
+      },
+      {
+        "entry_id": 464574,
+        "team_name": "The Carrick Masters",
+        "manager": "Mohan S Madai",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
         "points": 0
       },
       {
@@ -1790,19 +1790,19 @@
         "points": 0
       },
       {
-        "entry_id": 395170,
-        "team_name": "Idaho Potatoes XI",
-        "manager": "Rajesh Baduwal",
-        "element_id": 68,
-        "player_name": "Tavernier",
-        "points": 0
-      },
-      {
         "entry_id": 2017811,
         "team_name": "HeavyMetal Areola",
         "manager": "Aayush Palikhel",
         "element_id": 379,
         "player_name": "Isak",
+        "points": 0
+      },
+      {
+        "entry_id": 395170,
+        "team_name": "Idaho Potatoes XI",
+        "manager": "Rajesh Baduwal",
+        "element_id": 68,
+        "player_name": "Tavernier",
         "points": 0
       },
       {

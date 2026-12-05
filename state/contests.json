@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-05T11:40:23.687336+00:00",
+  "generated_at": "2026-12-05T11:45:18.643712+00:00",
   "next_deadline": "2026-12-12T13:30:00Z",
   "current_gw": 14,
   "current_gw_finalized": false,
@@ -193,16 +193,10 @@
     },
     {
       "gw": 14,
-      "points": 74,
+      "points": 0,
       "shared": false,
       "provisional": true,
-      "winners": [
-        {
-          "entry_id": 165293,
-          "team_name": "Power",
-          "manager": "Arjun Prasai"
-        }
-      ]
+      "winners": []
     }
   ],
   "manager_of_the_month": [
@@ -285,7 +279,7 @@
     {
       "month": "December",
       "label": "December",
-      "points": 148,
+      "points": 74,
       "shared": false,
       "provisional": true,
       "gameweeks": [
