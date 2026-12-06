@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:20:22.008911+00:00",
+  "generated_at": "2026-12-06T15:25:15.422787+00:00",
   "form": {
     "gws": [
       9,
@@ -547,36 +547,6 @@
       ]
     },
     {
-      "entry_id": 969893,
-      "team_name": "Team Utthan",
-      "manager": "Anit Yadav",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "bboost",
-          "gw": 4
-        }
-      ]
-    },
-    {
-      "entry_id": 500535,
-      "team_name": "Jhol Momo",
-      "manager": "Akash Shrestha",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "3xc",
-          "gw": 14
-        }
-      ]
-    },
-    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -600,13 +570,32 @@
       ]
     },
     {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
+      "entry_id": 500535,
+      "team_name": "Jhol Momo",
+      "manager": "Akash Shrestha",
       "chips": [
         {
           "name": "wildcard",
-          "gw": 6
+          "gw": 3
+        },
+        {
+          "name": "3xc",
+          "gw": 14
+        }
+      ]
+    },
+    {
+      "entry_id": 969893,
+      "team_name": "Team Utthan",
+      "manager": "Anit Yadav",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "bboost",
+          "gw": 4
         }
       ]
     },
@@ -618,6 +607,17 @@
         {
           "name": "wildcard",
           "gw": 9
+        }
+      ]
+    },
+    {
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 6
         }
       ]
     },
@@ -1145,26 +1145,26 @@
       ]
     },
     {
-      "entry_id": 969893,
-      "team_name": "Team Utthan",
-      "manager": "Anit Yadav",
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
       "starters": [
-        "Verbruggen",
-        "Silva",
+        "Leno",
+        "Mykolenko",
         "De Cuyper",
-        "Jacquet",
+        "Hall",
+        "Rogers",
+        "\u00d8degaard",
         "Wirtz",
-        "Gro\u00df",
-        "Barnes",
+        "Manzambi",
         "Tavernier",
         "Haaland",
-        "Evanilson",
-        "N.Jackson"
+        "Evanilson"
       ],
       "bench": [
         "Kinsky",
-        "Gibbs-White",
         "Calafiori",
+        "Kostoulas",
         "Konsa"
       ]
     },
@@ -1193,51 +1193,27 @@
       ]
     },
     {
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
+      "entry_id": 969893,
+      "team_name": "Team Utthan",
+      "manager": "Anit Yadav",
       "starters": [
-        "Leno",
-        "Mykolenko",
-        "De Cuyper",
-        "Hall",
-        "Rogers",
-        "\u00d8degaard",
-        "Wirtz",
-        "Manzambi",
-        "Tavernier",
-        "Haaland",
-        "Evanilson"
-      ],
-      "bench": [
-        "Kinsky",
-        "Calafiori",
-        "Kostoulas",
-        "Konsa"
-      ]
-    },
-    {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
-      "starters": [
-        "Kinsky",
-        "Hall",
+        "Verbruggen",
         "Silva",
-        "Muharemovi\u0107",
+        "De Cuyper",
+        "Jacquet",
+        "Wirtz",
+        "Gro\u00df",
         "Barnes",
         "Tavernier",
-        "Gro\u00df",
-        "Wirtz",
-        "Evanilson",
         "Haaland",
+        "Evanilson",
         "N.Jackson"
       ],
       "bench": [
-        "Raya",
-        "De Cuyper",
-        "Van Hecke",
-        "M.Sangar\u00e9"
+        "Kinsky",
+        "Gibbs-White",
+        "Calafiori",
+        "Konsa"
       ]
     },
     {
@@ -1262,6 +1238,30 @@
         "Belloumi",
         "Van Hecke",
         "Diop"
+      ]
+    },
+    {
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "starters": [
+        "Kinsky",
+        "Hall",
+        "Silva",
+        "Muharemovi\u0107",
+        "Barnes",
+        "Tavernier",
+        "Gro\u00df",
+        "Wirtz",
+        "Evanilson",
+        "Haaland",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Raya",
+        "De Cuyper",
+        "Van Hecke",
+        "M.Sangar\u00e9"
       ]
     },
     {
@@ -1742,12 +1742,12 @@
         "points": 6
       },
       {
-        "entry_id": 969893,
-        "team_name": "Team Utthan",
-        "manager": "Anit Yadav",
-        "element_id": 453,
-        "player_name": "Barnes",
-        "points": 1
+        "entry_id": 1843084,
+        "team_name": "Gura's Invincibles",
+        "manager": "Prashant Guragai",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 6
       },
       {
         "entry_id": 500535,
@@ -1758,17 +1758,9 @@
         "points": 16
       },
       {
-        "entry_id": 1843084,
-        "team_name": "Gura's Invincibles",
-        "manager": "Prashant Guragai",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 6
-      },
-      {
-        "entry_id": 1595343,
-        "team_name": "Janta Tanna Chahncha",
-        "manager": "Ankit Bhaukajee",
+        "entry_id": 969893,
+        "team_name": "Team Utthan",
+        "manager": "Anit Yadav",
         "element_id": 453,
         "player_name": "Barnes",
         "points": 1
@@ -1780,6 +1772,14 @@
         "element_id": 411,
         "player_name": "Haaland",
         "points": 6
+      },
+      {
+        "entry_id": 1595343,
+        "team_name": "Janta Tanna Chahncha",
+        "manager": "Ankit Bhaukajee",
+        "element_id": 453,
+        "player_name": "Barnes",
+        "points": 1
       },
       {
         "entry_id": 3769764,
