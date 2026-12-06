@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:00:29.603971+00:00",
+  "generated_at": "2026-12-06T14:05:23.159873+00:00",
   "form": {
     "gws": [
       9,
@@ -471,21 +471,6 @@
       ]
     },
     {
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 2
-        },
-        {
-          "name": "3xc",
-          "gw": 4
-        }
-      ]
-    },
-    {
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
@@ -501,6 +486,21 @@
         {
           "name": "wildcard",
           "gw": 6
+        }
+      ]
+    },
+    {
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 2
+        },
+        {
+          "name": "3xc",
+          "gw": 4
         }
       ]
     },
@@ -600,17 +600,6 @@
       ]
     },
     {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 14
-        }
-      ]
-    },
-    {
       "entry_id": 1595343,
       "team_name": "Janta Tanna Chahncha",
       "manager": "Ankit Bhaukajee",
@@ -618,6 +607,17 @@
         {
           "name": "wildcard",
           "gw": 6
+        }
+      ]
+    },
+    {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 14
         }
       ]
     },
@@ -1049,30 +1049,6 @@
       ]
     },
     {
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "starters": [
-        "Verbruggen",
-        "Calafiori",
-        "Ajayi",
-        "De Cuyper",
-        "Cunha",
-        "Gro\u00df",
-        "Wirtz",
-        "Tavernier",
-        "Haaland",
-        "Evanilson",
-        "Isak"
-      ],
-      "bench": [
-        "Kelleher",
-        "Belloumi",
-        "Justin",
-        "Kayode"
-      ]
-    },
-    {
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
@@ -1094,6 +1070,30 @@
         "Rogers",
         "Van Hecke",
         "Calafiori"
+      ]
+    },
+    {
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "starters": [
+        "Verbruggen",
+        "Calafiori",
+        "Ajayi",
+        "De Cuyper",
+        "Cunha",
+        "Gro\u00df",
+        "Wirtz",
+        "Tavernier",
+        "Haaland",
+        "Evanilson",
+        "Isak"
+      ],
+      "bench": [
+        "Kelleher",
+        "Belloumi",
+        "Justin",
+        "Kayode"
       ]
     },
     {
@@ -1217,30 +1217,6 @@
       ]
     },
     {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "starters": [
-        "Trafford",
-        "Hill",
-        "Hall",
-        "Muharemovi\u0107",
-        "Wirtz",
-        "Barnes",
-        "Gibbs-White",
-        "Tavernier",
-        "Haaland",
-        "Evanilson",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Verbruggen",
-        "Rudoni",
-        "De Cuyper",
-        "Thomas"
-      ]
-    },
-    {
       "entry_id": 1595343,
       "team_name": "Janta Tanna Chahncha",
       "manager": "Ankit Bhaukajee",
@@ -1262,6 +1238,30 @@
         "De Cuyper",
         "Van Hecke",
         "M.Sangar\u00e9"
+      ]
+    },
+    {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "starters": [
+        "Trafford",
+        "Hill",
+        "Hall",
+        "Muharemovi\u0107",
+        "Wirtz",
+        "Barnes",
+        "Gibbs-White",
+        "Tavernier",
+        "Haaland",
+        "Evanilson",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Verbruggen",
+        "Rudoni",
+        "De Cuyper",
+        "Thomas"
       ]
     },
     {
@@ -1710,20 +1710,20 @@
         "points": 6
       },
       {
+        "entry_id": 1664566,
+        "team_name": "BIR FC",
+        "manager": "Karna Karki",
+        "element_id": 453,
+        "player_name": "Barnes",
+        "points": 1
+      },
+      {
         "entry_id": 2253554,
         "team_name": "Soraaa",
         "manager": "Subigya Shah",
         "element_id": 366,
         "player_name": "Wirtz",
         "points": 2
-      },
-      {
-        "entry_id": 1664566,
-        "team_name": "BIR FC",
-        "manager": "Karna Karki",
-        "element_id": 453,
-        "player_name": "Barnes",
-        "points": 0
       },
       {
         "entry_id": 4122498,
@@ -1747,7 +1747,7 @@
         "manager": "Anit Yadav",
         "element_id": 453,
         "player_name": "Barnes",
-        "points": 0
+        "points": 1
       },
       {
         "entry_id": 1843084,
@@ -1766,20 +1766,20 @@
         "points": 16
       },
       {
+        "entry_id": 1595343,
+        "team_name": "Janta Tanna Chahncha",
+        "manager": "Ankit Bhaukajee",
+        "element_id": 453,
+        "player_name": "Barnes",
+        "points": 1
+      },
+      {
         "entry_id": 3769764,
         "team_name": "XabiBaby",
         "manager": "Rikesh Puri",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 6
-      },
-      {
-        "entry_id": 1595343,
-        "team_name": "Janta Tanna Chahncha",
-        "manager": "Ankit Bhaukajee",
-        "element_id": 453,
-        "player_name": "Barnes",
-        "points": 0
       },
       {
         "entry_id": 1913463,
@@ -1867,7 +1867,7 @@
         "manager": "MESSI GOAT",
         "element_id": 453,
         "player_name": "Barnes",
-        "points": 0
+        "points": 1
       },
       {
         "entry_id": 1966921,
@@ -1916,7 +1916,7 @@
       {
         "player_name": "Barnes",
         "count": 4,
-        "points": 0
+        "points": 1
       },
       {
         "player_name": "Tavernier",
