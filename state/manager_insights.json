@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:00:31.521466+00:00",
+  "generated_at": "2026-12-06T18:05:21.428184+00:00",
   "form": {
     "gws": [
       9,
@@ -289,6 +289,29 @@
   },
   "chips": [
     {
+      "entry_id": 33334,
+      "team_name": "Not too Xabi",
+      "manager": "Swapnil Tiwari",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "3xc",
+          "gw": 7
+        },
+        {
+          "name": "freehit",
+          "gw": 14
+        }
+      ]
+    },
+    {
       "entry_id": 1966033,
       "team_name": "Or3gonian",
       "manager": "Biraj Shakya",
@@ -308,21 +331,13 @@
       ]
     },
     {
-      "entry_id": 33334,
-      "team_name": "Not too Xabi",
-      "manager": "Swapnil Tiwari",
+      "entry_id": 2310055,
+      "team_name": "NetSix&Chill FC",
+      "manager": "Sabin Shrestha",
       "chips": [
         {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
           "name": "3xc",
-          "gw": 7
+          "gw": 3
         },
         {
           "name": "freehit",
@@ -403,16 +418,24 @@
       ]
     },
     {
-      "entry_id": 2310055,
-      "team_name": "NetSix&Chill FC",
-      "manager": "Sabin Shrestha",
+      "entry_id": 4122498,
+      "team_name": "The Dawgsss",
+      "manager": "Rosham Sharma",
       "chips": [
         {
-          "name": "3xc",
+          "name": "bboost",
           "gw": 3
         },
         {
+          "name": "wildcard",
+          "gw": 5
+        },
+        {
           "name": "freehit",
+          "gw": 9
+        },
+        {
+          "name": "3xc",
           "gw": 14
         }
       ]
@@ -471,29 +494,6 @@
         {
           "name": "wildcard",
           "gw": 6
-        }
-      ]
-    },
-    {
-      "entry_id": 4122498,
-      "team_name": "The Dawgsss",
-      "manager": "Rosham Sharma",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 5
-        },
-        {
-          "name": "freehit",
-          "gw": 9
-        },
-        {
-          "name": "3xc",
-          "gw": 14
         }
       ]
     },
@@ -809,6 +809,30 @@
   ],
   "squads": [
     {
+      "entry_id": 33334,
+      "team_name": "Not too Xabi",
+      "manager": "Swapnil Tiwari",
+      "starters": [
+        "Raya",
+        "Muharemovi\u0107",
+        "Hill",
+        "Gabriel",
+        "Silva",
+        "Bogle",
+        "B.Fernandes",
+        "Tavernier",
+        "Barnes",
+        "Haaland",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Leno",
+        "Barry",
+        "Rudoni",
+        "Ahoka"
+      ]
+    },
+    {
       "entry_id": 1966033,
       "team_name": "Or3gonian",
       "manager": "Biraj Shakya",
@@ -833,27 +857,27 @@
       ]
     },
     {
-      "entry_id": 33334,
-      "team_name": "Not too Xabi",
-      "manager": "Swapnil Tiwari",
+      "entry_id": 2310055,
+      "team_name": "NetSix&Chill FC",
+      "manager": "Sabin Shrestha",
       "starters": [
-        "Raya",
-        "Muharemovi\u0107",
+        "Trafford",
         "Hill",
         "Gabriel",
-        "Silva",
-        "Bogle",
-        "B.Fernandes",
+        "Muharemovi\u0107",
         "Tavernier",
         "Barnes",
-        "Haaland",
-        "Calvert-Lewin"
+        "B.Fernandes",
+        "Mbeumo",
+        "N.Jackson",
+        "Calvert-Lewin",
+        "Haaland"
       ],
       "bench": [
-        "Leno",
-        "Barry",
-        "Rudoni",
-        "Ahoka"
+        "Bentley",
+        "Hughes",
+        "Greaves",
+        "Diop"
       ]
     },
     {
@@ -953,27 +977,27 @@
       ]
     },
     {
-      "entry_id": 2310055,
-      "team_name": "NetSix&Chill FC",
-      "manager": "Sabin Shrestha",
+      "entry_id": 4122498,
+      "team_name": "The Dawgsss",
+      "manager": "Rosham Sharma",
       "starters": [
-        "Trafford",
-        "Hill",
+        "Martinez",
+        "Konsa",
         "Gabriel",
-        "Muharemovi\u0107",
+        "De Cuyper",
         "Tavernier",
-        "Barnes",
-        "B.Fernandes",
-        "Mbeumo",
-        "N.Jackson",
-        "Calvert-Lewin",
-        "Haaland"
+        "Gro\u00df",
+        "Rogers",
+        "Wirtz",
+        "Barry",
+        "Haaland",
+        "Kostoulas"
       ],
       "bench": [
-        "Bentley",
-        "Hughes",
-        "Greaves",
-        "Diop"
+        "Zetterer",
+        "Muharemovi\u0107",
+        "Davis",
+        "Slater"
       ]
     },
     {
@@ -1046,30 +1070,6 @@
         "Rogers",
         "Van Hecke",
         "Calafiori"
-      ]
-    },
-    {
-      "entry_id": 4122498,
-      "team_name": "The Dawgsss",
-      "manager": "Rosham Sharma",
-      "starters": [
-        "Martinez",
-        "Konsa",
-        "Gabriel",
-        "De Cuyper",
-        "Tavernier",
-        "Gro\u00df",
-        "Rogers",
-        "Wirtz",
-        "Barry",
-        "Haaland",
-        "Kostoulas"
-      ],
-      "bench": [
-        "Zetterer",
-        "Muharemovi\u0107",
-        "Davis",
-        "Slater"
       ]
     },
     {
@@ -1630,6 +1630,14 @@
     "provisional": true,
     "picks": [
       {
+        "entry_id": 33334,
+        "team_name": "Not too Xabi",
+        "manager": "Swapnil Tiwari",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 16
+      },
+      {
         "entry_id": 1966033,
         "team_name": "Or3gonian",
         "manager": "Biraj Shakya",
@@ -1638,12 +1646,12 @@
         "points": 6
       },
       {
-        "entry_id": 33334,
-        "team_name": "Not too Xabi",
-        "manager": "Swapnil Tiwari",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 16
+        "entry_id": 2310055,
+        "team_name": "NetSix&Chill FC",
+        "manager": "Sabin Shrestha",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 6
       },
       {
         "entry_id": 3309536,
@@ -1678,9 +1686,9 @@
         "points": 16
       },
       {
-        "entry_id": 2310055,
-        "team_name": "NetSix&Chill FC",
-        "manager": "Sabin Shrestha",
+        "entry_id": 4122498,
+        "team_name": "The Dawgsss",
+        "manager": "Rosham Sharma",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 6
@@ -1708,14 +1716,6 @@
         "element_id": 453,
         "player_name": "Barnes",
         "points": 2
-      },
-      {
-        "entry_id": 4122498,
-        "team_name": "The Dawgsss",
-        "manager": "Rosham Sharma",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 6
       },
       {
         "entry_id": 228817,
