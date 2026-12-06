@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:00:33.647020+00:00",
+  "generated_at": "2026-12-06T17:05:21.888655+00:00",
   "form": {
     "gws": [
       9,
@@ -361,29 +361,6 @@
       ]
     },
     {
-      "entry_id": 464574,
-      "team_name": "The Carrick Masters",
-      "manager": "Mohan S Madai",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 5
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
-        }
-      ]
-    },
-    {
       "entry_id": 1575639,
       "team_name": "SpecialOne",
       "manager": "Ganesh Sapkota",
@@ -414,6 +391,29 @@
         {
           "name": "freehit",
           "gw": 14
+        }
+      ]
+    },
+    {
+      "entry_id": 464574,
+      "team_name": "The Carrick Masters",
+      "manager": "Mohan S Madai",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 5
+        },
+        {
+          "name": "wildcard",
+          "gw": 6
         }
       ]
     },
@@ -479,21 +479,6 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 4
-        },
-        {
-          "name": "3xc",
-          "gw": 7
-        }
-      ]
-    },
-    {
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
@@ -509,6 +494,21 @@
         {
           "name": "wildcard",
           "gw": 6
+        }
+      ]
+    },
+    {
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 4
+        },
+        {
+          "name": "3xc",
+          "gw": 7
         }
       ]
     },
@@ -547,21 +547,6 @@
       ]
     },
     {
-      "entry_id": 500535,
-      "team_name": "Jhol Momo",
-      "manager": "Akash Shrestha",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "3xc",
-          "gw": 14
-        }
-      ]
-    },
-    {
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
@@ -573,6 +558,21 @@
         {
           "name": "bboost",
           "gw": 4
+        }
+      ]
+    },
+    {
+      "entry_id": 500535,
+      "team_name": "Jhol Momo",
+      "manager": "Akash Shrestha",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "3xc",
+          "gw": 14
         }
       ]
     },
@@ -905,30 +905,6 @@
       ]
     },
     {
-      "entry_id": 464574,
-      "team_name": "The Carrick Masters",
-      "manager": "Mohan S Madai",
-      "starters": [
-        "Verbruggen",
-        "Calafiori",
-        "Silva",
-        "De Cuyper",
-        "B.Fernandes",
-        "Barnes",
-        "Tavernier",
-        "McGinn",
-        "N.Jackson",
-        "Haaland",
-        "Evanilson"
-      ],
-      "bench": [
-        "Palmer",
-        "Gro\u00df",
-        "Thomas",
-        "Van Hecke"
-      ]
-    },
-    {
       "entry_id": 1575639,
       "team_name": "SpecialOne",
       "manager": "Ganesh Sapkota",
@@ -974,6 +950,30 @@
         "Hughes",
         "Greaves",
         "Diop"
+      ]
+    },
+    {
+      "entry_id": 464574,
+      "team_name": "The Carrick Masters",
+      "manager": "Mohan S Madai",
+      "starters": [
+        "Verbruggen",
+        "Calafiori",
+        "Silva",
+        "De Cuyper",
+        "B.Fernandes",
+        "Barnes",
+        "Tavernier",
+        "McGinn",
+        "N.Jackson",
+        "Haaland",
+        "Evanilson"
+      ],
+      "bench": [
+        "Palmer",
+        "Gro\u00df",
+        "Thomas",
+        "Van Hecke"
       ]
     },
     {
@@ -1049,30 +1049,6 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
-      "starters": [
-        "Petrovi\u0107",
-        "Jacquet",
-        "De Cuyper",
-        "Muharemovi\u0107",
-        "Tavernier",
-        "Rogers",
-        "B.Fernandes",
-        "Gro\u00df",
-        "Evanilson",
-        "Haaland",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Kinsky",
-        "Schade",
-        "Van Hecke",
-        "Egan"
-      ]
-    },
-    {
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
@@ -1094,6 +1070,30 @@
         "Rogers",
         "Van Hecke",
         "Calafiori"
+      ]
+    },
+    {
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
+      "starters": [
+        "Petrovi\u0107",
+        "Jacquet",
+        "De Cuyper",
+        "Muharemovi\u0107",
+        "Tavernier",
+        "Rogers",
+        "B.Fernandes",
+        "Gro\u00df",
+        "Evanilson",
+        "Haaland",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Kinsky",
+        "Schade",
+        "Van Hecke",
+        "Egan"
       ]
     },
     {
@@ -1145,30 +1145,6 @@
       ]
     },
     {
-      "entry_id": 500535,
-      "team_name": "Jhol Momo",
-      "manager": "Akash Shrestha",
-      "starters": [
-        "Verbruggen",
-        "De Cuyper",
-        "Jacquet",
-        "Calafiori",
-        "B.Fernandes",
-        "Manzambi",
-        "Wirtz",
-        "Rogers",
-        "Haaland",
-        "Barry",
-        "Evanilson"
-      ],
-      "bench": [
-        "Tzolakis",
-        "Belloumi",
-        "Egan",
-        "Thomas"
-      ]
-    },
-    {
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
@@ -1190,6 +1166,30 @@
         "Gibbs-White",
         "Calafiori",
         "Konsa"
+      ]
+    },
+    {
+      "entry_id": 500535,
+      "team_name": "Jhol Momo",
+      "manager": "Akash Shrestha",
+      "starters": [
+        "Verbruggen",
+        "De Cuyper",
+        "Jacquet",
+        "Calafiori",
+        "B.Fernandes",
+        "Manzambi",
+        "Wirtz",
+        "Rogers",
+        "Haaland",
+        "Barry",
+        "Evanilson"
+      ],
+      "bench": [
+        "Tzolakis",
+        "Belloumi",
+        "Egan",
+        "Thomas"
       ]
     },
     {
@@ -1662,14 +1662,6 @@
         "points": 6
       },
       {
-        "entry_id": 464574,
-        "team_name": "The Carrick Masters",
-        "manager": "Mohan S Madai",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 16
-      },
-      {
         "entry_id": 1575639,
         "team_name": "SpecialOne",
         "manager": "Ganesh Sapkota",
@@ -1684,6 +1676,14 @@
         "element_id": 411,
         "player_name": "Haaland",
         "points": 6
+      },
+      {
+        "entry_id": 464574,
+        "team_name": "The Carrick Masters",
+        "manager": "Mohan S Madai",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 16
       },
       {
         "entry_id": 254926,
@@ -1710,20 +1710,20 @@
         "points": 6
       },
       {
-        "entry_id": 228817,
-        "team_name": "4toothee1",
-        "manager": "shakti karki",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 16
-      },
-      {
         "entry_id": 1664566,
         "team_name": "BIR FC",
         "manager": "Karna Karki",
         "element_id": 453,
         "player_name": "Barnes",
         "points": 2
+      },
+      {
+        "entry_id": 228817,
+        "team_name": "4toothee1",
+        "manager": "shakti karki",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 16
       },
       {
         "entry_id": 2253554,
@@ -1742,20 +1742,20 @@
         "points": 6
       },
       {
-        "entry_id": 500535,
-        "team_name": "Jhol Momo",
-        "manager": "Akash Shrestha",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 16
-      },
-      {
         "entry_id": 969893,
         "team_name": "Team Utthan",
         "manager": "Anit Yadav",
         "element_id": 453,
         "player_name": "Barnes",
         "points": 2
+      },
+      {
+        "entry_id": 500535,
+        "team_name": "Jhol Momo",
+        "manager": "Akash Shrestha",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 16
       },
       {
         "entry_id": 1843084,
