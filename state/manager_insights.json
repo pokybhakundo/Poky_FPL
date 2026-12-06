@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:45:22.444695+00:00",
+  "generated_at": "2026-12-06T17:50:22.839858+00:00",
   "form": {
     "gws": [
       9,
@@ -456,17 +456,25 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
+      "entry_id": 4122498,
+      "team_name": "The Dawgsss",
+      "manager": "Rosham Sharma",
       "chips": [
         {
+          "name": "bboost",
+          "gw": 3
+        },
+        {
           "name": "wildcard",
-          "gw": 4
+          "gw": 5
+        },
+        {
+          "name": "freehit",
+          "gw": 9
         },
         {
           "name": "3xc",
-          "gw": 7
+          "gw": 14
         }
       ]
     },
@@ -490,25 +498,17 @@
       ]
     },
     {
-      "entry_id": 4122498,
-      "team_name": "The Dawgsss",
-      "manager": "Rosham Sharma",
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
       "chips": [
         {
-          "name": "bboost",
-          "gw": 3
-        },
-        {
           "name": "wildcard",
-          "gw": 5
-        },
-        {
-          "name": "freehit",
-          "gw": 9
+          "gw": 4
         },
         {
           "name": "3xc",
-          "gw": 14
+          "gw": 7
         }
       ]
     },
@@ -547,21 +547,6 @@
       ]
     },
     {
-      "entry_id": 969893,
-      "team_name": "Team Utthan",
-      "manager": "Anit Yadav",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "bboost",
-          "gw": 4
-        }
-      ]
-    },
-    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -581,6 +566,21 @@
         {
           "name": "freehit",
           "gw": 9
+        }
+      ]
+    },
+    {
+      "entry_id": 969893,
+      "team_name": "Team Utthan",
+      "manager": "Anit Yadav",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "bboost",
+          "gw": 4
         }
       ]
     },
@@ -1025,27 +1025,27 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
+      "entry_id": 4122498,
+      "team_name": "The Dawgsss",
+      "manager": "Rosham Sharma",
       "starters": [
-        "Petrovi\u0107",
-        "Jacquet",
+        "Martinez",
+        "Konsa",
+        "Gabriel",
         "De Cuyper",
-        "Muharemovi\u0107",
         "Tavernier",
-        "Rogers",
-        "B.Fernandes",
         "Gro\u00df",
-        "Evanilson",
+        "Rogers",
+        "Wirtz",
+        "Barry",
         "Haaland",
-        "N.Jackson"
+        "Kostoulas"
       ],
       "bench": [
-        "Kinsky",
-        "Schade",
-        "Van Hecke",
-        "Egan"
+        "Zetterer",
+        "Muharemovi\u0107",
+        "Davis",
+        "Slater"
       ]
     },
     {
@@ -1073,27 +1073,27 @@
       ]
     },
     {
-      "entry_id": 4122498,
-      "team_name": "The Dawgsss",
-      "manager": "Rosham Sharma",
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
       "starters": [
-        "Martinez",
-        "Konsa",
-        "Gabriel",
+        "Petrovi\u0107",
+        "Jacquet",
         "De Cuyper",
+        "Muharemovi\u0107",
         "Tavernier",
-        "Gro\u00df",
         "Rogers",
-        "Wirtz",
-        "Barry",
+        "B.Fernandes",
+        "Gro\u00df",
+        "Evanilson",
         "Haaland",
-        "Kostoulas"
+        "N.Jackson"
       ],
       "bench": [
-        "Zetterer",
-        "Muharemovi\u0107",
-        "Davis",
-        "Slater"
+        "Kinsky",
+        "Schade",
+        "Van Hecke",
+        "Egan"
       ]
     },
     {
@@ -1145,30 +1145,6 @@
       ]
     },
     {
-      "entry_id": 969893,
-      "team_name": "Team Utthan",
-      "manager": "Anit Yadav",
-      "starters": [
-        "Verbruggen",
-        "Silva",
-        "De Cuyper",
-        "Jacquet",
-        "Wirtz",
-        "Gro\u00df",
-        "Barnes",
-        "Tavernier",
-        "Haaland",
-        "Evanilson",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Kinsky",
-        "Gibbs-White",
-        "Calafiori",
-        "Konsa"
-      ]
-    },
-    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -1189,6 +1165,30 @@
         "Kinsky",
         "Calafiori",
         "Kostoulas",
+        "Konsa"
+      ]
+    },
+    {
+      "entry_id": 969893,
+      "team_name": "Team Utthan",
+      "manager": "Anit Yadav",
+      "starters": [
+        "Verbruggen",
+        "Silva",
+        "De Cuyper",
+        "Jacquet",
+        "Wirtz",
+        "Gro\u00df",
+        "Barnes",
+        "Tavernier",
+        "Haaland",
+        "Evanilson",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Kinsky",
+        "Gibbs-White",
+        "Calafiori",
         "Konsa"
       ]
     },
@@ -1702,12 +1702,12 @@
         "points": 6
       },
       {
-        "entry_id": 228817,
-        "team_name": "4toothee1",
-        "manager": "shakti karki",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 16
+        "entry_id": 4122498,
+        "team_name": "The Dawgsss",
+        "manager": "Rosham Sharma",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 6
       },
       {
         "entry_id": 1664566,
@@ -1718,12 +1718,12 @@
         "points": 2
       },
       {
-        "entry_id": 4122498,
-        "team_name": "The Dawgsss",
-        "manager": "Rosham Sharma",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 6
+        "entry_id": 228817,
+        "team_name": "4toothee1",
+        "manager": "shakti karki",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 16
       },
       {
         "entry_id": 2253554,
@@ -1742,20 +1742,20 @@
         "points": 6
       },
       {
-        "entry_id": 969893,
-        "team_name": "Team Utthan",
-        "manager": "Anit Yadav",
-        "element_id": 453,
-        "player_name": "Barnes",
-        "points": 2
-      },
-      {
         "entry_id": 1843084,
         "team_name": "Gura's Invincibles",
         "manager": "Prashant Guragai",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 6
+      },
+      {
+        "entry_id": 969893,
+        "team_name": "Team Utthan",
+        "manager": "Anit Yadav",
+        "element_id": 453,
+        "player_name": "Barnes",
+        "points": 2
       },
       {
         "entry_id": 500535,
