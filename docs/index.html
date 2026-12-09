@@ -800,6 +800,7 @@
   }
   .profile-dialog::backdrop { background: rgba(2, 4, 9, 0.72); backdrop-filter: blur(3px); }
   .chart-dialog { width: min(960px, calc(100vw - 32px)); max-height: 92vh; }
+  .chart-dialog-table-wrap { max-height: 320px; overflow-y: auto; margin-bottom: 16px; }
   .chart-dialog #chartDialogTitle { margin-bottom: 12px; }
   .profile-close {
     position: absolute;
@@ -2862,6 +2863,11 @@ document.addEventListener('click', (e) => {
     openChartDialog('Top 15 Owned Players (Overall)', renderOwnedPlayersChart);
     return;
   }
+  const captaincyKingToggleEl = e.target.closest('#captaincyKingToggle');
+  if (captaincyKingToggleEl) {
+    openChartDialog('Captaincy King — Full Leaderboard', renderCaptaincyKingDialog);
+    return;
+  }
   const h2hCompareToggleEl = e.target.closest('#h2hCompareToggle');
   if (h2hCompareToggleEl) {
     h2hCompareOpen = !h2hCompareOpen;
@@ -3214,9 +3220,71 @@ function captainPieSlices() {
   }));
 }
 
+let captaincyKingSelected = null;
+
+function renderCaptaincyKingChart() {
+  const el = document.getElementById('captaincyKingChart');
+  if (!el) return;
+  const leaderboard = managerInsightsData?.captaincy_king?.leaderboard || [];
+  const row = leaderboard.find((r) => String(r.entry_id) === String(captaincyKingSelected));
+  if (!row) {
+    el.innerHTML = '<p class="trend-empty">No data for this manager yet.</p>';
+    return;
+  }
+  const gws = Object.keys(row.gws).map(Number).sort((a, b) => a - b);
+  Plotly.newPlot(el, [{
+    type: 'bar',
+    x: gws.map((gw) => `GW${gw}`),
+    y: gws.map((gw) => row.gws[String(gw)]),
+    marker: { color: '#45c99a' },
+    text: gws.map((gw) => String(row.gws[String(gw)])),
+    textposition: 'outside',
+    textfont: { color: '#f1f5f9' },
+    hovertemplate: '%{x} — %{y} pts<extra></extra>',
+  }], {
+    ...PLOTLY_BASE_LAYOUT,
+    width: dialogChartWidth(),
+    height: 260,
+    margin: { l: 44, r: 16, t: 20, b: 40 },
+    xaxis: { color: '#9fb2c8' },
+    yaxis: { title: 'Captain points', gridcolor: 'rgba(91,134,181,0.22)', color: '#9fb2c8' },
+  }, DIALOG_CHART_CONFIG);
+}
+
+function renderCaptaincyKingDialog() {
+  const body = document.getElementById('chartDialogBody');
+  if (!body) return;
+  const leaderboard = managerInsightsData?.captaincy_king?.leaderboard || [];
+  if (!leaderboard.length) {
+    body.innerHTML = '<p class="trend-empty">No captaincy data recorded yet.</p>';
+    return;
+  }
+  if (!leaderboard.some((r) => String(r.entry_id) === String(captaincyKingSelected))) {
+    captaincyKingSelected = leaderboard[0].entry_id;
+  }
+  const rows = leaderboard.map((r, i) => `<tr>
+      <td>${i + 1}</td>
+      <td>${managerLinkHTML(r.entry_id, r.manager, r.team_name)}</td>
+      <td class="pts">${r.total}</td>
+    </tr>`).join('');
+  body.innerHTML = `
+    <div class="chart-dialog-table-wrap">
+      <table class="contest-table">
+        <thead><tr><th>Rank</th><th>Manager</th><th>Total</th></tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+    </div>
+    <div class="trend-controls">
+      <span class="trend-select-wrap trend-select-a"><label for="captaincyKingSelect">Manager</label> <select id="captaincyKingSelect" class="form-select form-select-sm">${entryOptionsHTML(leaderboard, captaincyKingSelected, false)}</select></span>
+    </div>
+    <div id="captaincyKingChart" class="trend-chart-wrap"></div>`;
+  renderCaptaincyKingChart();
+}
+
 document.addEventListener('change', (e) => {
   if (e.target.id === 'h2hCompareA') { h2hCompareSelect.a = e.target.value; renderH2hCompareResult(); }
   else if (e.target.id === 'h2hCompareB') { h2hCompareSelect.b = e.target.value; renderH2hCompareResult(); }
+  else if (e.target.id === 'captaincyKingSelect') { captaincyKingSelected = e.target.value; renderCaptaincyKingChart(); }
 });
 
 function standingsRowHTML(row, league, captainMap) {
@@ -3424,7 +3492,8 @@ function renderKing(data) {
         </div>
       </article>
       </div>
-    </div>`;
+    </div>
+    <button type="button" id="captaincyKingToggle" class="btn btn-sm btn-outline-primary mow-captain-toggle">Captaincy King — Full Leaderboard</button>`;
 }
 
 function setSelectedTab(buttons, activeButton) {
