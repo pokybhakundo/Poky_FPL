@@ -346,7 +346,7 @@
     box-shadow: var(--shadow-sm);
   }
   .award-card--king { --award-color: var(--highlight); --award-rgb: var(--highlight-rgb); }
-  .award-card--centurion { --award-color: var(--winner); --award-rgb: var(--winner-rgb); }
+  .award-card--captaincy { --award-color: var(--winner); --award-rgb: var(--winner-rgb); }
   /* Flat broadcast-graphic band, not a gradient tile -- the bottom-left notch
      is the card's one signature move, echoed at small scale by the pennant
      bullets in .award-winner-marker below. */
@@ -1584,7 +1584,7 @@
       <button type="button" id="mainTabMom" data-panel="mom" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-mom" tabindex="-1">Manager of the Month</button>
     </span>
     <span class="tab-wrap nav-item">
-      <button type="button" id="mainTabKing" data-panel="king" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-king" tabindex="-1">King of the Ring &amp; First Centurion</button>
+      <button type="button" id="mainTabKing" data-panel="king" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-king" tabindex="-1">King of the Ring &amp; Captaincy King</button>
     </span>
     <span class="tab-wrap nav-item">
       <button type="button" id="mainTabKnockout" data-panel="knockout" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-knockout" tabindex="-1">Knock Out Contest</button>
@@ -2213,7 +2213,7 @@ let resizeTimer = 0;
 function awardIcon(name) {
   const icons = {
     crown: '<path d="M3 8.5 7.2 12l4.8-7 4.8 7L21 8.5l-1.4 9H4.4L3 8.5Z"/><path d="M5 20h14"/>',
-    centurion: '<path d="M12 2.5 19 5v5.8c0 4.7-2.9 8.4-7 10.7-4.1-2.3-7-6-7-10.7V5l7-2.5Z"/><path d="M8.1 11.2h7.8M9.2 8.7v5M12 8.7v5M14.8 8.7v5"/>',
+    captain: '<path d="M8 10V7a4 4 0 0 1 8 0v3"/><rect x="3" y="10" width="18" height="7" rx="3.5"/><path d="M3 13.5h18"/>',
   };
   return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[name] || ''}</svg>`;
 }
@@ -2334,27 +2334,19 @@ const RULES = {
         <li>In the event of a tie between managers, the prize amount will be shared.</li>
       </ul>`,
   },
-  centurion: {
-    title: 'First Centurion of the Year',
+  captaincy_king: {
+    title: 'Captaincy King',
     body: `
-      <div class="league-tag">Source: Classic league only · Starts January 2027 (GW 19)</div>
+      <div class="league-tag">Source: Classic league only</div>
       <ul>
-        <li>The manager scoring the first century in the year 2027 (starting GW 19) will be the winner.</li>
-        <li>The winner will get free entry next season.</li>
-        <li>Negative points will be deducted.</li>
-        <li>In the event of multiple centurions:
-          <ol>
-            <li>The highest scorer of the current GW.</li>
-            <li>Most goals scored in the current Gameweek.</li>
-            <li>Fewest goals conceded in the current Gameweek.</li>
-            <li>Prize amount will be shared.</li>
-          </ol>
-        </li>
+        <li>Tests a manager's captaincy judgment across the whole season, rather than rewarding one exceptional Gameweek like King of the Ring.</li>
+        <li>Each manager's captain points are tracked every Gameweek, including the captaincy multiplier (and Triple Captain, when played).</li>
+        <li>The manager with the most accumulated captain points by GW38 wins.</li>
       </ul>`,
   },
 };
 
-const RULES_ORDER = ['legends', 'legacy', 'ko_details', 'mow', 'mom', 'king_only', 'centurion'];
+const RULES_ORDER = ['legends', 'legacy', 'ko_details', 'mow', 'mom', 'king_only', 'captaincy_king'];
 
 const rulesBody = document.getElementById('rulesBody');
 
@@ -3369,7 +3361,6 @@ function renderMom(data) {
 
 function renderKing(data) {
   const king = data?.king_of_the_ring;
-  const cent = data?.centurion;
   const kingWinners = king?.winners || [];
   const kingBadges = [
     king?.shared ? '<span class="badge rounded-pill shared">Shared</span>' : '',
@@ -3380,37 +3371,12 @@ function renderKing(data) {
     ? kingWinners.map((winner) => awardWinnerHTML(winner, king?.shared ? 'Joint season leader' : 'Season leader')).join('')
     : awardWinnerHTML({ team_name: 'Awaiting standings', manager: 'The first completed gameweek will set the leader' }, 'Current status', true);
 
-  const centWinners = cent?.winners || [];
-  const centBadges = [
-    cent?.shared ? '<span class="badge rounded-pill shared">Shared</span>' : '',
-    cent?.provisional ? '<span class="badge rounded-pill live">Live</span>' : '',
-  ].join('');
-  let centKicker = 'Opens from GW 19';
-  let centWinnerCards = awardWinnerHTML(
-    { team_name: 'Awaiting the first 100-point score', manager: 'Contest opens from GW 19' },
-    'Target not unlocked',
-    true,
-  );
-  let centPoints = '100 pts';
-  let centGameweek = 'GW 19';
-  let centPointsLabel = 'Target';
-  let centGameweekLabel = 'Opens';
-
-  if (cent?.achieved && centWinners.length) {
-    centKicker = cent.shared ? 'Joint first centurions' : 'First centurion';
-    centWinnerCards = centWinners.map((winner) => awardWinnerHTML(winner, cent.shared ? 'Joint winner' : 'Winner')).join('');
-    centPoints = `${cent.points} pts`;
-    centGameweek = `GW ${cent.gw}`;
-    centPointsLabel = 'Winning points';
-    centGameweekLabel = 'Gameweek';
-  } else if (cent?.best) {
-    centKicker = 'Closest score so far';
-    centWinnerCards = awardWinnerHTML(cent.best, 'Best score from GW 19');
-    centPoints = `${cent.best.points} pts`;
-    centGameweek = `GW ${cent.best.gw}`;
-    centPointsLabel = 'Best points';
-    centGameweekLabel = 'Gameweek';
-  }
+  const captaincy = managerInsightsData?.captaincy_king;
+  const leaderboard = captaincy?.leaderboard || [];
+  const captaincyWinnerCards = leaderboard.length
+    ? leaderboard.slice(0, 3).map((row, i) => awardWinnerHTML(row, `#${i + 1} · ${row.total} pts`)).join('')
+    : awardWinnerHTML({ team_name: 'Awaiting captain data', manager: 'The leaderboard fills in as gameweeks are recorded' }, 'Current status', true);
+  const leaderTotal = leaderboard[0]?.total;
 
   document.getElementById('kingContent').innerHTML = `
     <p class="contest-rule">Click on <strong>Rulebook</strong> from Nav Bar to See Contest Details</p>
@@ -3438,23 +3404,22 @@ function renderKing(data) {
       </article>
       </div>
       <div class="col-12 col-md-6">
-      <article class="card award-card award-card--centurion h-100">
+      <article class="card award-card award-card--captaincy h-100">
         <div class="award-band d-flex">
-          <span class="award-emblem">${awardIcon('centurion')}</span>
+          <span class="award-emblem">${awardIcon('captain')}</span>
           <div class="award-heading">
-            <span class="award-kicker">${escapeHTML(centKicker)}</span>
-            <h2 class="award-title">First Centurion of the Year</h2>
+            <span class="award-kicker">Season-long captaincy judgment</span>
+            <h2 class="award-title">Captaincy King</h2>
           </div>
         </div>
         <div class="award-body d-flex flex-column flex-grow-1">
           <div class="award-strapline d-flex">
-            <span class="award-subtitle">First manager to reach 100 points</span>
-            <span class="award-status">${centBadges}</span>
+            <span class="award-subtitle">Most accumulated captain points, GW1&ndash;38</span>
           </div>
-          <div class="award-winners">${centWinnerCards}</div>
+          <div class="award-winners">${captaincyWinnerCards}</div>
           <div class="award-scoreboard d-flex">
-            ${awardStatHTML(centPointsLabel, centPoints)}
-            ${awardStatHTML(centGameweekLabel, centGameweek)}
+            ${awardStatHTML('Leading total', leaderTotal == null ? '—' : `${leaderTotal} pts`)}
+            ${awardStatHTML('Through', captaincy?.through_gw ? `GW ${captaincy.through_gw}` : '—')}
           </div>
         </div>
       </article>

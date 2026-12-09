@@ -19,8 +19,6 @@ _ROOT = os.path.dirname(os.path.abspath(__file__))
 STATE_DIR = os.path.join(_ROOT, "state")
 BRACKET_MAP_PATH = os.path.join(_ROOT, "bracket_map.json")
 
-CENTURION_START = "2027-01"  # display label for the Centurion contest start
-CENTURION_START_GW = 19  # first century from GW19 (January phase) onwards, Classic league
 _UA = {"User-Agent": "Mozilla/5.0"}
 
 # FPL's official Manager of the Month phase GW ranges (not calendar month of deadline).
@@ -532,13 +530,13 @@ def append_season_champions():
     """Once the real season's GW38 Final is fully settled and both knockout
     brackets have a champion, auto-append this season's row to every title
     this app can compute confidently: Classic League (final standings),
-    Jota Legends / Diogo Legacy (the KO bracket finals themselves), King of
-    the Ring, and First Centurion. H2H League and Poky FPL Cup are left as
-    '-' placeholders instead of a guess — H2H League has its own internal
-    knockout process from GW35 onward that this app doesn't track (it's not
-    simply final standings rank), and Poky FPL Cup has no data source in
-    this app at all. Both need one manual edit to
-    state/champions_history.json per season."""
+    Jota Legends / Diogo Legacy (the KO bracket finals themselves), and King
+    of the Ring. H2H League, Poky FPL Cup, and First Centurion (retired —
+    see Captaincy King) are left as '-' placeholders instead of a guess —
+    H2H League has its own internal knockout process from GW35 onward that
+    this app doesn't track (it's not simply final standings rank), and Poky
+    FPL Cup has no data source in this app at all. These need one manual
+    edit to state/champions_history.json per season."""
     final_gw = BASE_KNOCKOUT_START_GW + 4  # 38
     events_by_id = {e["id"]: e for e in get_all_events()}
     final_event = events_by_id.get(final_gw)
@@ -647,6 +645,47 @@ def fetch_classic_league_members(league_id=CLASSIC_LEAGUE_ID):
     return fetch_classic_standings(league_id, top_n=None)
 
 
+def _update_captaincy_ledger(members, meta, finalized_gws, current_gw, current_live_captains):
+    """Season-long cumulative captain points (captain's actual score, already
+    multiplied), persisted across runs since it can't be derived from any
+    single API response. Backfills at most one missing past finalized GW per
+    run to keep each poll's cost bounded; the current GW is free since it
+    reuses the picks already fetched this run for captain-of-the-week."""
+    path = os.path.join(STATE_DIR, "captaincy_points.json")
+    state = read_json(path) if os.path.exists(path) else {}
+    ledger = state.get("ledger", {})
+    recorded = set(state.get("recorded_gws", []))
+
+    missing = [gw for gw in finalized_gws if gw not in recorded]
+    if missing:
+        gw = missing[0]
+        live_stats = get_live_stats(gw)
+        for row in members:
+            eid = row["entry_id"]
+            picks = get_entry_picks(eid, gw)
+            captain = next((p for p in picks.get("picks", []) if p.get("is_captain")), None)
+            if not captain:
+                continue
+            pts = live_stats.get(captain["element"], {}).get("total_points", 0) * captain.get("multiplier", 2)
+            ledger.setdefault(str(eid), {})[str(gw)] = pts
+        recorded.add(gw)
+
+    for eid, (multiplier, points) in current_live_captains.items():
+        ledger.setdefault(str(eid), {})[str(current_gw)] = points * multiplier
+    if current_gw in finalized_gws:
+        recorded.add(current_gw)
+
+    write_json(path, {"ledger": ledger, "recorded_gws": sorted(recorded)})
+
+    leaderboard = [
+        {**meta[int(eid_str)], "total": sum(gws.values()), "gws": gws}
+        for eid_str, gws in ledger.items()
+        if int(eid_str) in meta
+    ]
+    leaderboard.sort(key=lambda r: r["total"], reverse=True)
+    return {"leaderboard": leaderboard, "through_gw": current_gw}
+
+
 def build_manager_insights():
     """Manager-level stats built mostly from data already fetched elsewhere:
     chip timeline comes straight off entry/history (the same endpoint
@@ -693,6 +732,7 @@ def build_manager_insights():
     captain_picks = []
     captain_counts = {}
     squads = []
+    current_live_captains = {}
     if has_started:
         bootstrap_elements = {el["id"]: el["web_name"] for el in get_bootstrap()["elements"]}
         live_stats = get_live_stats(current_gw)
@@ -714,6 +754,9 @@ def build_manager_insights():
             captain_picks.append({**meta[eid], "element_id": element_id, "player_name": player_name, "points": points})
             bucket = captain_counts.setdefault(element_id, {"player_name": player_name, "count": 0, "points": points})
             bucket["count"] += 1
+            current_live_captains[eid] = (captain.get("multiplier", 2), points)
+
+    captaincy_king = _update_captaincy_ledger(members, meta, finalized_gws, current_gw, current_live_captains)
 
     payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
@@ -726,6 +769,7 @@ def build_manager_insights():
             "picks": captain_picks,
             "summary": sorted(captain_counts.values(), key=lambda c: c["count"], reverse=True),
         },
+        "captaincy_king": captaincy_king,
     }
     path = os.path.join(STATE_DIR, "manager_insights.json")
     write_json(path, payload)
@@ -742,7 +786,7 @@ def _contest_person(row):
 
 
 def _break_score_ties(rows, gw, live_stats_by_gw):
-    """MoW / Centurion: goals scored, then fewest conceded; leftover ties stay shared."""
+    """MoW tiebreak: goals scored, then fewest conceded; leftover ties stay shared."""
     if len(rows) <= 1:
         return rows, False
     if gw not in live_stats_by_gw:
@@ -759,7 +803,7 @@ def _break_score_ties(rows, gw, live_stats_by_gw):
 
 
 def compute_contests(league_id=CLASSIC_LEAGUE_ID):
-    """Build MoW / MoM / King / Centurion from Classic league entry histories."""
+    """Build MoW / MoM / King of the Ring from Classic league entry histories."""
     members = fetch_classic_league_members(league_id)
     events = get_all_events()
     events_by_id = {e["id"]: e for e in events}
@@ -898,52 +942,6 @@ def compute_contests(league_id=CLASSIC_LEAGUE_ID):
         ] if king_rows else [],
     }
 
-    # --- First Centurion (from Jan 2027): first 100+ GW, Classic league ---
-    centurion = {
-        "achieved": False,
-        "shared": False,
-        "provisional": False,
-        "winners": [],
-        "best": None,
-        "starts": CENTURION_START,
-    }
-    best_from_start = None
-    for gw in active_gws:
-        if gw < CENTURION_START_GW:
-            continue
-        rows = [
-            {**meta[eid], "points": scores[gw], "gw": gw}
-            for eid, scores in by_entry.items()
-            if gw in scores
-        ]
-        for r in rows:
-            if best_from_start is None or r["points"] > best_from_start["points"]:
-                best_from_start = r
-        centuries = [r for r in rows if r["points"] >= 100]
-        if not centuries:
-            continue
-        best = max(r["points"] for r in centuries)
-        tied = [r for r in centuries if r["points"] == best]
-        winners, shared = _break_score_ties(tied, gw, live_stats_by_gw)
-        centurion = {
-            "achieved": True,
-            "shared": shared,
-            "provisional": bool(events_by_id[gw].get("is_current") and not events_by_id[gw]["finished"]),
-            "gw": gw,
-            "points": best,
-            "starts": CENTURION_START,
-            "winners": [
-                {k: w[k] for k in ("entry_id", "team_name", "manager")}
-                for w in winners
-            ],
-            "best": None,
-        }
-        break
-    if not centurion["achieved"] and best_from_start:
-        centurion["best"] = {
-            k: best_from_start[k] for k in ("entry_id", "team_name", "manager", "gw", "points")
-        }
-
     nxt = next((e for e in events if e.get("is_next")), None)
     current_event = events_by_id.get(current_gw) if current_gw is not None else None
 
@@ -962,7 +960,6 @@ def compute_contests(league_id=CLASSIC_LEAGUE_ID):
         "manager_of_the_week": mow,
         "manager_of_the_month": mom,
         "king_of_the_ring": king,
-        "centurion": centurion,
     }
     path = os.path.join(STATE_DIR, "contests.json")
     write_json(path, payload)
