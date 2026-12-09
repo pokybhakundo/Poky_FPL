@@ -346,6 +346,7 @@
     box-shadow: var(--shadow-sm);
   }
   .award-card--king { --award-color: var(--highlight); --award-rgb: var(--highlight-rgb); }
+  .award-card--centurion { --award-color: var(--winner); --award-rgb: var(--winner-rgb); }
   .award-card--captaincy { --award-color: var(--winner); --award-rgb: var(--winner-rgb); }
   /* Flat broadcast-graphic band, not a gradient tile -- the bottom-left notch
      is the card's one signature move, echoed at small scale by the pennant
@@ -390,19 +391,6 @@
     text-wrap: balance;
   }
   .award-body { padding: 16px 22px 20px; }
-  .award-card-action {
-    position: absolute;
-    top: 10px;
-    right: 10px;
-    z-index: 2;
-    padding: 4px 10px;
-    font-size: var(--font-xxs);
-    letter-spacing: 0.3px;
-    color: #07111f;
-    background: rgba(7, 17, 31, 0.14);
-    border-color: rgba(7, 17, 31, 0.28);
-  }
-  .award-card-action:hover { background: rgba(7, 17, 31, 0.26); color: #07111f; transform: translateY(-1px); }
   .award-strapline { align-items: center; justify-content: space-between; margin-bottom: 14px; }
   .award-subtitle { color: var(--sub); font-size: var(--font-sm); }
   .award-status { white-space: nowrap; }
@@ -813,7 +801,6 @@
   }
   .profile-dialog::backdrop { background: rgba(2, 4, 9, 0.72); backdrop-filter: blur(3px); }
   .chart-dialog { width: min(960px, calc(100vw - 32px)); max-height: 92vh; }
-  .chart-dialog-table-wrap { max-height: 320px; overflow-y: auto; margin-bottom: 16px; }
   .chart-dialog #chartDialogTitle { margin-bottom: 12px; }
   .profile-close {
     position: absolute;
@@ -1598,7 +1585,10 @@
       <button type="button" id="mainTabMom" data-panel="mom" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-mom" tabindex="-1">Manager of the Month</button>
     </span>
     <span class="tab-wrap nav-item">
-      <button type="button" id="mainTabKing" data-panel="king" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-king" tabindex="-1">King of the Ring &amp; Captaincy King</button>
+      <button type="button" id="mainTabKing" data-panel="king" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-king" tabindex="-1">King of the Ring &amp; First Centurion</button>
+    </span>
+    <span class="tab-wrap nav-item">
+      <button type="button" id="mainTabCaptaincy" data-panel="captaincy" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-captaincy" tabindex="-1">Captaincy King</button>
     </span>
     <span class="tab-wrap nav-item">
       <button type="button" id="mainTabKnockout" data-panel="knockout" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-knockout" tabindex="-1">Knock Out Contest</button>
@@ -1631,6 +1621,9 @@
   </section>
   <section id="panel-king" class="panel" role="tabpanel" aria-labelledby="mainTabKing" tabindex="-1" hidden>
     <div class="contest-panel" id="kingContent"></div>
+  </section>
+  <section id="panel-captaincy" class="panel" role="tabpanel" aria-labelledby="mainTabCaptaincy" tabindex="-1" hidden>
+    <div class="contest-panel" id="captaincyContent"></div>
   </section>
   <section id="panel-knockout" class="panel" role="tabpanel" aria-labelledby="mainTabKnockout" tabindex="-1" hidden>
     <nav class="toolbar sub nav nav-pills" id="knockoutTabs" role="tablist" aria-label="Knockout league">
@@ -2227,6 +2220,7 @@ let resizeTimer = 0;
 function awardIcon(name) {
   const icons = {
     crown: '<path d="M3 8.5 7.2 12l4.8-7 4.8 7L21 8.5l-1.4 9H4.4L3 8.5Z"/><path d="M5 20h14"/>',
+    centurion: '<path d="M12 2.5 19 5v5.8c0 4.7-2.9 8.4-7 10.7-4.1-2.3-7-6-7-10.7V5l7-2.5Z"/><path d="M8.1 11.2h7.8M9.2 8.7v5M12 8.7v5M14.8 8.7v5"/>',
     captain: '<path d="M8 10V7a4 4 0 0 1 8 0v3"/><rect x="3" y="10" width="18" height="7" rx="3.5"/><path d="M3 13.5h18"/>',
   };
   return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[name] || ''}</svg>`;
@@ -2348,6 +2342,24 @@ const RULES = {
         <li>In the event of a tie between managers, the prize amount will be shared.</li>
       </ul>`,
   },
+  centurion: {
+    title: 'First Centurion of the Year',
+    body: `
+      <div class="league-tag">Source: Classic league only · Starts January 2027 (GW 19)</div>
+      <ul>
+        <li>The manager scoring the first century in the year 2027 (starting GW 19) will be the winner.</li>
+        <li>The winner will get free entry next season.</li>
+        <li>Negative points will be deducted.</li>
+        <li>In the event of multiple centurions:
+          <ol>
+            <li>The highest scorer of the current GW.</li>
+            <li>Most goals scored in the current Gameweek.</li>
+            <li>Fewest goals conceded in the current Gameweek.</li>
+            <li>Prize amount will be shared.</li>
+          </ol>
+        </li>
+      </ul>`,
+  },
   captaincy_king: {
     title: 'Captaincy King',
     body: `
@@ -2360,7 +2372,7 @@ const RULES = {
   },
 };
 
-const RULES_ORDER = ['legends', 'legacy', 'ko_details', 'mow', 'mom', 'king_only', 'captaincy_king'];
+const RULES_ORDER = ['legends', 'legacy', 'ko_details', 'mow', 'mom', 'king_only', 'centurion', 'captaincy_king'];
 
 const rulesBody = document.getElementById('rulesBody');
 
@@ -2876,11 +2888,6 @@ document.addEventListener('click', (e) => {
     openChartDialog('Top 15 Owned Players (Overall)', renderOwnedPlayersChart);
     return;
   }
-  const captaincyKingToggleEl = e.target.closest('#captaincyKingToggle');
-  if (captaincyKingToggleEl) {
-    openChartDialog('Captaincy King — Full Leaderboard', renderCaptaincyKingDialog);
-    return;
-  }
   const h2hCompareToggleEl = e.target.closest('#h2hCompareToggle');
   if (h2hCompareToggleEl) {
     h2hCompareOpen = !h2hCompareOpen;
@@ -3233,71 +3240,9 @@ function captainPieSlices() {
   }));
 }
 
-let captaincyKingSelected = null;
-
-function renderCaptaincyKingChart() {
-  const el = document.getElementById('captaincyKingChart');
-  if (!el) return;
-  const leaderboard = managerInsightsData?.captaincy_king?.leaderboard || [];
-  const row = leaderboard.find((r) => String(r.entry_id) === String(captaincyKingSelected));
-  if (!row) {
-    el.innerHTML = '<p class="trend-empty">No data for this manager yet.</p>';
-    return;
-  }
-  const gws = Object.keys(row.gws).map(Number).sort((a, b) => a - b);
-  Plotly.newPlot(el, [{
-    type: 'bar',
-    x: gws.map((gw) => `GW${gw}`),
-    y: gws.map((gw) => row.gws[String(gw)]),
-    marker: { color: '#45c99a' },
-    text: gws.map((gw) => String(row.gws[String(gw)])),
-    textposition: 'outside',
-    textfont: { color: '#f1f5f9' },
-    hovertemplate: '%{x} — %{y} pts<extra></extra>',
-  }], {
-    ...PLOTLY_BASE_LAYOUT,
-    width: dialogChartWidth(),
-    height: 260,
-    margin: { l: 44, r: 16, t: 20, b: 40 },
-    xaxis: { color: '#9fb2c8' },
-    yaxis: { title: 'Captain points', gridcolor: 'rgba(91,134,181,0.22)', color: '#9fb2c8' },
-  }, DIALOG_CHART_CONFIG);
-}
-
-function renderCaptaincyKingDialog() {
-  const body = document.getElementById('chartDialogBody');
-  if (!body) return;
-  const leaderboard = managerInsightsData?.captaincy_king?.leaderboard || [];
-  if (!leaderboard.length) {
-    body.innerHTML = '<p class="trend-empty">No captaincy data recorded yet.</p>';
-    return;
-  }
-  if (!leaderboard.some((r) => String(r.entry_id) === String(captaincyKingSelected))) {
-    captaincyKingSelected = leaderboard[0].entry_id;
-  }
-  const rows = leaderboard.map((r, i) => `<tr>
-      <td>${i + 1}</td>
-      <td>${managerLinkHTML(r.entry_id, r.manager, r.team_name)}</td>
-      <td class="pts">${r.total}</td>
-    </tr>`).join('');
-  body.innerHTML = `
-    <div class="chart-dialog-table-wrap">
-      <table class="contest-table">
-        <thead><tr><th>Rank</th><th>Manager</th><th>Total</th></tr></thead>
-        <tbody>${rows}</tbody>
-      </table>
-    </div>
-    <div class="trend-controls">
-      <span class="trend-select-wrap trend-select-a"><label for="captaincyKingSelect">Manager</label> <select id="captaincyKingSelect" class="form-select form-select-sm">${entryOptionsHTML(leaderboard, captaincyKingSelected, false)}</select></span>
-    </div>
-    <div id="captaincyKingChart" class="trend-chart-wrap"></div>`;
-  renderCaptaincyKingChart();
-}
-
 document.addEventListener('change', (e) => {
   if (e.target.id === 'h2hCompareA') { h2hCompareSelect.a = e.target.value; renderH2hCompareResult(); }
   else if (e.target.id === 'h2hCompareB') { h2hCompareSelect.b = e.target.value; renderH2hCompareResult(); }
-  else if (e.target.id === 'captaincyKingSelect') { captaincyKingSelected = e.target.value; renderCaptaincyKingChart(); }
 });
 
 function standingsRowHTML(row, league, captainMap) {
@@ -3453,12 +3398,38 @@ function renderKing(data) {
     ? kingWinners.map((winner) => awardWinnerHTML(winner, king?.shared ? 'Joint season leader' : 'Season leader')).join('')
     : awardWinnerHTML({ team_name: 'Awaiting standings', manager: 'The first completed gameweek will set the leader' }, 'Current status', true);
 
-  const captaincy = managerInsightsData?.captaincy_king;
-  const leaderboard = captaincy?.leaderboard || [];
-  const captaincyWinnerCards = leaderboard.length
-    ? leaderboard.slice(0, 3).map((row, i) => awardWinnerHTML(row, `#${i + 1} · ${row.total} pts`)).join('')
-    : awardWinnerHTML({ team_name: 'Awaiting captain data', manager: 'The leaderboard fills in as gameweeks are recorded' }, 'Current status', true);
-  const leaderTotal = leaderboard[0]?.total;
+  const cent = data?.centurion;
+  const centWinners = cent?.winners || [];
+  const centBadges = [
+    cent?.shared ? '<span class="badge rounded-pill shared">Shared</span>' : '',
+    cent?.provisional ? '<span class="badge rounded-pill live">Live</span>' : '',
+  ].join('');
+  let centKicker = 'Opens from GW 19';
+  let centWinnerCards = awardWinnerHTML(
+    { team_name: 'Awaiting the first 100-point score', manager: 'Contest opens from GW 19' },
+    'Target not unlocked',
+    true,
+  );
+  let centPoints = '100 pts';
+  let centGameweek = 'GW 19';
+  let centPointsLabel = 'Target';
+  let centGameweekLabel = 'Opens';
+
+  if (cent?.achieved && centWinners.length) {
+    centKicker = cent.shared ? 'Joint first centurions' : 'First centurion';
+    centWinnerCards = centWinners.map((winner) => awardWinnerHTML(winner, cent.shared ? 'Joint winner' : 'Winner')).join('');
+    centPoints = `${cent.points} pts`;
+    centGameweek = `GW ${cent.gw}`;
+    centPointsLabel = 'Winning points';
+    centGameweekLabel = 'Gameweek';
+  } else if (cent?.best) {
+    centKicker = 'Closest score so far';
+    centWinnerCards = awardWinnerHTML(cent.best, 'Best score from GW 19');
+    centPoints = `${cent.best.points} pts`;
+    centGameweek = `GW ${cent.best.gw}`;
+    centPointsLabel = 'Best points';
+    centGameweekLabel = 'Gameweek';
+  }
 
   document.getElementById('kingContent').innerHTML = `
     <p class="contest-rule">Click on <strong>Rulebook</strong> from Nav Bar to See Contest Details</p>
@@ -3486,28 +3457,47 @@ function renderKing(data) {
       </article>
       </div>
       <div class="col-12 col-md-6">
-      <article class="card award-card award-card--captaincy h-100">
-        <button type="button" id="captaincyKingToggle" class="btn btn-sm award-card-action">Full Leaderboard</button>
+      <article class="card award-card award-card--centurion h-100">
         <div class="award-band d-flex">
-          <span class="award-emblem">${awardIcon('captain')}</span>
+          <span class="award-emblem">${awardIcon('centurion')}</span>
           <div class="award-heading">
-            <span class="award-kicker">Season-long captaincy judgment</span>
-            <h2 class="award-title">Captaincy King</h2>
+            <span class="award-kicker">${escapeHTML(centKicker)}</span>
+            <h2 class="award-title">First Centurion of the Year</h2>
           </div>
         </div>
         <div class="award-body d-flex flex-column flex-grow-1">
           <div class="award-strapline d-flex">
-            <span class="award-subtitle">Most accumulated captain points, GW1&ndash;38</span>
+            <span class="award-subtitle">First manager to reach 100 points</span>
+            <span class="award-status">${centBadges}</span>
           </div>
-          <div class="award-winners">${captaincyWinnerCards}</div>
+          <div class="award-winners">${centWinnerCards}</div>
           <div class="award-scoreboard d-flex">
-            ${awardStatHTML('Leading total', leaderTotal == null ? '—' : `${leaderTotal} pts`)}
-            ${awardStatHTML('Through', captaincy?.through_gw ? `GW ${captaincy.through_gw}` : '—')}
+            ${awardStatHTML(centPointsLabel, centPoints)}
+            ${awardStatHTML(centGameweekLabel, centGameweek)}
           </div>
         </div>
       </article>
       </div>
     </div>`;
+}
+
+function renderCaptaincyKing() {
+  const captaincy = managerInsightsData?.captaincy_king;
+  const leaderboard = captaincy?.leaderboard || [];
+  const body = leaderboard.length
+    ? leaderboard.map((r, i) => `<tr>
+        <td>${i + 1}</td>
+        <td>${managerLinkHTML(r.entry_id, r.manager, r.team_name)}</td>
+        <td class="pts">${r.total}</td>
+      </tr>`).join('')
+    : '<tr><td colspan="3" class="empty">No captaincy data recorded yet.</td></tr>';
+  document.getElementById('captaincyContent').innerHTML = `
+    <div class="champ-wall-heading">Captaincy King ${captaincy?.through_gw ? `&middot; Through GW ${captaincy.through_gw}` : ''}</div>
+    <p class="contest-rule">Click on <strong>Rulebook</strong> from Nav Bar to See Contest Details</p>
+    <table class="table table-dark table-hover align-middle contest-table">
+      <thead><tr><th>Rank</th><th>Manager</th><th>Total</th></tr></thead>
+      <tbody>${body}</tbody>
+    </table>`;
 }
 
 function setSelectedTab(buttons, activeButton) {
@@ -3718,7 +3708,7 @@ async function loadState() {
     ]);
     if (classic) bracketData.classic = classic;
     if (h2h) bracketData.h2h = h2h;
-    if (insights) managerInsightsData = insights;
+    if (insights) { managerInsightsData = insights; renderCaptaincyKing(); }
     if (standings) {
       standingsData = standings;
       renderStandingsTable();

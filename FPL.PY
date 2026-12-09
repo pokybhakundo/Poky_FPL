@@ -19,6 +19,8 @@ _ROOT = os.path.dirname(os.path.abspath(__file__))
 STATE_DIR = os.path.join(_ROOT, "state")
 BRACKET_MAP_PATH = os.path.join(_ROOT, "bracket_map.json")
 
+CENTURION_START = "2027-01"  # display label for the Centurion contest start
+CENTURION_START_GW = 19  # first century from GW19 (January phase) onwards, Classic league
 _UA = {"User-Agent": "Mozilla/5.0"}
 
 # FPL's official Manager of the Month phase GW ranges (not calendar month of deadline).
@@ -530,13 +532,13 @@ def append_season_champions():
     """Once the real season's GW38 Final is fully settled and both knockout
     brackets have a champion, auto-append this season's row to every title
     this app can compute confidently: Classic League (final standings),
-    Jota Legends / Diogo Legacy (the KO bracket finals themselves), and King
-    of the Ring. H2H League, Poky FPL Cup, and First Centurion (retired —
-    see Captaincy King) are left as '-' placeholders instead of a guess —
-    H2H League has its own internal knockout process from GW35 onward that
-    this app doesn't track (it's not simply final standings rank), and Poky
-    FPL Cup has no data source in this app at all. These need one manual
-    edit to state/champions_history.json per season."""
+    Jota Legends / Diogo Legacy (the KO bracket finals themselves), King of
+    the Ring, and First Centurion. H2H League and Poky FPL Cup are left as
+    '-' placeholders instead of a guess — H2H League has its own internal
+    knockout process from GW35 onward that this app doesn't track (it's not
+    simply final standings rank), and Poky FPL Cup has no data source in
+    this app at all. Both need one manual edit to
+    state/champions_history.json per season."""
     final_gw = BASE_KNOCKOUT_START_GW + 4  # 38
     events_by_id = {e["id"]: e for e in get_all_events()}
     final_event = events_by_id.get(final_gw)
@@ -797,7 +799,7 @@ def _contest_person(row):
 
 
 def _break_score_ties(rows, gw, live_stats_by_gw):
-    """MoW tiebreak: goals scored, then fewest conceded; leftover ties stay shared."""
+    """MoW / Centurion: goals scored, then fewest conceded; leftover ties stay shared."""
     if len(rows) <= 1:
         return rows, False
     if gw not in live_stats_by_gw:
@@ -814,7 +816,7 @@ def _break_score_ties(rows, gw, live_stats_by_gw):
 
 
 def compute_contests(league_id=CLASSIC_LEAGUE_ID):
-    """Build MoW / MoM / King of the Ring from Classic league entry histories."""
+    """Build MoW / MoM / King / Centurion from Classic league entry histories."""
     members = fetch_classic_league_members(league_id)
     events = get_all_events()
     events_by_id = {e["id"]: e for e in events}
@@ -953,6 +955,52 @@ def compute_contests(league_id=CLASSIC_LEAGUE_ID):
         ] if king_rows else [],
     }
 
+    # --- First Centurion (from Jan 2027): first 100+ GW, Classic league ---
+    centurion = {
+        "achieved": False,
+        "shared": False,
+        "provisional": False,
+        "winners": [],
+        "best": None,
+        "starts": CENTURION_START,
+    }
+    best_from_start = None
+    for gw in active_gws:
+        if gw < CENTURION_START_GW:
+            continue
+        rows = [
+            {**meta[eid], "points": scores[gw], "gw": gw}
+            for eid, scores in by_entry.items()
+            if gw in scores
+        ]
+        for r in rows:
+            if best_from_start is None or r["points"] > best_from_start["points"]:
+                best_from_start = r
+        centuries = [r for r in rows if r["points"] >= 100]
+        if not centuries:
+            continue
+        best = max(r["points"] for r in centuries)
+        tied = [r for r in centuries if r["points"] == best]
+        winners, shared = _break_score_ties(tied, gw, live_stats_by_gw)
+        centurion = {
+            "achieved": True,
+            "shared": shared,
+            "provisional": bool(events_by_id[gw].get("is_current") and not events_by_id[gw]["finished"]),
+            "gw": gw,
+            "points": best,
+            "starts": CENTURION_START,
+            "winners": [
+                {k: w[k] for k in ("entry_id", "team_name", "manager")}
+                for w in winners
+            ],
+            "best": None,
+        }
+        break
+    if not centurion["achieved"] and best_from_start:
+        centurion["best"] = {
+            k: best_from_start[k] for k in ("entry_id", "team_name", "manager", "gw", "points")
+        }
+
     nxt = next((e for e in events if e.get("is_next")), None)
     current_event = events_by_id.get(current_gw) if current_gw is not None else None
 
@@ -971,6 +1019,7 @@ def compute_contests(league_id=CLASSIC_LEAGUE_ID):
         "manager_of_the_week": mow,
         "manager_of_the_month": mom,
         "king_of_the_ring": king,
+        "centurion": centurion,
     }
     path = os.path.join(STATE_DIR, "contests.json")
     write_json(path, payload)
