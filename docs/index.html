@@ -390,6 +390,19 @@
     text-wrap: balance;
   }
   .award-body { padding: 16px 22px 20px; }
+  .award-card-action {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 2;
+    padding: 4px 10px;
+    font-size: var(--font-xxs);
+    letter-spacing: 0.3px;
+    color: #07111f;
+    background: rgba(7, 17, 31, 0.14);
+    border-color: rgba(7, 17, 31, 0.28);
+  }
+  .award-card-action:hover { background: rgba(7, 17, 31, 0.26); color: #07111f; transform: translateY(-1px); }
   .award-strapline { align-items: center; justify-content: space-between; margin-bottom: 14px; }
   .award-subtitle { color: var(--sub); font-size: var(--font-sm); }
   .award-status { white-space: nowrap; }
@@ -3473,6 +3486,7 @@ function renderKing(data) {
       </div>
       <div class="col-12 col-md-6">
       <article class="card award-card award-card--captaincy h-100">
+        <button type="button" id="captaincyKingToggle" class="btn btn-sm award-card-action">Full Leaderboard</button>
         <div class="award-band d-flex">
           <span class="award-emblem">${awardIcon('captain')}</span>
           <div class="award-heading">
@@ -3492,8 +3506,7 @@ function renderKing(data) {
         </div>
       </article>
       </div>
-    </div>
-    <button type="button" id="captaincyKingToggle" class="btn btn-sm btn-outline-primary mow-captain-toggle">Captaincy King — Full Leaderboard</button>`;
+    </div>`;
 }
 
 function setSelectedTab(buttons, activeButton) {
