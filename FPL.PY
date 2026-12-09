@@ -645,20 +645,23 @@ def fetch_classic_league_members(league_id=CLASSIC_LEAGUE_ID):
     return fetch_classic_standings(league_id, top_n=None)
 
 
+CAPTAINCY_BACKFILL_PER_RUN = 10  # missing past GWs to backfill per run, bounds worst-case run time
+
+
 def _update_captaincy_ledger(members, meta, finalized_gws, current_gw, current_live_captains):
     """Season-long cumulative captain points (captain's actual score, already
     multiplied), persisted across runs since it can't be derived from any
-    single API response. Backfills at most one missing past finalized GW per
-    run to keep each poll's cost bounded; the current GW is free since it
-    reuses the picks already fetched this run for captain-of-the-week."""
+    single API response. Backfills up to CAPTAINCY_BACKFILL_PER_RUN missing
+    past finalized GWs per run to keep each poll's cost bounded; the current
+    GW is free since it reuses the picks already fetched this run for
+    captain-of-the-week."""
     path = os.path.join(STATE_DIR, "captaincy_points.json")
     state = read_json(path) if os.path.exists(path) else {}
     ledger = state.get("ledger", {})
     recorded = set(state.get("recorded_gws", []))
 
     missing = [gw for gw in finalized_gws if gw not in recorded]
-    if missing:
-        gw = missing[0]
+    for gw in missing[:CAPTAINCY_BACKFILL_PER_RUN]:
         live_stats = get_live_stats(gw)
         for row in members:
             eid = row["entry_id"]
