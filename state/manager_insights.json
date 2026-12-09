@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:20:01.974811+00:00",
+  "generated_at": "2026-12-09T21:28:08.962691+00:00",
   "form": {
     "gws": [
       10,
@@ -1643,7 +1643,9 @@
         "manager": "Swapnil Tiwari",
         "element_id": 426,
         "player_name": "B.Fernandes",
-        "points": 16
+        "points": 16,
+        "multiplier": 2,
+        "contribution": 32
       },
       {
         "entry_id": 1966033,
@@ -1651,7 +1653,9 @@
         "manager": "Biraj Shakya",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 3309536,
@@ -1659,7 +1663,9 @@
         "manager": "Anil Ghimire",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 2310055,
@@ -1667,7 +1673,9 @@
         "manager": "Sabin Shrestha",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 1575639,
@@ -1675,7 +1683,9 @@
         "manager": "Ganesh Sapkota",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 75325,
@@ -1683,7 +1693,9 @@
         "manager": "Kaushal Raj Ghimire",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 464574,
@@ -1691,7 +1703,9 @@
         "manager": "Mohan S Madai",
         "element_id": 426,
         "player_name": "B.Fernandes",
-        "points": 16
+        "points": 16,
+        "multiplier": 2,
+        "contribution": 32
       },
       {
         "entry_id": 4122498,
@@ -1699,7 +1713,9 @@
         "manager": "Rosham Sharma",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 3,
+        "contribution": 18
       },
       {
         "entry_id": 254926,
@@ -1707,7 +1723,9 @@
         "manager": "Mahesh Acharya",
         "element_id": 426,
         "player_name": "B.Fernandes",
-        "points": 16
+        "points": 16,
+        "multiplier": 2,
+        "contribution": 32
       },
       {
         "entry_id": 1548786,
@@ -1715,7 +1733,9 @@
         "manager": "Samir Gyawali",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 1664566,
@@ -1723,7 +1743,9 @@
         "manager": "Karna Karki",
         "element_id": 453,
         "player_name": "Barnes",
-        "points": 2
+        "points": 2,
+        "multiplier": 2,
+        "contribution": 4
       },
       {
         "entry_id": 228817,
@@ -1731,7 +1753,9 @@
         "manager": "shakti karki",
         "element_id": 426,
         "player_name": "B.Fernandes",
-        "points": 16
+        "points": 16,
+        "multiplier": 2,
+        "contribution": 32
       },
       {
         "entry_id": 2253554,
@@ -1739,7 +1763,9 @@
         "manager": "Subigya Shah",
         "element_id": 366,
         "player_name": "Wirtz",
-        "points": 2
+        "points": 2,
+        "multiplier": 2,
+        "contribution": 4
       },
       {
         "entry_id": 36783,
@@ -1747,7 +1773,9 @@
         "manager": "Bishal Neupane",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 1843084,
@@ -1755,7 +1783,9 @@
         "manager": "Prashant Guragai",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 969893,
@@ -1763,7 +1793,9 @@
         "manager": "Anit Yadav",
         "element_id": 453,
         "player_name": "Barnes",
-        "points": 2
+        "points": 2,
+        "multiplier": 2,
+        "contribution": 4
       },
       {
         "entry_id": 500535,
@@ -1771,7 +1803,9 @@
         "manager": "Akash Shrestha",
         "element_id": 426,
         "player_name": "B.Fernandes",
-        "points": 16
+        "points": 16,
+        "multiplier": 3,
+        "contribution": 48
       },
       {
         "entry_id": 1595343,
@@ -1779,7 +1813,9 @@
         "manager": "Ankit Bhaukajee",
         "element_id": 453,
         "player_name": "Barnes",
-        "points": 2
+        "points": 2,
+        "multiplier": 2,
+        "contribution": 4
       },
       {
         "entry_id": 1913463,
@@ -1787,7 +1823,9 @@
         "manager": "Nischal Koirala",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 3769764,
@@ -1795,7 +1833,9 @@
         "manager": "Rikesh Puri",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 1845615,
@@ -1803,7 +1843,9 @@
         "manager": "Rakesh Itani",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 395170,
@@ -1811,7 +1853,9 @@
         "manager": "Rajesh Baduwal",
         "element_id": 68,
         "player_name": "Tavernier",
-        "points": 2
+        "points": 2,
+        "multiplier": 2,
+        "contribution": 4
       },
       {
         "entry_id": 2017811,
@@ -1819,7 +1863,9 @@
         "manager": "Aayush Palikhel",
         "element_id": 379,
         "player_name": "Isak",
-        "points": 2
+        "points": 2,
+        "multiplier": 2,
+        "contribution": 4
       },
       {
         "entry_id": 5917809,
@@ -1827,7 +1873,9 @@
         "manager": "Sanjeev Niroula",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 4048482,
@@ -1835,7 +1883,9 @@
         "manager": "Saujan Acharya",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 2546180,
@@ -1843,7 +1893,9 @@
         "manager": "Don theGod",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 2659214,
@@ -1851,7 +1903,9 @@
         "manager": "Aayush Jha",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 165293,
@@ -1859,7 +1913,9 @@
         "manager": "Arjun Prasai",
         "element_id": 427,
         "player_name": "Mbeumo",
-        "points": 2
+        "points": 2,
+        "multiplier": 2,
+        "contribution": 4
       },
       {
         "entry_id": 1955412,
@@ -1867,7 +1923,9 @@
         "manager": "MESSI GOAT",
         "element_id": 453,
         "player_name": "Barnes",
-        "points": 2
+        "points": 2,
+        "multiplier": 2,
+        "contribution": 4
       },
       {
         "entry_id": 2798038,
@@ -1875,7 +1933,9 @@
         "manager": "Abhishek Jaiswal",
         "element_id": 40,
         "player_name": "Rogers",
-        "points": 3
+        "points": 3,
+        "multiplier": 2,
+        "contribution": 6
       },
       {
         "entry_id": 558137,
@@ -1883,7 +1943,9 @@
         "manager": "Rajiv Bhandari",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 1966921,
@@ -1891,7 +1953,9 @@
         "manager": "Rijan Bajagain",
         "element_id": 68,
         "player_name": "Tavernier",
-        "points": 2
+        "points": 2,
+        "multiplier": 2,
+        "contribution": 4
       },
       {
         "entry_id": 3479050,
@@ -1899,7 +1963,9 @@
         "manager": "Prasis Timilsena",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 2435657,
@@ -1907,7 +1973,9 @@
         "manager": "Rajendra Shrestha",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 6
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       }
     ],
     "summary": [
