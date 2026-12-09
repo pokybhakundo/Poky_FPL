@@ -1588,7 +1588,7 @@
       <button type="button" id="mainTabKing" data-panel="king" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-king" tabindex="-1">King of the Ring &amp; First Centurion</button>
     </span>
     <span class="tab-wrap nav-item">
-      <button type="button" id="mainTabCaptaincy" data-panel="captaincy" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-captaincy" tabindex="-1">Captaincy King</button>
+      <button type="button" id="mainTabCaptaincy" data-panel="captaincy" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-captaincy" tabindex="-1">Captain's Crown</button>
     </span>
     <span class="tab-wrap nav-item">
       <button type="button" id="mainTabKnockout" data-panel="knockout" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-knockout" tabindex="-1">Knock Out Contest</button>
@@ -2361,13 +2361,13 @@ const RULES = {
       </ul>`,
   },
   captaincy_king: {
-    title: 'Captaincy King',
+    title: "Captain's Crown",
     body: `
       <div class="league-tag">Source: Classic league only</div>
+      <p>The Captain's Crown is a season-long competition that rewards managers for their captaincy decisions throughout the FPL season.</p>
+      <p>Every manager's captaincy points will be tracked across all Gameweeks (GW1&ndash;GW38). The manager who accumulates the highest total captaincy points by the end of the season will be crowned the ultimate Captain's Crown champion.</p>
       <ul>
-        <li>Tests a manager's captaincy judgment across the whole season, rather than rewarding one exceptional Gameweek like King of the Ring.</li>
-        <li>Each manager's captain points are tracked every Gameweek, including the captaincy multiplier (and Triple Captain, when played).</li>
-        <li>The manager with the most accumulated captain points by GW38 wins.</li>
+        <li><strong>Tie Breaker:</strong> Current Season Classic League Ranking.</li>
       </ul>`,
   },
 };
@@ -3492,7 +3492,7 @@ function renderCaptaincyKing() {
       </tr>`).join('')
     : '<tr><td colspan="3" class="empty">No captaincy data recorded yet.</td></tr>';
   document.getElementById('captaincyContent').innerHTML = `
-    <div class="champ-wall-heading">Captaincy King ${captaincy?.through_gw ? `&middot; Through GW ${captaincy.through_gw}` : ''}</div>
+    <div class="champ-wall-heading">Captain's Crown ${captaincy?.through_gw ? `&middot; Through GW ${captaincy.through_gw}` : ''}</div>
     <p class="contest-rule">Click on <strong>Rulebook</strong> from Nav Bar to See Contest Details</p>
     <table class="table table-dark table-hover align-middle contest-table">
       <thead><tr><th>Rank</th><th>Manager</th><th>Total</th></tr></thead>

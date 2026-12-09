@@ -682,12 +682,14 @@ def _update_captaincy_ledger(members, meta, finalized_gws, current_gw, current_l
 
     write_json(path, {"ledger": ledger, "recorded_gws": sorted(recorded)})
 
+    rank_by_eid = {row["entry_id"]: row.get("rank") for row in members}
     leaderboard = [
         {**meta[int(eid_str)], "total": sum(gws.values()), "gws": gws}
         for eid_str, gws in ledger.items()
         if int(eid_str) in meta
     ]
-    leaderboard.sort(key=lambda r: r["total"], reverse=True)
+    # Tie-breaker: current season Classic League ranking (lower rank wins).
+    leaderboard.sort(key=lambda r: (-r["total"], rank_by_eid.get(r["entry_id"]) or float("inf")))
     return {"leaderboard": leaderboard, "through_gw": current_gw}
 
 
