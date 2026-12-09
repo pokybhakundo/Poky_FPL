@@ -754,7 +754,15 @@ def build_manager_insights():
             element_id = captain["element"]
             player_name = bootstrap_elements.get(element_id, "Unknown")
             points = live_stats.get(element_id, {}).get("total_points", 0)
-            captain_picks.append({**meta[eid], "element_id": element_id, "player_name": player_name, "points": points})
+            multiplier = captain.get("multiplier", 2)
+            captain_picks.append({
+                **meta[eid],
+                "element_id": element_id,
+                "player_name": player_name,
+                "points": points,
+                "multiplier": multiplier,
+                "contribution": points * multiplier,
+            })
             bucket = captain_counts.setdefault(element_id, {"player_name": player_name, "count": 0, "points": points})
             bucket["count"] += 1
             current_live_captains[eid] = (captain.get("multiplier", 2), points)
