@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-12T15:45:18.608471+00:00",
+  "generated_at": "2026-12-12T15:50:25.848479+00:00",
   "next_deadline": "2026-12-19T11:00:00Z",
   "current_gw": 15,
   "current_gw_finalized": false,
@@ -207,19 +207,14 @@
     },
     {
       "gw": 15,
-      "points": 6,
-      "shared": true,
+      "points": 9,
+      "shared": false,
       "provisional": true,
       "winners": [
         {
-          "entry_id": 969893,
-          "team_name": "Team Utthan",
-          "manager": "Anit Yadav"
-        },
-        {
-          "entry_id": 1664566,
-          "team_name": "BIR FC",
-          "manager": "Karna Karki"
+          "entry_id": 1966921,
+          "team_name": "FalamBottleKagaj",
+          "manager": "Rijan Bajagain"
         }
       ]
     }
