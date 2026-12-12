@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-12T15:35:17.644997+00:00",
+  "generated_at": "2026-12-12T15:40:16.828827+00:00",
   "next_deadline": "2026-12-19T11:00:00Z",
   "current_gw": 15,
   "current_gw_finalized": false,
@@ -207,14 +207,19 @@
     },
     {
       "gw": 15,
-      "points": 8,
-      "shared": false,
+      "points": 6,
+      "shared": true,
       "provisional": true,
       "winners": [
         {
           "entry_id": 969893,
           "team_name": "Team Utthan",
           "manager": "Anit Yadav"
+        },
+        {
+          "entry_id": 1664566,
+          "team_name": "BIR FC",
+          "manager": "Karna Karki"
         }
       ]
     }
@@ -299,7 +304,7 @@
     {
       "month": "December",
       "label": "December",
-      "points": 152,
+      "points": 150,
       "shared": false,
       "provisional": true,
       "gameweeks": [
