@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-12T15:30:29.981770+00:00",
+  "generated_at": "2026-12-12T15:35:17.644997+00:00",
   "next_deadline": "2026-12-19T11:00:00Z",
   "current_gw": 15,
   "current_gw_finalized": false,
@@ -207,15 +207,10 @@
     },
     {
       "gw": 15,
-      "points": 12,
-      "shared": true,
+      "points": 8,
+      "shared": false,
       "provisional": true,
       "winners": [
-        {
-          "entry_id": 33334,
-          "team_name": "Not too Xabi",
-          "manager": "Swapnil Tiwari"
-        },
         {
           "entry_id": 969893,
           "team_name": "Team Utthan",
@@ -304,7 +299,7 @@
     {
       "month": "December",
       "label": "December",
-      "points": 156,
+      "points": 152,
       "shared": false,
       "provisional": true,
       "gameweeks": [
