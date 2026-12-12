@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-12T15:25:15.785921+00:00",
+  "generated_at": "2026-12-12T15:30:29.981770+00:00",
   "next_deadline": "2026-12-19T11:00:00Z",
   "current_gw": 15,
   "current_gw_finalized": false,
@@ -207,14 +207,19 @@
     },
     {
       "gw": 15,
-      "points": 10,
-      "shared": false,
+      "points": 12,
+      "shared": true,
       "provisional": true,
       "winners": [
         {
-          "entry_id": 165293,
-          "team_name": "Power",
-          "manager": "Arjun Prasai"
+          "entry_id": 33334,
+          "team_name": "Not too Xabi",
+          "manager": "Swapnil Tiwari"
+        },
+        {
+          "entry_id": 969893,
+          "team_name": "Team Utthan",
+          "manager": "Anit Yadav"
         }
       ]
     }
@@ -299,7 +304,7 @@
     {
       "month": "December",
       "label": "December",
-      "points": 153,
+      "points": 156,
       "shared": false,
       "provisional": true,
       "gameweeks": [
