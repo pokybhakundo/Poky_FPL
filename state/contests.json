@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-12T15:00:26.980690+00:00",
+  "generated_at": "2026-12-12T15:05:15.104276+00:00",
   "next_deadline": "2026-12-19T11:00:00Z",
   "current_gw": 15,
   "current_gw_finalized": false,
@@ -207,10 +207,31 @@
     },
     {
       "gw": 15,
-      "points": 0,
-      "shared": false,
+      "points": 5,
+      "shared": true,
       "provisional": true,
-      "winners": []
+      "winners": [
+        {
+          "entry_id": 75325,
+          "team_name": "CuledBarca",
+          "manager": "Kaushal Raj Ghimire"
+        },
+        {
+          "entry_id": 969893,
+          "team_name": "Team Utthan",
+          "manager": "Anit Yadav"
+        },
+        {
+          "entry_id": 1664566,
+          "team_name": "BIR FC",
+          "manager": "Karna Karki"
+        },
+        {
+          "entry_id": 1966921,
+          "team_name": "FalamBottleKagaj",
+          "manager": "Rijan Bajagain"
+        }
+      ]
     }
   ],
   "manager_of_the_month": [
@@ -293,7 +314,7 @@
     {
       "month": "December",
       "label": "December",
-      "points": 148,
+      "points": 150,
       "shared": false,
       "provisional": true,
       "gameweeks": [
