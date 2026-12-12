@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-12T14:10:22.624406+00:00",
+  "generated_at": "2026-12-12T14:15:20.389056+00:00",
   "next_deadline": "2026-12-19T11:00:00Z",
   "current_gw": 15,
   "current_gw_finalized": false,
@@ -207,16 +207,10 @@
     },
     {
       "gw": 15,
-      "points": 88,
+      "points": 0,
       "shared": false,
       "provisional": true,
-      "winners": [
-        {
-          "entry_id": 500535,
-          "team_name": "Jhol Momo",
-          "manager": "Akash Shrestha"
-        }
-      ]
+      "winners": []
     }
   ],
   "manager_of_the_month": [
@@ -299,7 +293,7 @@
     {
       "month": "December",
       "label": "December",
-      "points": 236,
+      "points": 148,
       "shared": false,
       "provisional": true,
       "gameweeks": [
