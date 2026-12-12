@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:05:28.244691+00:00",
+  "generated_at": "2026-12-12T16:10:24.486259+00:00",
   "form": {
     "gws": [
       10,
@@ -468,25 +468,6 @@
       ]
     },
     {
-      "entry_id": 1548786,
-      "team_name": "ThunderYeti",
-      "manager": "Samir Gyawali",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
-        }
-      ]
-    },
-    {
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
@@ -502,6 +483,25 @@
         {
           "name": "freehit",
           "gw": 14
+        }
+      ]
+    },
+    {
+      "entry_id": 1548786,
+      "team_name": "ThunderYeti",
+      "manager": "Samir Gyawali",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 6
         }
       ]
     },
@@ -1037,30 +1037,6 @@
       ]
     },
     {
-      "entry_id": 1548786,
-      "team_name": "ThunderYeti",
-      "manager": "Samir Gyawali",
-      "starters": [
-        "Raya",
-        "Silva",
-        "Jacquet",
-        "De Cuyper",
-        "B.Fernandes",
-        "Gro\u00df",
-        "Rogers",
-        "Barnes",
-        "Tavernier",
-        "Haaland",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Phillips",
-        "Kostoulas",
-        "Davis",
-        "Thomas"
-      ]
-    },
-    {
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
@@ -1082,6 +1058,30 @@
         "Rogers",
         "Tavernier",
         "Muharemovi\u0107"
+      ]
+    },
+    {
+      "entry_id": 1548786,
+      "team_name": "ThunderYeti",
+      "manager": "Samir Gyawali",
+      "starters": [
+        "Raya",
+        "Silva",
+        "Jacquet",
+        "De Cuyper",
+        "B.Fernandes",
+        "Gro\u00df",
+        "Rogers",
+        "Barnes",
+        "Tavernier",
+        "Haaland",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Phillips",
+        "Kostoulas",
+        "Davis",
+        "Thomas"
       ]
     },
     {
@@ -1732,21 +1732,21 @@
         "contribution": 2
       },
       {
-        "entry_id": 1548786,
-        "team_name": "ThunderYeti",
-        "manager": "Samir Gyawali",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 254926,
         "team_name": "Vrum Vrummmmmm",
         "manager": "Mahesh Acharya",
         "element_id": 426,
         "player_name": "B.Fernandes",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 1548786,
+        "team_name": "ThunderYeti",
+        "manager": "Samir Gyawali",
+        "element_id": 411,
+        "player_name": "Haaland",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
@@ -1817,9 +1817,9 @@
         "manager": "Ankit Bhaukajee",
         "element_id": 366,
         "player_name": "Wirtz",
-        "points": 1,
+        "points": 3,
         "multiplier": 2,
-        "contribution": 2
+        "contribution": 6
       },
       {
         "entry_id": 3769764,
@@ -1867,9 +1867,9 @@
         "manager": "Aayush Palikhel",
         "element_id": 366,
         "player_name": "Wirtz",
-        "points": 1,
+        "points": 3,
         "multiplier": 2,
-        "contribution": 2
+        "contribution": 6
       },
       {
         "entry_id": 4048482,
@@ -2001,7 +2001,7 @@
       {
         "player_name": "Wirtz",
         "count": 2,
-        "points": 1
+        "points": 3
       },
       {
         "player_name": "Cunha",
@@ -2276,6 +2276,29 @@
         }
       },
       {
+        "entry_id": 1595343,
+        "team_name": "Janta Tanna Chahncha",
+        "manager": "Ankit Bhaukajee",
+        "total": 186,
+        "gws": {
+          "1": 4,
+          "14": 4,
+          "2": 26,
+          "3": 18,
+          "4": 18,
+          "5": 12,
+          "6": 4,
+          "7": 26,
+          "8": 16,
+          "9": 4,
+          "10": 4,
+          "11": 4,
+          "12": 20,
+          "13": 20,
+          "15": 6
+        }
+      },
+      {
         "entry_id": 1664566,
         "team_name": "BIR FC",
         "manager": "Karna Karki",
@@ -2342,29 +2365,6 @@
           "12": 4,
           "13": 16,
           "15": 0
-        }
-      },
-      {
-        "entry_id": 1595343,
-        "team_name": "Janta Tanna Chahncha",
-        "manager": "Ankit Bhaukajee",
-        "total": 182,
-        "gws": {
-          "1": 4,
-          "14": 4,
-          "2": 26,
-          "3": 18,
-          "4": 18,
-          "5": 12,
-          "6": 4,
-          "7": 26,
-          "8": 16,
-          "9": 4,
-          "10": 4,
-          "11": 4,
-          "12": 20,
-          "13": 20,
-          "15": 2
         }
       },
       {
@@ -2529,6 +2529,29 @@
         }
       },
       {
+        "entry_id": 2017811,
+        "team_name": "HeavyMetal Areola",
+        "manager": "Aayush Palikhel",
+        "total": 173,
+        "gws": {
+          "1": 4,
+          "14": 4,
+          "2": 14,
+          "3": 27,
+          "4": 24,
+          "5": 12,
+          "6": 4,
+          "7": 26,
+          "8": 16,
+          "9": 4,
+          "10": 4,
+          "11": 10,
+          "12": 14,
+          "13": 4,
+          "15": 6
+        }
+      },
+      {
         "entry_id": 4048482,
         "team_name": "Bhaire FC",
         "manager": "Saujan Acharya",
@@ -2572,29 +2595,6 @@
           "12": 4,
           "13": 16,
           "15": 0
-        }
-      },
-      {
-        "entry_id": 2017811,
-        "team_name": "HeavyMetal Areola",
-        "manager": "Aayush Palikhel",
-        "total": 169,
-        "gws": {
-          "1": 4,
-          "14": 4,
-          "2": 14,
-          "3": 27,
-          "4": 24,
-          "5": 12,
-          "6": 4,
-          "7": 26,
-          "8": 16,
-          "9": 4,
-          "10": 4,
-          "11": 10,
-          "12": 14,
-          "13": 4,
-          "15": 2
         }
       },
       {
