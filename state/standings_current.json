@@ -1,6 +1,6 @@
 {
   "gw": 15,
-  "generated_at": "2026-12-13T20:15:30.177938+00:00",
+  "generated_at": "2026-12-13T20:20:21.253383+00:00",
   "classic": [
     {
       "rank": 1,
@@ -20,19 +20,19 @@
     },
     {
       "rank": 3,
+      "entry_id": 1575639,
+      "team_name": "SpecialOne",
+      "manager": "Ganesh Sapkota",
+      "gw_points": 75,
+      "total_points": 922
+    },
+    {
+      "rank": 4,
       "entry_id": 2310055,
       "team_name": "NetSix&Chill FC",
       "manager": "Sabin Shrestha",
       "gw_points": 70,
       "total_points": 922
-    },
-    {
-      "rank": 4,
-      "entry_id": 1575639,
-      "team_name": "SpecialOne",
-      "manager": "Ganesh Sapkota",
-      "gw_points": 73,
-      "total_points": 920
     },
     {
       "rank": 5,
@@ -47,23 +47,23 @@
       "entry_id": 1548786,
       "team_name": "ThunderYeti",
       "manager": "Samir Gyawali",
-      "gw_points": 72,
-      "total_points": 901
-    },
-    {
-      "rank": 7,
-      "entry_id": 75325,
-      "team_name": "CuledBarca",
-      "manager": "Kaushal Raj Ghimire",
-      "gw_points": 53,
-      "total_points": 899
+      "gw_points": 73,
+      "total_points": 902
     },
     {
       "rank": 7,
       "entry_id": 464574,
       "team_name": "The Carrick Masters",
       "manager": "Mohan S Madai",
-      "gw_points": 55,
+      "gw_points": 57,
+      "total_points": 901
+    },
+    {
+      "rank": 8,
+      "entry_id": 75325,
+      "team_name": "CuledBarca",
+      "manager": "Kaushal Raj Ghimire",
+      "gw_points": 53,
       "total_points": 899
     },
     {
@@ -87,8 +87,8 @@
       "entry_id": 228817,
       "team_name": "4toothee1",
       "manager": "shakti karki",
-      "gw_points": 53,
-      "total_points": 879
+      "gw_points": 55,
+      "total_points": 881
     },
     {
       "rank": 12,
@@ -100,6 +100,14 @@
     },
     {
       "rank": 13,
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "gw_points": 51,
+      "total_points": 873
+    },
+    {
+      "rank": 14,
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
@@ -107,15 +115,15 @@
       "total_points": 872
     },
     {
-      "rank": 14,
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "gw_points": 49,
-      "total_points": 871
+      "rank": 15,
+      "entry_id": 254926,
+      "team_name": "Vrum Vrummmmmm",
+      "manager": "Mahesh Acharya",
+      "gw_points": 39,
+      "total_points": 868
     },
     {
-      "rank": 15,
+      "rank": 16,
       "entry_id": 1595343,
       "team_name": "Janta Tanna Chahncha",
       "manager": "Ankit Bhaukajee",
@@ -123,27 +131,19 @@
       "total_points": 866
     },
     {
-      "rank": 16,
-      "entry_id": 254926,
-      "team_name": "Vrum Vrummmmmm",
-      "manager": "Mahesh Acharya",
-      "gw_points": 37,
-      "total_points": 866
+      "rank": 17,
+      "entry_id": 500535,
+      "team_name": "Jhol Momo",
+      "manager": "Akash Shrestha",
+      "gw_points": 51,
+      "total_points": 864
     },
     {
-      "rank": 17,
+      "rank": 18,
       "entry_id": 1845615,
       "team_name": "Kylian Dictator",
       "manager": "Rakesh Itani",
       "gw_points": 67,
-      "total_points": 862
-    },
-    {
-      "rank": 18,
-      "entry_id": 500535,
-      "team_name": "Jhol Momo",
-      "manager": "Akash Shrestha",
-      "gw_points": 49,
       "total_points": 862
     },
     {
@@ -159,8 +159,8 @@
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
-      "gw_points": 33,
-      "total_points": 847
+      "gw_points": 34,
+      "total_points": 848
     },
     {
       "rank": 21,
@@ -215,8 +215,8 @@
       "entry_id": 5917809,
       "team_name": "Sanjeev's Team",
       "manager": "Sanjeev Niroula",
-      "gw_points": 49,
-      "total_points": 817
+      "gw_points": 50,
+      "total_points": 818
     },
     {
       "rank": 28,
@@ -239,8 +239,8 @@
       "entry_id": 1955412,
       "team_name": "MAGA",
       "manager": "MESSI GOAT",
-      "gw_points": 55,
-      "total_points": 797
+      "gw_points": 56,
+      "total_points": 798
     },
     {
       "rank": 31,
@@ -271,8 +271,8 @@
       "entry_id": 2435657,
       "team_name": "HawaHawai",
       "manager": "Rajendra Shrestha",
-      "gw_points": 55,
-      "total_points": 761
+      "gw_points": 56,
+      "total_points": 762
     }
   ],
   "h2h": [
