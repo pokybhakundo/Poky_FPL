@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:50:19.094322+00:00",
+  "generated_at": "2026-12-13T16:55:20.590971+00:00",
   "form": {
     "gws": [
       10,
@@ -491,6 +491,25 @@
       ]
     },
     {
+      "entry_id": 36783,
+      "team_name": "Kids to Unc's FC",
+      "manager": "Bishal Neupane",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 6
+        }
+      ]
+    },
+    {
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
@@ -525,21 +544,17 @@
       ]
     },
     {
-      "entry_id": 36783,
-      "team_name": "Kids to Unc's FC",
-      "manager": "Bishal Neupane",
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
       "chips": [
         {
-          "name": "bboost",
-          "gw": 1
+          "name": "wildcard",
+          "gw": 4
         },
         {
           "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
+          "gw": 7
         }
       ]
     },
@@ -563,32 +578,6 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 4
-        },
-        {
-          "name": "3xc",
-          "gw": 7
-        }
-      ]
-    },
-    {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 6
-        }
-      ]
-    },
-    {
       "entry_id": 500535,
       "team_name": "Jhol Momo",
       "manager": "Akash Shrestha",
@@ -604,13 +593,13 @@
       ]
     },
     {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
       "chips": [
         {
           "name": "wildcard",
-          "gw": 9
+          "gw": 6
         }
       ]
     },
@@ -634,6 +623,17 @@
         {
           "name": "freehit",
           "gw": 5
+        }
+      ]
+    },
+    {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 9
         }
       ]
     },
@@ -1061,6 +1061,30 @@
       ]
     },
     {
+      "entry_id": 36783,
+      "team_name": "Kids to Unc's FC",
+      "manager": "Bishal Neupane",
+      "starters": [
+        "Raya",
+        "Calafiori",
+        "De Cuyper",
+        "Egan",
+        "Gro\u00df",
+        "Wirtz",
+        "Rogers",
+        "Manzambi",
+        "Haaland",
+        "Isak",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Kinsky",
+        "Thomas",
+        "Muharemovi\u0107",
+        "King"
+      ]
+    },
+    {
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
@@ -1109,27 +1133,27 @@
       ]
     },
     {
-      "entry_id": 36783,
-      "team_name": "Kids to Unc's FC",
-      "manager": "Bishal Neupane",
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
       "starters": [
-        "Raya",
-        "Calafiori",
+        "Kinsky",
+        "Jacquet",
         "De Cuyper",
-        "Egan",
-        "Gro\u00df",
+        "Van Hecke",
+        "Tavernier",
         "Wirtz",
-        "Rogers",
-        "Manzambi",
+        "B.Fernandes",
+        "Gro\u00df",
+        "Schade",
         "Haaland",
-        "Isak",
-        "Calvert-Lewin"
+        "N.Jackson"
       ],
       "bench": [
-        "Kinsky",
-        "Thomas",
+        "Petrovi\u0107",
+        "Evanilson",
         "Muharemovi\u0107",
-        "King"
+        "Egan"
       ]
     },
     {
@@ -1157,27 +1181,27 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
+      "entry_id": 500535,
+      "team_name": "Jhol Momo",
+      "manager": "Akash Shrestha",
       "starters": [
-        "Kinsky",
-        "Jacquet",
+        "Tzolakis",
         "De Cuyper",
-        "Van Hecke",
-        "Tavernier",
-        "Wirtz",
+        "Jacquet",
+        "Calafiori",
         "B.Fernandes",
-        "Gro\u00df",
-        "Schade",
+        "Manzambi",
+        "Wirtz",
+        "Belloumi",
+        "Rogers",
         "Haaland",
-        "N.Jackson"
+        "Barry"
       ],
       "bench": [
-        "Petrovi\u0107",
+        "Verbruggen",
         "Evanilson",
-        "Muharemovi\u0107",
-        "Egan"
+        "Egan",
+        "Thomas"
       ]
     },
     {
@@ -1205,27 +1229,27 @@
       ]
     },
     {
-      "entry_id": 500535,
-      "team_name": "Jhol Momo",
-      "manager": "Akash Shrestha",
+      "entry_id": 1845615,
+      "team_name": "Kylian Dictator",
+      "manager": "Rakesh Itani",
       "starters": [
-        "Tzolakis",
+        "Horn\u00ed\u010dek",
         "De Cuyper",
-        "Jacquet",
+        "Gvardiol",
         "Calafiori",
-        "B.Fernandes",
-        "Manzambi",
-        "Wirtz",
-        "Belloumi",
-        "Rogers",
+        "Gro\u00df",
+        "Tavernier",
+        "Gibbs-White",
+        "Barnes",
         "Haaland",
-        "Barry"
+        "Evanilson",
+        "N.Jackson"
       ],
       "bench": [
-        "Verbruggen",
-        "Evanilson",
-        "Egan",
-        "Thomas"
+        "Raya",
+        "Gomez",
+        "Mykolenko",
+        "Mitchell"
       ]
     },
     {
@@ -1250,30 +1274,6 @@
         "Barry",
         "Hill",
         "Diop"
-      ]
-    },
-    {
-      "entry_id": 1845615,
-      "team_name": "Kylian Dictator",
-      "manager": "Rakesh Itani",
-      "starters": [
-        "Horn\u00ed\u010dek",
-        "De Cuyper",
-        "Gvardiol",
-        "Calafiori",
-        "Gro\u00df",
-        "Tavernier",
-        "Gibbs-White",
-        "Barnes",
-        "Haaland",
-        "Evanilson",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Raya",
-        "Gomez",
-        "Mykolenko",
-        "Mitchell"
       ]
     },
     {
@@ -1742,6 +1742,16 @@
         "contribution": 12
       },
       {
+        "entry_id": 36783,
+        "team_name": "Kids to Unc's FC",
+        "manager": "Bishal Neupane",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
+      },
+      {
         "entry_id": 1664566,
         "team_name": "BIR FC",
         "manager": "Karna Karki",
@@ -1762,14 +1772,14 @@
         "contribution": 0
       },
       {
-        "entry_id": 36783,
-        "team_name": "Kids to Unc's FC",
-        "manager": "Bishal Neupane",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 6,
+        "entry_id": 228817,
+        "team_name": "4toothee1",
+        "manager": "shakti karki",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 12
+        "contribution": 0
       },
       {
         "entry_id": 254926,
@@ -1782,9 +1792,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 228817,
-        "team_name": "4toothee1",
-        "manager": "shakti karki",
+        "entry_id": 500535,
+        "team_name": "Jhol Momo",
+        "manager": "Akash Shrestha",
         "element_id": 426,
         "player_name": "B.Fernandes",
         "points": 0,
@@ -1802,19 +1812,9 @@
         "contribution": 6
       },
       {
-        "entry_id": 500535,
-        "team_name": "Jhol Momo",
-        "manager": "Akash Shrestha",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
-        "entry_id": 1913463,
-        "team_name": "nkzzz_21",
-        "manager": "Nischal Koirala",
+        "entry_id": 1845615,
+        "team_name": "Kylian Dictator",
+        "manager": "Rakesh Itani",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 6,
@@ -1822,9 +1822,9 @@
         "contribution": 12
       },
       {
-        "entry_id": 1845615,
-        "team_name": "Kylian Dictator",
-        "manager": "Rakesh Itani",
+        "entry_id": 1913463,
+        "team_name": "nkzzz_21",
+        "manager": "Nischal Koirala",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 6,
