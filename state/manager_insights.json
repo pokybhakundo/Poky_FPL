@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:20:20.855490+00:00",
+  "generated_at": "2026-12-13T18:25:27.573487+00:00",
   "form": {
     "gws": [
       10,
@@ -559,6 +559,17 @@
       ]
     },
     {
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 6
+        }
+      ]
+    },
+    {
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
@@ -573,32 +584,6 @@
         },
         {
           "name": "freehit",
-          "gw": 14
-        }
-      ]
-    },
-    {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 6
-        }
-      ]
-    },
-    {
-      "entry_id": 500535,
-      "team_name": "Jhol Momo",
-      "manager": "Akash Shrestha",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "3xc",
           "gw": 14
         }
       ]
@@ -623,6 +608,21 @@
         {
           "name": "freehit",
           "gw": 5
+        }
+      ]
+    },
+    {
+      "entry_id": 500535,
+      "team_name": "Jhol Momo",
+      "manager": "Akash Shrestha",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "3xc",
+          "gw": 14
         }
       ]
     },
@@ -1157,30 +1157,6 @@
       ]
     },
     {
-      "entry_id": 254926,
-      "team_name": "Vrum Vrummmmmm",
-      "manager": "Mahesh Acharya",
-      "starters": [
-        "Verbruggen",
-        "Vuskovic",
-        "Calafiori",
-        "Van Hecke",
-        "Davis",
-        "Gro\u00df",
-        "Wirtz",
-        "B.Fernandes",
-        "Barry",
-        "Calvert-Lewin",
-        "Haaland"
-      ],
-      "bench": [
-        "Forster",
-        "Rogers",
-        "Tavernier",
-        "Muharemovi\u0107"
-      ]
-    },
-    {
       "entry_id": 1595343,
       "team_name": "Janta Tanna Chahncha",
       "manager": "Ankit Bhaukajee",
@@ -1205,27 +1181,27 @@
       ]
     },
     {
-      "entry_id": 500535,
-      "team_name": "Jhol Momo",
-      "manager": "Akash Shrestha",
+      "entry_id": 254926,
+      "team_name": "Vrum Vrummmmmm",
+      "manager": "Mahesh Acharya",
       "starters": [
-        "Tzolakis",
-        "De Cuyper",
-        "Jacquet",
+        "Verbruggen",
+        "Vuskovic",
         "Calafiori",
-        "B.Fernandes",
-        "Manzambi",
+        "Van Hecke",
+        "Davis",
+        "Gro\u00df",
         "Wirtz",
-        "Belloumi",
-        "Rogers",
-        "Haaland",
-        "Barry"
+        "B.Fernandes",
+        "Barry",
+        "Calvert-Lewin",
+        "Haaland"
       ],
       "bench": [
-        "Verbruggen",
-        "Evanilson",
-        "Egan",
-        "Thomas"
+        "Forster",
+        "Rogers",
+        "Tavernier",
+        "Muharemovi\u0107"
       ]
     },
     {
@@ -1250,6 +1226,30 @@
         "Gomez",
         "Mykolenko",
         "Mitchell"
+      ]
+    },
+    {
+      "entry_id": 500535,
+      "team_name": "Jhol Momo",
+      "manager": "Akash Shrestha",
+      "starters": [
+        "Tzolakis",
+        "De Cuyper",
+        "Jacquet",
+        "Calafiori",
+        "B.Fernandes",
+        "Manzambi",
+        "Wirtz",
+        "Belloumi",
+        "Rogers",
+        "Haaland",
+        "Barry"
+      ],
+      "bench": [
+        "Verbruggen",
+        "Evanilson",
+        "Egan",
+        "Thomas"
       ]
     },
     {
@@ -1373,30 +1373,6 @@
       ]
     },
     {
-      "entry_id": 2017811,
-      "team_name": "HeavyMetal Areola",
-      "manager": "Aayush Palikhel",
-      "starters": [
-        "Roefs",
-        "Calafiori",
-        "De Cuyper",
-        "Davis",
-        "Wirtz",
-        "Neto",
-        "Tavernier",
-        "Gro\u00df",
-        "Isak",
-        "Evanilson",
-        "Haaland"
-      ],
-      "bench": [
-        "Palmer",
-        "Rice",
-        "Justin",
-        "van Ewijk"
-      ]
-    },
-    {
       "entry_id": 4048482,
       "team_name": "Bhaire FC",
       "manager": "Saujan Acharya",
@@ -1418,6 +1394,30 @@
         "Konsa",
         "Evanilson",
         "Belloumi"
+      ]
+    },
+    {
+      "entry_id": 2017811,
+      "team_name": "HeavyMetal Areola",
+      "manager": "Aayush Palikhel",
+      "starters": [
+        "Roefs",
+        "Calafiori",
+        "De Cuyper",
+        "Davis",
+        "Wirtz",
+        "Neto",
+        "Tavernier",
+        "Gro\u00df",
+        "Isak",
+        "Evanilson",
+        "Haaland"
+      ],
+      "bench": [
+        "Palmer",
+        "Rice",
+        "Justin",
+        "van Ewijk"
       ]
     },
     {
@@ -1782,16 +1782,6 @@
         "contribution": 0
       },
       {
-        "entry_id": 254926,
-        "team_name": "Vrum Vrummmmmm",
-        "manager": "Mahesh Acharya",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 1595343,
         "team_name": "Janta Tanna Chahncha",
         "manager": "Ankit Bhaukajee",
@@ -1802,9 +1792,9 @@
         "contribution": 6
       },
       {
-        "entry_id": 500535,
-        "team_name": "Jhol Momo",
-        "manager": "Akash Shrestha",
+        "entry_id": 254926,
+        "team_name": "Vrum Vrummmmmm",
+        "manager": "Mahesh Acharya",
         "element_id": 426,
         "player_name": "B.Fernandes",
         "points": 0,
@@ -1820,6 +1810,16 @@
         "points": 6,
         "multiplier": 2,
         "contribution": 12
+      },
+      {
+        "entry_id": 500535,
+        "team_name": "Jhol Momo",
+        "manager": "Akash Shrestha",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
       },
       {
         "entry_id": 1913463,
@@ -1872,16 +1872,6 @@
         "contribution": 12
       },
       {
-        "entry_id": 2017811,
-        "team_name": "HeavyMetal Areola",
-        "manager": "Aayush Palikhel",
-        "element_id": 366,
-        "player_name": "Wirtz",
-        "points": 3,
-        "multiplier": 2,
-        "contribution": 6
-      },
-      {
         "entry_id": 4048482,
         "team_name": "Bhaire FC",
         "manager": "Saujan Acharya",
@@ -1890,6 +1880,16 @@
         "points": 6,
         "multiplier": 2,
         "contribution": 12
+      },
+      {
+        "entry_id": 2017811,
+        "team_name": "HeavyMetal Areola",
+        "manager": "Aayush Palikhel",
+        "element_id": 366,
+        "player_name": "Wirtz",
+        "points": 3,
+        "multiplier": 2,
+        "contribution": 6
       },
       {
         "entry_id": 2659214,
