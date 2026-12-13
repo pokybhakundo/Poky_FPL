@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:45:26.989899+00:00",
+  "generated_at": "2026-12-13T14:50:18.803722+00:00",
   "form": {
     "gws": [
       10,
@@ -536,25 +536,6 @@
       ]
     },
     {
-      "entry_id": 254926,
-      "team_name": "Vrum Vrummmmmm",
-      "manager": "Mahesh Acharya",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 14
-        }
-      ]
-    },
-    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -578,13 +559,21 @@
       ]
     },
     {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
+      "entry_id": 254926,
+      "team_name": "Vrum Vrummmmmm",
+      "manager": "Mahesh Acharya",
       "chips": [
         {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
           "name": "wildcard",
-          "gw": 9
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 14
         }
       ]
     },
@@ -600,6 +589,17 @@
         {
           "name": "3xc",
           "gw": 14
+        }
+      ]
+    },
+    {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 9
         }
       ]
     },
@@ -1133,30 +1133,6 @@
       ]
     },
     {
-      "entry_id": 254926,
-      "team_name": "Vrum Vrummmmmm",
-      "manager": "Mahesh Acharya",
-      "starters": [
-        "Verbruggen",
-        "Vuskovic",
-        "Calafiori",
-        "Van Hecke",
-        "Davis",
-        "Gro\u00df",
-        "Wirtz",
-        "B.Fernandes",
-        "Barry",
-        "Calvert-Lewin",
-        "Haaland"
-      ],
-      "bench": [
-        "Forster",
-        "Rogers",
-        "Tavernier",
-        "Muharemovi\u0107"
-      ]
-    },
-    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -1181,27 +1157,27 @@
       ]
     },
     {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
+      "entry_id": 254926,
+      "team_name": "Vrum Vrummmmmm",
+      "manager": "Mahesh Acharya",
       "starters": [
-        "Kinsky",
-        "De Cuyper",
-        "Van Hecke",
+        "Verbruggen",
         "Vuskovic",
-        "Rogers",
+        "Calafiori",
+        "Van Hecke",
+        "Davis",
         "Gro\u00df",
-        "Tavernier",
-        "Barnes",
-        "Belloumi",
-        "Haaland",
-        "Thiago"
+        "Wirtz",
+        "B.Fernandes",
+        "Barry",
+        "Calvert-Lewin",
+        "Haaland"
       ],
       "bench": [
-        "Raya",
-        "Barry",
-        "Hill",
-        "Diop"
+        "Forster",
+        "Rogers",
+        "Tavernier",
+        "Muharemovi\u0107"
       ]
     },
     {
@@ -1226,6 +1202,30 @@
         "Evanilson",
         "Egan",
         "Thomas"
+      ]
+    },
+    {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "starters": [
+        "Kinsky",
+        "De Cuyper",
+        "Van Hecke",
+        "Vuskovic",
+        "Rogers",
+        "Gro\u00df",
+        "Tavernier",
+        "Barnes",
+        "Belloumi",
+        "Haaland",
+        "Thiago"
+      ],
+      "bench": [
+        "Raya",
+        "Barry",
+        "Hill",
+        "Diop"
       ]
     },
     {
@@ -1772,16 +1772,6 @@
         "contribution": 0
       },
       {
-        "entry_id": 254926,
-        "team_name": "Vrum Vrummmmmm",
-        "manager": "Mahesh Acharya",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 1843084,
         "team_name": "Gura's Invincibles",
         "manager": "Prashant Guragai",
@@ -1792,14 +1782,14 @@
         "contribution": 12
       },
       {
-        "entry_id": 1913463,
-        "team_name": "nkzzz_21",
-        "manager": "Nischal Koirala",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 6,
+        "entry_id": 254926,
+        "team_name": "Vrum Vrummmmmm",
+        "manager": "Mahesh Acharya",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 12
+        "contribution": 0
       },
       {
         "entry_id": 500535,
@@ -1810,6 +1800,16 @@
         "points": 0,
         "multiplier": 2,
         "contribution": 0
+      },
+      {
+        "entry_id": 1913463,
+        "team_name": "nkzzz_21",
+        "manager": "Nischal Koirala",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 1595343,
