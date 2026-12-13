@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-13T14:00:29.193372+00:00",
+  "generated_at": "2026-12-13T14:05:23.378085+00:00",
   "next_deadline": "2026-12-19T11:00:00Z",
   "current_gw": 15,
   "current_gw_finalized": false,
@@ -207,7 +207,7 @@
     },
     {
       "gw": 15,
-      "points": 44,
+      "points": 48,
       "shared": false,
       "provisional": true,
       "winners": [
@@ -299,7 +299,7 @@
     {
       "month": "December",
       "label": "December",
-      "points": 175,
+      "points": 178,
       "shared": false,
       "provisional": true,
       "gameweeks": [

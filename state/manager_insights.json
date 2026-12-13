@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:00:31.787172+00:00",
+  "generated_at": "2026-12-13T14:05:26.065772+00:00",
   "form": {
     "gws": [
       10,
@@ -403,44 +403,6 @@
       ]
     },
     {
-      "entry_id": 1664566,
-      "team_name": "BIR FC",
-      "manager": "Karna Karki",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 5
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
-        }
-      ]
-    },
-    {
-      "entry_id": 1548786,
-      "team_name": "ThunderYeti",
-      "manager": "Samir Gyawali",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
-        }
-      ]
-    },
-    {
       "entry_id": 4122498,
       "team_name": "The Dawgsss",
       "manager": "Rosham Sharma",
@@ -464,14 +426,29 @@
       ]
     },
     {
-      "entry_id": 464574,
-      "team_name": "The Carrick Masters",
-      "manager": "Mohan S Madai",
+      "entry_id": 1548786,
+      "team_name": "ThunderYeti",
+      "manager": "Samir Gyawali",
       "chips": [
         {
           "name": "bboost",
           "gw": 1
         },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 6
+        }
+      ]
+    },
+    {
+      "entry_id": 1664566,
+      "team_name": "BIR FC",
+      "manager": "Karna Karki",
+      "chips": [
         {
           "name": "3xc",
           "gw": 3
@@ -487,9 +464,9 @@
       ]
     },
     {
-      "entry_id": 36783,
-      "team_name": "Kids to Unc's FC",
-      "manager": "Bishal Neupane",
+      "entry_id": 464574,
+      "team_name": "The Carrick Masters",
+      "manager": "Mohan S Madai",
       "chips": [
         {
           "name": "bboost",
@@ -498,6 +475,10 @@
         {
           "name": "3xc",
           "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 5
         },
         {
           "name": "wildcard",
@@ -540,6 +521,25 @@
         {
           "name": "3xc",
           "gw": 4
+        }
+      ]
+    },
+    {
+      "entry_id": 36783,
+      "team_name": "Kids to Unc's FC",
+      "manager": "Bishal Neupane",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 6
         }
       ]
     },
@@ -612,6 +612,17 @@
       ]
     },
     {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 14
+        }
+      ]
+    },
+    {
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
@@ -630,17 +641,6 @@
         {
           "name": "wildcard",
           "gw": 6
-        }
-      ]
-    },
-    {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 14
         }
       ]
     },
@@ -965,27 +965,27 @@
       ]
     },
     {
-      "entry_id": 1664566,
-      "team_name": "BIR FC",
-      "manager": "Karna Karki",
+      "entry_id": 4122498,
+      "team_name": "The Dawgsss",
+      "manager": "Rosham Sharma",
       "starters": [
-        "Kinsky",
-        "Hall",
+        "Raya",
+        "Konsa",
+        "Gabriel",
         "De Cuyper",
-        "Van Hecke",
-        "Calafiori",
-        "Wirtz",
-        "Barnes",
+        "Tavernier",
+        "Gro\u00df",
         "Rogers",
+        "Wirtz",
+        "Barry",
         "Haaland",
-        "Calvert-Lewin",
-        "Evanilson"
+        "Kostoulas"
       ],
       "bench": [
-        "Raya",
-        "Tavernier",
+        "Zetterer",
         "Muharemovi\u0107",
-        "Gro\u00df"
+        "Davis",
+        "Slater"
       ]
     },
     {
@@ -1013,27 +1013,27 @@
       ]
     },
     {
-      "entry_id": 4122498,
-      "team_name": "The Dawgsss",
-      "manager": "Rosham Sharma",
+      "entry_id": 1664566,
+      "team_name": "BIR FC",
+      "manager": "Karna Karki",
       "starters": [
-        "Raya",
-        "Konsa",
-        "Gabriel",
+        "Kinsky",
+        "Hall",
         "De Cuyper",
-        "Tavernier",
-        "Gro\u00df",
-        "Rogers",
+        "Van Hecke",
+        "Calafiori",
         "Wirtz",
-        "Barry",
+        "Barnes",
+        "Rogers",
         "Haaland",
-        "Kostoulas"
+        "Calvert-Lewin",
+        "Evanilson"
       ],
       "bench": [
-        "Zetterer",
+        "Raya",
+        "Tavernier",
         "Muharemovi\u0107",
-        "Davis",
-        "Slater"
+        "Gro\u00df"
       ]
     },
     {
@@ -1058,30 +1058,6 @@
         "Evanilson",
         "Calafiori",
         "Thomas"
-      ]
-    },
-    {
-      "entry_id": 36783,
-      "team_name": "Kids to Unc's FC",
-      "manager": "Bishal Neupane",
-      "starters": [
-        "Raya",
-        "Calafiori",
-        "De Cuyper",
-        "Egan",
-        "Gro\u00df",
-        "Wirtz",
-        "Rogers",
-        "Manzambi",
-        "Haaland",
-        "Isak",
-        "Calvert-Lewin"
-      ],
-      "bench": [
-        "Kinsky",
-        "Thomas",
-        "Muharemovi\u0107",
-        "King"
       ]
     },
     {
@@ -1130,6 +1106,30 @@
         "Belloumi",
         "Justin",
         "Ajayi"
+      ]
+    },
+    {
+      "entry_id": 36783,
+      "team_name": "Kids to Unc's FC",
+      "manager": "Bishal Neupane",
+      "starters": [
+        "Raya",
+        "Calafiori",
+        "De Cuyper",
+        "Egan",
+        "Gro\u00df",
+        "Wirtz",
+        "Rogers",
+        "Manzambi",
+        "Haaland",
+        "Isak",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Kinsky",
+        "Thomas",
+        "Muharemovi\u0107",
+        "King"
       ]
     },
     {
@@ -1229,6 +1229,30 @@
       ]
     },
     {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "starters": [
+        "Verbruggen",
+        "De Cuyper",
+        "Hall",
+        "Gabriel",
+        "Wirtz",
+        "Barnes",
+        "Gibbs-White",
+        "Tavernier",
+        "Haaland",
+        "Evanilson",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Trafford",
+        "Rudoni",
+        "Thomas",
+        "Hill"
+      ]
+    },
+    {
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
@@ -1274,30 +1298,6 @@
         "Muharemovi\u0107",
         "Tavernier",
         "M.Sangar\u00e9"
-      ]
-    },
-    {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "starters": [
-        "Verbruggen",
-        "De Cuyper",
-        "Hall",
-        "Gabriel",
-        "Wirtz",
-        "Barnes",
-        "Gibbs-White",
-        "Tavernier",
-        "Haaland",
-        "Evanilson",
-        "Calvert-Lewin"
-      ],
-      "bench": [
-        "Trafford",
-        "Rudoni",
-        "Thomas",
-        "Hill"
       ]
     },
     {
@@ -1702,14 +1702,14 @@
         "contribution": 12
       },
       {
-        "entry_id": 1664566,
-        "team_name": "BIR FC",
-        "manager": "Karna Karki",
-        "element_id": 453,
-        "player_name": "Barnes",
-        "points": 3,
+        "entry_id": 4122498,
+        "team_name": "The Dawgsss",
+        "manager": "Rosham Sharma",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 6,
         "multiplier": 2,
-        "contribution": 6
+        "contribution": 12
       },
       {
         "entry_id": 1548786,
@@ -1722,14 +1722,14 @@
         "contribution": 12
       },
       {
-        "entry_id": 4122498,
-        "team_name": "The Dawgsss",
-        "manager": "Rosham Sharma",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 6,
+        "entry_id": 1664566,
+        "team_name": "BIR FC",
+        "manager": "Karna Karki",
+        "element_id": 453,
+        "player_name": "Barnes",
+        "points": 3,
         "multiplier": 2,
-        "contribution": 12
+        "contribution": 6
       },
       {
         "entry_id": 464574,
@@ -1740,16 +1740,6 @@
         "points": 0,
         "multiplier": 2,
         "contribution": 0
-      },
-      {
-        "entry_id": 36783,
-        "team_name": "Kids to Unc's FC",
-        "manager": "Bishal Neupane",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 6,
-        "multiplier": 2,
-        "contribution": 12
       },
       {
         "entry_id": 1843084,
@@ -1770,6 +1760,16 @@
         "points": 0,
         "multiplier": 2,
         "contribution": 0
+      },
+      {
+        "entry_id": 36783,
+        "team_name": "Kids to Unc's FC",
+        "manager": "Bishal Neupane",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 228817,
@@ -1812,6 +1812,16 @@
         "contribution": 6
       },
       {
+        "entry_id": 3769764,
+        "team_name": "XabiBaby",
+        "manager": "Rikesh Puri",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
+      },
+      {
         "entry_id": 1913463,
         "team_name": "nkzzz_21",
         "manager": "Nischal Koirala",
@@ -1830,16 +1840,6 @@
         "points": 3,
         "multiplier": 2,
         "contribution": 6
-      },
-      {
-        "entry_id": 3769764,
-        "team_name": "XabiBaby",
-        "manager": "Rikesh Puri",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 6,
-        "multiplier": 2,
-        "contribution": 12
       },
       {
         "entry_id": 395170,
@@ -1967,9 +1967,9 @@
         "manager": "MESSI GOAT",
         "element_id": 480,
         "player_name": "Gibbs-White",
-        "points": 0,
+        "points": 1,
         "multiplier": 2,
-        "contribution": 0
+        "contribution": 2
       },
       {
         "entry_id": 2435657,
@@ -2016,7 +2016,7 @@
       {
         "player_name": "Gibbs-White",
         "count": 1,
-        "points": 0
+        "points": 1
       }
     ]
   },
@@ -2785,7 +2785,7 @@
         "entry_id": 1955412,
         "team_name": "MAGA",
         "manager": "MESSI GOAT",
-        "total": 66,
+        "total": 68,
         "gws": {
           "1": 4,
           "14": 4,
@@ -2801,7 +2801,7 @@
           "11": 4,
           "12": 4,
           "13": 4,
-          "15": 0
+          "15": 2
         }
       }
     ],
