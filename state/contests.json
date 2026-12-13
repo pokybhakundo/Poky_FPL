@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-13T17:05:14.956523+00:00",
+  "generated_at": "2026-12-13T17:10:18.146294+00:00",
   "next_deadline": "2026-12-19T11:00:00Z",
   "current_gw": 15,
   "current_gw_finalized": false,
@@ -207,14 +207,14 @@
     },
     {
       "gw": 15,
-      "points": 71,
+      "points": 70,
       "shared": false,
       "provisional": true,
       "winners": [
         {
-          "entry_id": 1843084,
-          "team_name": "Gura's Invincibles",
-          "manager": "Prashant Guragai"
+          "entry_id": 1966921,
+          "team_name": "FalamBottleKagaj",
+          "manager": "Rijan Bajagain"
         }
       ]
     }
@@ -299,7 +299,7 @@
     {
       "month": "December",
       "label": "December",
-      "points": 198,
+      "points": 194,
       "shared": false,
       "provisional": true,
       "gameweeks": [
