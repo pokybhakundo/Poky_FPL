@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:00:33.577229+00:00",
+  "generated_at": "2026-12-13T17:05:17.776453+00:00",
   "form": {
     "gws": [
       10,
@@ -445,29 +445,6 @@
       ]
     },
     {
-      "entry_id": 464574,
-      "team_name": "The Carrick Masters",
-      "manager": "Mohan S Madai",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 5
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
-        }
-      ]
-    },
-    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -487,6 +464,29 @@
         {
           "name": "freehit",
           "gw": 9
+        }
+      ]
+    },
+    {
+      "entry_id": 464574,
+      "team_name": "The Carrick Masters",
+      "manager": "Mohan S Madai",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 5
+        },
+        {
+          "name": "wildcard",
+          "gw": 6
         }
       ]
     },
@@ -638,6 +638,25 @@
       ]
     },
     {
+      "entry_id": 395170,
+      "team_name": "Idaho Potatoes XI",
+      "manager": "Rajesh Baduwal",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 13
+        }
+      ]
+    },
+    {
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
@@ -664,25 +683,6 @@
         {
           "name": "wildcard",
           "gw": 14
-        }
-      ]
-    },
-    {
-      "entry_id": 395170,
-      "team_name": "Idaho Potatoes XI",
-      "manager": "Rajesh Baduwal",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 13
         }
       ]
     },
@@ -1013,30 +1013,6 @@
       ]
     },
     {
-      "entry_id": 464574,
-      "team_name": "The Carrick Masters",
-      "manager": "Mohan S Madai",
-      "starters": [
-        "Verbruggen",
-        "Silva",
-        "Van Hecke",
-        "De Cuyper",
-        "B.Fernandes",
-        "Barnes",
-        "Gro\u00df",
-        "McGinn",
-        "Tavernier",
-        "N.Jackson",
-        "Haaland"
-      ],
-      "bench": [
-        "Palmer",
-        "Evanilson",
-        "Calafiori",
-        "Thomas"
-      ]
-    },
-    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -1058,6 +1034,30 @@
         "Konsa",
         "Tavernier",
         "Kostoulas"
+      ]
+    },
+    {
+      "entry_id": 464574,
+      "team_name": "The Carrick Masters",
+      "manager": "Mohan S Madai",
+      "starters": [
+        "Verbruggen",
+        "Silva",
+        "Van Hecke",
+        "De Cuyper",
+        "B.Fernandes",
+        "Barnes",
+        "Gro\u00df",
+        "McGinn",
+        "Tavernier",
+        "N.Jackson",
+        "Haaland"
+      ],
+      "bench": [
+        "Palmer",
+        "Evanilson",
+        "Calafiori",
+        "Thomas"
       ]
     },
     {
@@ -1277,6 +1277,30 @@
       ]
     },
     {
+      "entry_id": 395170,
+      "team_name": "Idaho Potatoes XI",
+      "manager": "Rajesh Baduwal",
+      "starters": [
+        "Verbruggen",
+        "Muharemovi\u0107",
+        "Hall",
+        "De Cuyper",
+        "Van Hecke",
+        "Rogers",
+        "Manzambi",
+        "Cunha",
+        "Evanilson",
+        "Haaland",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Steele",
+        "Konsa",
+        "Tavernier",
+        "M.Sangar\u00e9"
+      ]
+    },
+    {
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
@@ -1322,30 +1346,6 @@
         "Rudoni",
         "Thomas",
         "Hill"
-      ]
-    },
-    {
-      "entry_id": 395170,
-      "team_name": "Idaho Potatoes XI",
-      "manager": "Rajesh Baduwal",
-      "starters": [
-        "Verbruggen",
-        "Muharemovi\u0107",
-        "Hall",
-        "De Cuyper",
-        "Van Hecke",
-        "Rogers",
-        "Manzambi",
-        "Cunha",
-        "Evanilson",
-        "Haaland",
-        "Calvert-Lewin"
-      ],
-      "bench": [
-        "Steele",
-        "Konsa",
-        "Tavernier",
-        "M.Sangar\u00e9"
       ]
     },
     {
@@ -1517,30 +1517,6 @@
       ]
     },
     {
-      "entry_id": 2798038,
-      "team_name": "CookedRice",
-      "manager": "Abhishek Jaiswal",
-      "starters": [
-        "Verbruggen",
-        "Bogle",
-        "Gvardiol",
-        "Egan",
-        "Mbeumo",
-        "Rogers",
-        "Tavernier",
-        "Gakpo",
-        "Calvert-Lewin",
-        "Haaland",
-        "Jo\u00e3o Pedro"
-      ],
-      "bench": [
-        "Kinsky",
-        "\u00d8degaard",
-        "Maguire",
-        "Calafiori"
-      ]
-    },
-    {
       "entry_id": 1955412,
       "team_name": "MAGA",
       "manager": "MESSI GOAT",
@@ -1562,6 +1538,30 @@
         "Tavernier",
         "Lewis",
         "Silva"
+      ]
+    },
+    {
+      "entry_id": 2798038,
+      "team_name": "CookedRice",
+      "manager": "Abhishek Jaiswal",
+      "starters": [
+        "Verbruggen",
+        "Bogle",
+        "Gvardiol",
+        "Egan",
+        "Mbeumo",
+        "Rogers",
+        "Tavernier",
+        "Gakpo",
+        "Calvert-Lewin",
+        "Haaland",
+        "Jo\u00e3o Pedro"
+      ],
+      "bench": [
+        "Kinsky",
+        "\u00d8degaard",
+        "Maguire",
+        "Calafiori"
       ]
     },
     {
@@ -1722,16 +1722,6 @@
         "contribution": 6
       },
       {
-        "entry_id": 464574,
-        "team_name": "The Carrick Masters",
-        "manager": "Mohan S Madai",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 1843084,
         "team_name": "Gura's Invincibles",
         "manager": "Prashant Guragai",
@@ -1740,6 +1730,16 @@
         "points": 6,
         "multiplier": 2,
         "contribution": 12
+      },
+      {
+        "entry_id": 464574,
+        "team_name": "The Carrick Masters",
+        "manager": "Mohan S Madai",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
       },
       {
         "entry_id": 36783,
@@ -1832,6 +1832,16 @@
         "contribution": 12
       },
       {
+        "entry_id": 395170,
+        "team_name": "Idaho Potatoes XI",
+        "manager": "Rajesh Baduwal",
+        "element_id": 428,
+        "player_name": "Cunha",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
         "entry_id": 969893,
         "team_name": "Team Utthan",
         "manager": "Anit Yadav",
@@ -1850,16 +1860,6 @@
         "points": 6,
         "multiplier": 2,
         "contribution": 12
-      },
-      {
-        "entry_id": 395170,
-        "team_name": "Idaho Potatoes XI",
-        "manager": "Rajesh Baduwal",
-        "element_id": 428,
-        "player_name": "Cunha",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
       },
       {
         "entry_id": 2017811,
@@ -1932,16 +1932,6 @@
         "contribution": 6
       },
       {
-        "entry_id": 2798038,
-        "team_name": "CookedRice",
-        "manager": "Abhishek Jaiswal",
-        "element_id": 40,
-        "player_name": "Rogers",
-        "points": 10,
-        "multiplier": 2,
-        "contribution": 20
-      },
-      {
         "entry_id": 1955412,
         "team_name": "MAGA",
         "manager": "MESSI GOAT",
@@ -1950,6 +1940,16 @@
         "points": 2,
         "multiplier": 2,
         "contribution": 4
+      },
+      {
+        "entry_id": 2798038,
+        "team_name": "CookedRice",
+        "manager": "Abhishek Jaiswal",
+        "element_id": 40,
+        "player_name": "Rogers",
+        "points": 10,
+        "multiplier": 2,
+        "contribution": 20
       },
       {
         "entry_id": 3479050,
@@ -2009,14 +2009,14 @@
         "points": 0
       },
       {
-        "player_name": "Rogers",
-        "count": 1,
-        "points": 10
-      },
-      {
         "player_name": "Gibbs-White",
         "count": 1,
         "points": 2
+      },
+      {
+        "player_name": "Rogers",
+        "count": 1,
+        "points": 10
       }
     ]
   },
