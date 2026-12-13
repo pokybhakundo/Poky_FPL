@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:25:20.774679+00:00",
+  "generated_at": "2026-12-13T19:30:24.742603+00:00",
   "form": {
     "gws": [
       10,
@@ -578,6 +578,17 @@
       ]
     },
     {
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 6
+        }
+      ]
+    },
+    {
       "entry_id": 500535,
       "team_name": "Jhol Momo",
       "manager": "Akash Shrestha",
@@ -589,17 +600,6 @@
         {
           "name": "3xc",
           "gw": 14
-        }
-      ]
-    },
-    {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 6
         }
       ]
     },
@@ -1181,30 +1181,6 @@
       ]
     },
     {
-      "entry_id": 500535,
-      "team_name": "Jhol Momo",
-      "manager": "Akash Shrestha",
-      "starters": [
-        "Tzolakis",
-        "De Cuyper",
-        "Jacquet",
-        "Calafiori",
-        "B.Fernandes",
-        "Manzambi",
-        "Wirtz",
-        "Belloumi",
-        "Rogers",
-        "Haaland",
-        "Barry"
-      ],
-      "bench": [
-        "Verbruggen",
-        "Evanilson",
-        "Egan",
-        "Thomas"
-      ]
-    },
-    {
       "entry_id": 1595343,
       "team_name": "Janta Tanna Chahncha",
       "manager": "Ankit Bhaukajee",
@@ -1226,6 +1202,30 @@
         "Muharemovi\u0107",
         "Tavernier",
         "M.Sangar\u00e9"
+      ]
+    },
+    {
+      "entry_id": 500535,
+      "team_name": "Jhol Momo",
+      "manager": "Akash Shrestha",
+      "starters": [
+        "Tzolakis",
+        "De Cuyper",
+        "Jacquet",
+        "Calafiori",
+        "B.Fernandes",
+        "Manzambi",
+        "Wirtz",
+        "Belloumi",
+        "Rogers",
+        "Haaland",
+        "Barry"
+      ],
+      "bench": [
+        "Verbruggen",
+        "Evanilson",
+        "Egan",
+        "Thomas"
       ]
     },
     {
@@ -1667,9 +1667,9 @@
         "manager": "Ganesh Sapkota",
         "element_id": 426,
         "player_name": "B.Fernandes",
-        "points": 3,
+        "points": 2,
         "multiplier": 2,
-        "contribution": 6
+        "contribution": 4
       },
       {
         "entry_id": 2310055,
@@ -1707,9 +1707,9 @@
         "manager": "Mohan S Madai",
         "element_id": 426,
         "player_name": "B.Fernandes",
-        "points": 3,
+        "points": 2,
         "multiplier": 2,
-        "contribution": 6
+        "contribution": 4
       },
       {
         "entry_id": 75325,
@@ -1747,9 +1747,9 @@
         "manager": "shakti karki",
         "element_id": 426,
         "player_name": "B.Fernandes",
-        "points": 3,
+        "points": 2,
         "multiplier": 2,
-        "contribution": 6
+        "contribution": 4
       },
       {
         "entry_id": 36783,
@@ -1767,9 +1767,9 @@
         "manager": "Subigya Shah",
         "element_id": 426,
         "player_name": "B.Fernandes",
-        "points": 3,
+        "points": 2,
         "multiplier": 2,
-        "contribution": 6
+        "contribution": 4
       },
       {
         "entry_id": 1664566,
@@ -1787,19 +1787,9 @@
         "manager": "Mahesh Acharya",
         "element_id": 426,
         "player_name": "B.Fernandes",
-        "points": 3,
+        "points": 2,
         "multiplier": 2,
-        "contribution": 6
-      },
-      {
-        "entry_id": 500535,
-        "team_name": "Jhol Momo",
-        "manager": "Akash Shrestha",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 3,
-        "multiplier": 2,
-        "contribution": 6
+        "contribution": 4
       },
       {
         "entry_id": 1595343,
@@ -1810,6 +1800,16 @@
         "points": 3,
         "multiplier": 2,
         "contribution": 6
+      },
+      {
+        "entry_id": 500535,
+        "team_name": "Jhol Momo",
+        "manager": "Akash Shrestha",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 2,
+        "multiplier": 2,
+        "contribution": 4
       },
       {
         "entry_id": 1845615,
@@ -1991,7 +1991,7 @@
       {
         "player_name": "B.Fernandes",
         "count": 6,
-        "points": 3
+        "points": 2
       },
       {
         "player_name": "Barnes",
@@ -2072,7 +2072,7 @@
         "entry_id": 254926,
         "team_name": "Vrum Vrummmmmm",
         "manager": "Mahesh Acharya",
-        "total": 222,
+        "total": 220,
         "gws": {
           "1": 4,
           "14": 32,
@@ -2088,14 +2088,14 @@
           "11": 4,
           "12": 4,
           "13": 20,
-          "15": 6
+          "15": 4
         }
       },
       {
         "entry_id": 1575639,
         "team_name": "SpecialOne",
         "manager": "Ganesh Sapkota",
-        "total": 217,
+        "total": 215,
         "gws": {
           "1": 4,
           "14": 12,
@@ -2111,7 +2111,7 @@
           "11": 4,
           "12": 18,
           "13": 16,
-          "15": 6
+          "15": 4
         }
       },
       {
@@ -2460,52 +2460,6 @@
         }
       },
       {
-        "entry_id": 2253554,
-        "team_name": "Soraaa",
-        "manager": "Subigya Shah",
-        "total": 185,
-        "gws": {
-          "1": 4,
-          "14": 4,
-          "2": 26,
-          "3": 18,
-          "4": 27,
-          "5": 12,
-          "6": 12,
-          "7": 26,
-          "8": 16,
-          "9": 4,
-          "10": 4,
-          "11": 4,
-          "12": 2,
-          "13": 20,
-          "15": 6
-        }
-      },
-      {
-        "entry_id": 500535,
-        "team_name": "Jhol Momo",
-        "manager": "Akash Shrestha",
-        "total": 184,
-        "gws": {
-          "1": 4,
-          "14": 48,
-          "2": 22,
-          "3": 18,
-          "4": 4,
-          "5": 4,
-          "6": 2,
-          "7": 16,
-          "8": 4,
-          "9": 4,
-          "10": 20,
-          "11": 4,
-          "12": 8,
-          "13": 20,
-          "15": 6
-        }
-      },
-      {
         "entry_id": 4048482,
         "team_name": "Bhaire FC",
         "manager": "Saujan Acharya",
@@ -2526,6 +2480,52 @@
           "12": 18,
           "13": 16,
           "15": 12
+        }
+      },
+      {
+        "entry_id": 2253554,
+        "team_name": "Soraaa",
+        "manager": "Subigya Shah",
+        "total": 183,
+        "gws": {
+          "1": 4,
+          "14": 4,
+          "2": 26,
+          "3": 18,
+          "4": 27,
+          "5": 12,
+          "6": 12,
+          "7": 26,
+          "8": 16,
+          "9": 4,
+          "10": 4,
+          "11": 4,
+          "12": 2,
+          "13": 20,
+          "15": 4
+        }
+      },
+      {
+        "entry_id": 500535,
+        "team_name": "Jhol Momo",
+        "manager": "Akash Shrestha",
+        "total": 182,
+        "gws": {
+          "1": 4,
+          "14": 48,
+          "2": 22,
+          "3": 18,
+          "4": 4,
+          "5": 4,
+          "6": 2,
+          "7": 16,
+          "8": 4,
+          "9": 4,
+          "10": 20,
+          "11": 4,
+          "12": 8,
+          "13": 20,
+          "15": 4
         }
       },
       {
@@ -2578,7 +2578,7 @@
         "entry_id": 228817,
         "team_name": "4toothee1",
         "manager": "shakti karki",
-        "total": 177,
+        "total": 175,
         "gws": {
           "1": 4,
           "14": 32,
@@ -2594,7 +2594,7 @@
           "11": 8,
           "12": 4,
           "13": 16,
-          "15": 6
+          "15": 4
         }
       },
       {
@@ -2739,7 +2739,7 @@
         "entry_id": 464574,
         "team_name": "The Carrick Masters",
         "manager": "Mohan S Madai",
-        "total": 131,
+        "total": 129,
         "gws": {
           "1": 4,
           "14": 32,
@@ -2755,7 +2755,7 @@
           "11": 4,
           "12": 4,
           "13": 16,
-          "15": 6
+          "15": 4
         }
       },
       {
