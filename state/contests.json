@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-14T21:20:20.008783+00:00",
+  "generated_at": "2026-12-14T21:25:16.761024+00:00",
   "next_deadline": "2026-12-19T11:00:00Z",
   "current_gw": 15,
   "current_gw_finalized": false,
@@ -300,7 +300,7 @@
       "month": "December",
       "label": "December",
       "points": 209,
-      "shared": false,
+      "shared": true,
       "provisional": true,
       "gameweeks": [
         13,
@@ -312,6 +312,11 @@
           "entry_id": 33334,
           "team_name": "Not too Xabi",
           "manager": "Swapnil Tiwari"
+        },
+        {
+          "entry_id": 500535,
+          "team_name": "Jhol Momo",
+          "manager": "Akash Shrestha"
         }
       ]
     }
