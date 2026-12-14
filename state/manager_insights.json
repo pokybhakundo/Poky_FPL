@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:10:18.748890+00:00",
+  "generated_at": "2026-12-14T20:15:24.136089+00:00",
   "form": {
     "gws": [
       10,
@@ -627,17 +627,6 @@
       ]
     },
     {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 9
-        }
-      ]
-    },
-    {
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
@@ -653,6 +642,17 @@
         {
           "name": "freehit",
           "gw": 15
+        }
+      ]
+    },
+    {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 9
         }
       ]
     },
@@ -676,6 +676,17 @@
       ]
     },
     {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 14
+        }
+      ]
+    },
+    {
       "entry_id": 2546180,
       "team_name": "Pharaoh's Team",
       "manager": "Don theGod",
@@ -687,17 +698,6 @@
         {
           "name": "wildcard",
           "gw": 7
-        }
-      ]
-    },
-    {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 14
         }
       ]
     },
@@ -1253,30 +1253,6 @@
       ]
     },
     {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "starters": [
-        "Kinsky",
-        "De Cuyper",
-        "Van Hecke",
-        "Vuskovic",
-        "Rogers",
-        "Gro\u00df",
-        "Tavernier",
-        "Barnes",
-        "Belloumi",
-        "Haaland",
-        "Thiago"
-      ],
-      "bench": [
-        "Raya",
-        "Barry",
-        "Hill",
-        "Diop"
-      ]
-    },
-    {
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
@@ -1298,6 +1274,30 @@
         "Gro\u00df",
         "Marmoush",
         "J.Angulo"
+      ]
+    },
+    {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "starters": [
+        "Kinsky",
+        "De Cuyper",
+        "Van Hecke",
+        "Vuskovic",
+        "Rogers",
+        "Gro\u00df",
+        "Tavernier",
+        "Barnes",
+        "Belloumi",
+        "Haaland",
+        "Thiago"
+      ],
+      "bench": [
+        "Raya",
+        "Barry",
+        "Hill",
+        "Diop"
       ]
     },
     {
@@ -1325,30 +1325,6 @@
       ]
     },
     {
-      "entry_id": 2546180,
-      "team_name": "Pharaoh's Team",
-      "manager": "Don theGod",
-      "starters": [
-        "Kinsky",
-        "Vuskovic",
-        "Calafiori",
-        "Gu\u00e9hi",
-        "McGinn",
-        "Gro\u00df",
-        "\u00d8degaard",
-        "Wirtz",
-        "N.Jackson",
-        "Haaland",
-        "Isak"
-      ],
-      "bench": [
-        "Petrovi\u0107",
-        "Tavernier",
-        "Davis",
-        "Egan"
-      ]
-    },
-    {
       "entry_id": 3769764,
       "team_name": "XabiBaby",
       "manager": "Rikesh Puri",
@@ -1370,6 +1346,30 @@
         "Rudoni",
         "Thomas",
         "Hill"
+      ]
+    },
+    {
+      "entry_id": 2546180,
+      "team_name": "Pharaoh's Team",
+      "manager": "Don theGod",
+      "starters": [
+        "Kinsky",
+        "Vuskovic",
+        "Calafiori",
+        "Gu\u00e9hi",
+        "McGinn",
+        "Gro\u00df",
+        "\u00d8degaard",
+        "Wirtz",
+        "N.Jackson",
+        "Haaland",
+        "Isak"
+      ],
+      "bench": [
+        "Petrovi\u0107",
+        "Tavernier",
+        "Davis",
+        "Egan"
       ]
     },
     {
@@ -1822,16 +1822,6 @@
         "contribution": 12
       },
       {
-        "entry_id": 1913463,
-        "team_name": "nkzzz_21",
-        "manager": "Nischal Koirala",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 6,
-        "multiplier": 2,
-        "contribution": 12
-      },
-      {
         "entry_id": 969893,
         "team_name": "Team Utthan",
         "manager": "Anit Yadav",
@@ -1840,6 +1830,16 @@
         "points": 3,
         "multiplier": 2,
         "contribution": 6
+      },
+      {
+        "entry_id": 1913463,
+        "team_name": "nkzzz_21",
+        "manager": "Nischal Koirala",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 395170,
@@ -1852,9 +1852,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 2546180,
-        "team_name": "Pharaoh's Team",
-        "manager": "Don theGod",
+        "entry_id": 3769764,
+        "team_name": "XabiBaby",
+        "manager": "Rikesh Puri",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 6,
@@ -1862,9 +1862,9 @@
         "contribution": 12
       },
       {
-        "entry_id": 3769764,
-        "team_name": "XabiBaby",
-        "manager": "Rikesh Puri",
+        "entry_id": 2546180,
+        "team_name": "Pharaoh's Team",
+        "manager": "Don theGod",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 6,
