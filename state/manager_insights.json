@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:30:27.430430+00:00",
+  "generated_at": "2026-12-14T21:35:17.392949+00:00",
   "form": {
     "gws": [
       10,
@@ -525,21 +525,6 @@
       ]
     },
     {
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 2
-        },
-        {
-          "name": "3xc",
-          "gw": 4
-        }
-      ]
-    },
-    {
       "entry_id": 500535,
       "team_name": "Jhol Momo",
       "manager": "Akash Shrestha",
@@ -551,6 +536,21 @@
         {
           "name": "3xc",
           "gw": 14
+        }
+      ]
+    },
+    {
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 2
+        },
+        {
+          "name": "3xc",
+          "gw": 4
         }
       ]
     },
@@ -627,6 +627,17 @@
       ]
     },
     {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 9
+        }
+      ]
+    },
+    {
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
@@ -642,17 +653,6 @@
         {
           "name": "freehit",
           "gw": 15
-        }
-      ]
-    },
-    {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 9
         }
       ]
     },
@@ -1109,30 +1109,6 @@
       ]
     },
     {
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "starters": [
-        "Kelleher",
-        "Calafiori",
-        "Kayode",
-        "De Cuyper",
-        "Cunha",
-        "Gro\u00df",
-        "Wirtz",
-        "B.Fernandes",
-        "Haaland",
-        "Evanilson",
-        "Barry"
-      ],
-      "bench": [
-        "Verbruggen",
-        "Belloumi",
-        "Justin",
-        "Ajayi"
-      ]
-    },
-    {
       "entry_id": 500535,
       "team_name": "Jhol Momo",
       "manager": "Akash Shrestha",
@@ -1154,6 +1130,30 @@
         "Evanilson",
         "Egan",
         "Thomas"
+      ]
+    },
+    {
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "starters": [
+        "Kelleher",
+        "Calafiori",
+        "Kayode",
+        "De Cuyper",
+        "Cunha",
+        "Gro\u00df",
+        "Wirtz",
+        "B.Fernandes",
+        "Haaland",
+        "Evanilson",
+        "Barry"
+      ],
+      "bench": [
+        "Verbruggen",
+        "Belloumi",
+        "Justin",
+        "Ajayi"
       ]
     },
     {
@@ -1253,30 +1253,6 @@
       ]
     },
     {
-      "entry_id": 969893,
-      "team_name": "Team Utthan",
-      "manager": "Anit Yadav",
-      "starters": [
-        "Raya",
-        "Van Hecke",
-        "Hall",
-        "Vuskovic",
-        "Gabriel",
-        "De Cuyper",
-        "Wirtz",
-        "B.Fernandes",
-        "Barnes",
-        "Gibbs-White",
-        "Isak"
-      ],
-      "bench": [
-        "Kinsky",
-        "Gro\u00df",
-        "Marmoush",
-        "J.Angulo"
-      ]
-    },
-    {
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
@@ -1298,6 +1274,30 @@
         "Barry",
         "Hill",
         "Diop"
+      ]
+    },
+    {
+      "entry_id": 969893,
+      "team_name": "Team Utthan",
+      "manager": "Anit Yadav",
+      "starters": [
+        "Raya",
+        "Van Hecke",
+        "Hall",
+        "Vuskovic",
+        "Gabriel",
+        "De Cuyper",
+        "Wirtz",
+        "B.Fernandes",
+        "Barnes",
+        "Gibbs-White",
+        "Isak"
+      ],
+      "bench": [
+        "Kinsky",
+        "Gro\u00df",
+        "Marmoush",
+        "J.Angulo"
       ]
     },
     {
@@ -1762,9 +1762,9 @@
         "contribution": 6
       },
       {
-        "entry_id": 2253554,
-        "team_name": "Soraaa",
-        "manager": "Subigya Shah",
+        "entry_id": 500535,
+        "team_name": "Jhol Momo",
+        "manager": "Akash Shrestha",
         "element_id": 426,
         "player_name": "B.Fernandes",
         "points": 3,
@@ -1772,9 +1772,9 @@
         "contribution": 6
       },
       {
-        "entry_id": 500535,
-        "team_name": "Jhol Momo",
-        "manager": "Akash Shrestha",
+        "entry_id": 2253554,
+        "team_name": "Soraaa",
+        "manager": "Subigya Shah",
         "element_id": 426,
         "player_name": "B.Fernandes",
         "points": 3,
@@ -1822,16 +1822,6 @@
         "contribution": 12
       },
       {
-        "entry_id": 969893,
-        "team_name": "Team Utthan",
-        "manager": "Anit Yadav",
-        "element_id": 453,
-        "player_name": "Barnes",
-        "points": 3,
-        "multiplier": 2,
-        "contribution": 6
-      },
-      {
         "entry_id": 1913463,
         "team_name": "nkzzz_21",
         "manager": "Nischal Koirala",
@@ -1840,6 +1830,16 @@
         "points": 6,
         "multiplier": 2,
         "contribution": 12
+      },
+      {
+        "entry_id": 969893,
+        "team_name": "Team Utthan",
+        "manager": "Anit Yadav",
+        "element_id": 453,
+        "player_name": "Barnes",
+        "points": 3,
+        "multiplier": 2,
+        "contribution": 6
       },
       {
         "entry_id": 395170,
