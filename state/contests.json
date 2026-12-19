@@ -1,10 +1,10 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-19T10:55:19.986006+00:00",
-  "next_deadline": "2026-12-19T11:00:00Z",
-  "current_gw": 15,
-  "current_gw_finalized": true,
+  "generated_at": "2026-12-19T11:40:30.378658+00:00",
+  "next_deadline": "2026-12-26T11:00:00Z",
+  "current_gw": 16,
+  "current_gw_finalized": false,
   "updated_from_gws": [
     1,
     2,
@@ -20,7 +20,8 @@
     12,
     13,
     14,
-    15
+    15,
+    16
   ],
   "manager_of_the_week": [
     {
@@ -217,6 +218,19 @@
           "manager": "Swapnil Tiwari"
         }
       ]
+    },
+    {
+      "gw": 16,
+      "points": 85,
+      "shared": false,
+      "provisional": true,
+      "winners": [
+        {
+          "entry_id": 33334,
+          "team_name": "Not too Xabi",
+          "manager": "Swapnil Tiwari"
+        }
+      ]
     }
   ],
   "manager_of_the_month": [
@@ -299,13 +313,14 @@
     {
       "month": "December",
       "label": "December",
-      "points": 217,
+      "points": 302,
       "shared": false,
-      "provisional": false,
+      "provisional": true,
       "gameweeks": [
         13,
         14,
-        15
+        15,
+        16
       ],
       "winners": [
         {
