@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:50:29.871109+00:00",
+  "generated_at": "2026-12-19T12:55:23.606728+00:00",
   "form": {
     "gws": [
       11,
@@ -343,6 +343,21 @@
       ]
     },
     {
+      "entry_id": 2310055,
+      "team_name": "NetSix&Chill FC",
+      "manager": "Sabin Shrestha",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 14
+        }
+      ]
+    },
+    {
       "entry_id": 1575639,
       "team_name": "SpecialOne",
       "manager": "Ganesh Sapkota",
@@ -358,21 +373,6 @@
         {
           "name": "wildcard",
           "gw": 6
-        }
-      ]
-    },
-    {
-      "entry_id": 2310055,
-      "team_name": "NetSix&Chill FC",
-      "manager": "Sabin Shrestha",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 14
         }
       ]
     },
@@ -415,21 +415,6 @@
       ]
     },
     {
-      "entry_id": 75325,
-      "team_name": "CuledBarca",
-      "manager": "Kaushal Raj Ghimire",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 4
-        }
-      ]
-    },
-    {
       "entry_id": 1548786,
       "team_name": "ThunderYeti",
       "manager": "Samir Gyawali",
@@ -445,6 +430,21 @@
         {
           "name": "wildcard",
           "gw": 6
+        }
+      ]
+    },
+    {
+      "entry_id": 75325,
+      "team_name": "CuledBarca",
+      "manager": "Kaushal Raj Ghimire",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 4
         }
       ]
     },
@@ -904,30 +904,6 @@
       ]
     },
     {
-      "entry_id": 1575639,
-      "team_name": "SpecialOne",
-      "manager": "Ganesh Sapkota",
-      "starters": [
-        "Raya",
-        "Silva",
-        "Muharemovi\u0107",
-        "De Cuyper",
-        "B.Fernandes",
-        "Gro\u00df",
-        "Rogers",
-        "Tavernier",
-        "Haaland",
-        "Calvert-Lewin",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Dubravka",
-        "Manzambi",
-        "Thomas",
-        "Egan"
-      ]
-    },
-    {
       "entry_id": 2310055,
       "team_name": "NetSix&Chill FC",
       "manager": "Sabin Shrestha",
@@ -949,6 +925,30 @@
         "Ajer",
         "Manzambi",
         "van Ewijk"
+      ]
+    },
+    {
+      "entry_id": 1575639,
+      "team_name": "SpecialOne",
+      "manager": "Ganesh Sapkota",
+      "starters": [
+        "Raya",
+        "Silva",
+        "Muharemovi\u0107",
+        "De Cuyper",
+        "B.Fernandes",
+        "Gro\u00df",
+        "Rogers",
+        "Tavernier",
+        "Haaland",
+        "Calvert-Lewin",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Dubravka",
+        "Manzambi",
+        "Thomas",
+        "Egan"
       ]
     },
     {
@@ -1000,30 +1000,6 @@
       ]
     },
     {
-      "entry_id": 75325,
-      "team_name": "CuledBarca",
-      "manager": "Kaushal Raj Ghimire",
-      "starters": [
-        "Verbruggen",
-        "De Cuyper",
-        "Hill",
-        "Muharemovi\u0107",
-        "Wirtz",
-        "Gibbs-White",
-        "Barnes",
-        "Tavernier",
-        "\u00d8degaard",
-        "Calvert-Lewin",
-        "Haaland"
-      ],
-      "bench": [
-        "Kinsky",
-        "N.Jackson",
-        "Van Hecke",
-        "Virgil"
-      ]
-    },
-    {
       "entry_id": 1548786,
       "team_name": "ThunderYeti",
       "manager": "Samir Gyawali",
@@ -1045,6 +1021,30 @@
         "Tavernier",
         "Jacquet",
         "Thomas"
+      ]
+    },
+    {
+      "entry_id": 75325,
+      "team_name": "CuledBarca",
+      "manager": "Kaushal Raj Ghimire",
+      "starters": [
+        "Verbruggen",
+        "De Cuyper",
+        "Hill",
+        "Muharemovi\u0107",
+        "Wirtz",
+        "Gibbs-White",
+        "Barnes",
+        "Tavernier",
+        "\u00d8degaard",
+        "Calvert-Lewin",
+        "Haaland"
+      ],
+      "bench": [
+        "Kinsky",
+        "N.Jackson",
+        "Van Hecke",
+        "Virgil"
       ]
     },
     {
@@ -1697,9 +1697,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 1575639,
-        "team_name": "SpecialOne",
-        "manager": "Ganesh Sapkota",
+        "entry_id": 2310055,
+        "team_name": "NetSix&Chill FC",
+        "manager": "Sabin Shrestha",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1707,9 +1707,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 2310055,
-        "team_name": "NetSix&Chill FC",
-        "manager": "Sabin Shrestha",
+        "entry_id": 1575639,
+        "team_name": "SpecialOne",
+        "manager": "Ganesh Sapkota",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1737,9 +1737,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 75325,
-        "team_name": "CuledBarca",
-        "manager": "Kaushal Raj Ghimire",
+        "entry_id": 1548786,
+        "team_name": "ThunderYeti",
+        "manager": "Samir Gyawali",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1747,9 +1747,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 1548786,
-        "team_name": "ThunderYeti",
-        "manager": "Samir Gyawali",
+        "entry_id": 75325,
+        "team_name": "CuledBarca",
+        "manager": "Kaushal Raj Ghimire",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
