@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:50:27.079749+00:00",
+  "generated_at": "2026-12-19T13:55:21.997326+00:00",
   "form": {
     "gws": [
       11,
@@ -358,9 +358,9 @@
       ]
     },
     {
-      "entry_id": 1575639,
-      "team_name": "SpecialOne",
-      "manager": "Ganesh Sapkota",
+      "entry_id": 1548786,
+      "team_name": "ThunderYeti",
+      "manager": "Samir Gyawali",
       "chips": [
         {
           "name": "bboost",
@@ -392,9 +392,9 @@
       ]
     },
     {
-      "entry_id": 1548786,
-      "team_name": "ThunderYeti",
-      "manager": "Samir Gyawali",
+      "entry_id": 1575639,
+      "team_name": "SpecialOne",
+      "manager": "Ganesh Sapkota",
       "chips": [
         {
           "name": "bboost",
@@ -544,6 +544,17 @@
       ]
     },
     {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 9
+        }
+      ]
+    },
+    {
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
@@ -559,17 +570,6 @@
         {
           "name": "freehit",
           "gw": 14
-        }
-      ]
-    },
-    {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 9
         }
       ]
     },
@@ -646,6 +646,17 @@
       ]
     },
     {
+      "entry_id": 4048482,
+      "team_name": "Bhaire FC",
+      "manager": "Saujan Acharya",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 16
+        }
+      ]
+    },
+    {
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
@@ -684,17 +695,6 @@
         {
           "name": "freehit",
           "gw": 13
-        }
-      ]
-    },
-    {
-      "entry_id": 4048482,
-      "team_name": "Bhaire FC",
-      "manager": "Saujan Acharya",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 16
         }
       ]
     },
@@ -805,25 +805,6 @@
       ]
     },
     {
-      "entry_id": 1955412,
-      "team_name": "MAGA",
-      "manager": "MESSI GOAT",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 9
-        },
-        {
-          "name": "freehit",
-          "gw": 14
-        }
-      ]
-    },
-    {
       "entry_id": 558137,
       "team_name": "Morethrillesschill11",
       "manager": "Rajiv Bhandari",
@@ -839,6 +820,25 @@
         {
           "name": "freehit",
           "gw": 16
+        }
+      ]
+    },
+    {
+      "entry_id": 1955412,
+      "team_name": "MAGA",
+      "manager": "MESSI GOAT",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "wildcard",
+          "gw": 9
+        },
+        {
+          "name": "freehit",
+          "gw": 14
         }
       ]
     },
@@ -928,27 +928,27 @@
       ]
     },
     {
-      "entry_id": 1575639,
-      "team_name": "SpecialOne",
-      "manager": "Ganesh Sapkota",
+      "entry_id": 1548786,
+      "team_name": "ThunderYeti",
+      "manager": "Samir Gyawali",
       "starters": [
         "Raya",
         "Silva",
-        "Muharemovi\u0107",
+        "Hill",
         "De Cuyper",
-        "B.Fernandes",
+        "\u00d8degaard",
         "Gro\u00df",
         "Rogers",
-        "Tavernier",
+        "Barnes",
+        "Thiago",
         "Haaland",
-        "Calvert-Lewin",
         "N.Jackson"
       ],
       "bench": [
-        "Dubravka",
-        "Manzambi",
-        "Thomas",
-        "Egan"
+        "Phillips",
+        "Tavernier",
+        "Jacquet",
+        "Thomas"
       ]
     },
     {
@@ -976,27 +976,27 @@
       ]
     },
     {
-      "entry_id": 1548786,
-      "team_name": "ThunderYeti",
-      "manager": "Samir Gyawali",
+      "entry_id": 1575639,
+      "team_name": "SpecialOne",
+      "manager": "Ganesh Sapkota",
       "starters": [
         "Raya",
         "Silva",
-        "Hill",
+        "Muharemovi\u0107",
         "De Cuyper",
-        "\u00d8degaard",
+        "B.Fernandes",
         "Gro\u00df",
         "Rogers",
-        "Barnes",
-        "Thiago",
+        "Tavernier",
         "Haaland",
+        "Calvert-Lewin",
         "N.Jackson"
       ],
       "bench": [
-        "Phillips",
-        "Tavernier",
-        "Jacquet",
-        "Thomas"
+        "Dubravka",
+        "Manzambi",
+        "Thomas",
+        "Egan"
       ]
     },
     {
@@ -1168,30 +1168,6 @@
       ]
     },
     {
-      "entry_id": 254926,
-      "team_name": "Vrum Vrummmmmm",
-      "manager": "Mahesh Acharya",
-      "starters": [
-        "Verbruggen",
-        "Vuskovic",
-        "Hill",
-        "Muharemovi\u0107",
-        "B.Fernandes",
-        "Rogers",
-        "Gro\u00df",
-        "Wirtz",
-        "Tavernier",
-        "Calvert-Lewin",
-        "Haaland"
-      ],
-      "bench": [
-        "Forster",
-        "Calafiori",
-        "Barry",
-        "Davis"
-      ]
-    },
-    {
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
@@ -1213,6 +1189,30 @@
         "Van Hecke",
         "Barry",
         "Diop"
+      ]
+    },
+    {
+      "entry_id": 254926,
+      "team_name": "Vrum Vrummmmmm",
+      "manager": "Mahesh Acharya",
+      "starters": [
+        "Verbruggen",
+        "Vuskovic",
+        "Hill",
+        "Muharemovi\u0107",
+        "B.Fernandes",
+        "Rogers",
+        "Gro\u00df",
+        "Wirtz",
+        "Tavernier",
+        "Calvert-Lewin",
+        "Haaland"
+      ],
+      "bench": [
+        "Forster",
+        "Calafiori",
+        "Barry",
+        "Davis"
       ]
     },
     {
@@ -1312,6 +1312,30 @@
       ]
     },
     {
+      "entry_id": 4048482,
+      "team_name": "Bhaire FC",
+      "manager": "Saujan Acharya",
+      "starters": [
+        "Verbruggen",
+        "Hall",
+        "De Cuyper",
+        "Ajer",
+        "Wirtz",
+        "Gro\u00df",
+        "Ndiaye",
+        "Barnes",
+        "Evanilson",
+        "N.Jackson",
+        "Haaland"
+      ],
+      "bench": [
+        "Sels",
+        "Calafiori",
+        "Belloumi",
+        "Van Hecke"
+      ]
+    },
+    {
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
@@ -1356,30 +1380,6 @@
         "Tzolakis",
         "Manzambi",
         "Hall",
-        "Van Hecke"
-      ]
-    },
-    {
-      "entry_id": 4048482,
-      "team_name": "Bhaire FC",
-      "manager": "Saujan Acharya",
-      "starters": [
-        "Verbruggen",
-        "Hall",
-        "De Cuyper",
-        "Ajer",
-        "Wirtz",
-        "Gro\u00df",
-        "Ndiaye",
-        "Barnes",
-        "Evanilson",
-        "N.Jackson",
-        "Haaland"
-      ],
-      "bench": [
-        "Sels",
-        "Calafiori",
-        "Belloumi",
         "Van Hecke"
       ]
     },
@@ -1576,30 +1576,6 @@
       ]
     },
     {
-      "entry_id": 1955412,
-      "team_name": "MAGA",
-      "manager": "MESSI GOAT",
-      "starters": [
-        "Suzuki",
-        "Calafiori",
-        "Konsa",
-        "Silva",
-        "Gibbs-White",
-        "Manzambi",
-        "Gro\u00df",
-        "Tavernier",
-        "Enzo",
-        "Isak",
-        "Evanilson"
-      ],
-      "bench": [
-        "Kinsky",
-        "N.Jackson",
-        "Lewis",
-        "Van Hecke"
-      ]
-    },
-    {
       "entry_id": 558137,
       "team_name": "Morethrillesschill11",
       "manager": "Rajiv Bhandari",
@@ -1621,6 +1597,30 @@
         "Vuskovic",
         "Amad",
         "Silva"
+      ]
+    },
+    {
+      "entry_id": 1955412,
+      "team_name": "MAGA",
+      "manager": "MESSI GOAT",
+      "starters": [
+        "Suzuki",
+        "Calafiori",
+        "Konsa",
+        "Silva",
+        "Gibbs-White",
+        "Manzambi",
+        "Gro\u00df",
+        "Tavernier",
+        "Enzo",
+        "Isak",
+        "Evanilson"
+      ],
+      "bench": [
+        "Kinsky",
+        "N.Jackson",
+        "Lewis",
+        "Van Hecke"
       ]
     },
     {
@@ -1707,9 +1707,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 1575639,
-        "team_name": "SpecialOne",
-        "manager": "Ganesh Sapkota",
+        "entry_id": 1548786,
+        "team_name": "ThunderYeti",
+        "manager": "Samir Gyawali",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1727,9 +1727,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 1548786,
-        "team_name": "ThunderYeti",
-        "manager": "Samir Gyawali",
+        "entry_id": 1575639,
+        "team_name": "SpecialOne",
+        "manager": "Ganesh Sapkota",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1807,21 +1807,21 @@
         "contribution": 0
       },
       {
-        "entry_id": 254926,
-        "team_name": "Vrum Vrummmmmm",
-        "manager": "Mahesh Acharya",
-        "element_id": 68,
-        "player_name": "Tavernier",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 1913463,
         "team_name": "nkzzz_21",
         "manager": "Nischal Koirala",
         "element_id": 411,
         "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 254926,
+        "team_name": "Vrum Vrummmmmm",
+        "manager": "Mahesh Acharya",
+        "element_id": 68,
+        "player_name": "Tavernier",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
@@ -1867,6 +1867,16 @@
         "contribution": 0
       },
       {
+        "entry_id": 4048482,
+        "team_name": "Bhaire FC",
+        "manager": "Saujan Acharya",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 3,
+        "contribution": 0
+      },
+      {
         "entry_id": 969893,
         "team_name": "Team Utthan",
         "manager": "Anit Yadav",
@@ -1884,16 +1894,6 @@
         "player_name": "Tavernier",
         "points": 0,
         "multiplier": 2,
-        "contribution": 0
-      },
-      {
-        "entry_id": 4048482,
-        "team_name": "Bhaire FC",
-        "manager": "Saujan Acharya",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 3,
         "contribution": 0
       },
       {
@@ -1977,21 +1977,21 @@
         "contribution": 0
       },
       {
-        "entry_id": 1955412,
-        "team_name": "MAGA",
-        "manager": "MESSI GOAT",
-        "element_id": 155,
-        "player_name": "Enzo",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 558137,
         "team_name": "Morethrillesschill11",
         "manager": "Rajiv Bhandari",
         "element_id": 411,
         "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 1955412,
+        "team_name": "MAGA",
+        "manager": "MESSI GOAT",
+        "element_id": 155,
+        "player_name": "Enzo",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
