@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-19T15:45:24.446635+00:00",
+  "generated_at": "2026-12-19T15:50:23.037806+00:00",
   "next_deadline": "2026-12-26T11:00:00Z",
   "current_gw": 16,
   "current_gw_finalized": false,
@@ -221,14 +221,14 @@
     },
     {
       "gw": 16,
-      "points": 32,
+      "points": 47,
       "shared": false,
       "provisional": true,
       "winners": [
         {
-          "entry_id": 4048482,
-          "team_name": "Bhaire FC",
-          "manager": "Saujan Acharya"
+          "entry_id": 1548786,
+          "team_name": "ThunderYeti",
+          "manager": "Samir Gyawali"
         }
       ]
     }
@@ -313,7 +313,7 @@
     {
       "month": "December",
       "label": "December",
-      "points": 222,
+      "points": 236,
       "shared": false,
       "provisional": true,
       "gameweeks": [
