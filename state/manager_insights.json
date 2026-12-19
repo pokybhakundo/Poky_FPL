@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:35:29.273484+00:00",
+  "generated_at": "2026-12-19T13:40:23.378676+00:00",
   "form": {
     "gws": [
       11,
@@ -377,21 +377,6 @@
       ]
     },
     {
-      "entry_id": 3309536,
-      "team_name": "Everest Eleven",
-      "manager": "Anil Ghimire",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 9
-        }
-      ]
-    },
-    {
       "entry_id": 75325,
       "team_name": "CuledBarca",
       "manager": "Kaushal Raj Ghimire",
@@ -422,6 +407,21 @@
         {
           "name": "wildcard",
           "gw": 6
+        }
+      ]
+    },
+    {
+      "entry_id": 3309536,
+      "team_name": "Everest Eleven",
+      "manager": "Anil Ghimire",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "wildcard",
+          "gw": 9
         }
       ]
     },
@@ -578,21 +578,6 @@
       ]
     },
     {
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 2
-        },
-        {
-          "name": "3xc",
-          "gw": 4
-        }
-      ]
-    },
-    {
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
@@ -619,6 +604,21 @@
         {
           "name": "wildcard",
           "gw": 9
+        }
+      ]
+    },
+    {
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 2
+        },
+        {
+          "name": "3xc",
+          "gw": 4
         }
       ]
     },
@@ -952,30 +952,6 @@
       ]
     },
     {
-      "entry_id": 3309536,
-      "team_name": "Everest Eleven",
-      "manager": "Anil Ghimire",
-      "starters": [
-        "Raya",
-        "De Cuyper",
-        "Silva",
-        "Gabriel",
-        "Wirtz",
-        "Tavernier",
-        "Rogers",
-        "Gro\u00df",
-        "Haaland",
-        "Calvert-Lewin",
-        "Evanilson"
-      ],
-      "bench": [
-        "Kinsky",
-        "Manzambi",
-        "Van Hecke",
-        "Hume"
-      ]
-    },
-    {
       "entry_id": 75325,
       "team_name": "CuledBarca",
       "manager": "Kaushal Raj Ghimire",
@@ -1021,6 +997,30 @@
         "Tavernier",
         "Jacquet",
         "Thomas"
+      ]
+    },
+    {
+      "entry_id": 3309536,
+      "team_name": "Everest Eleven",
+      "manager": "Anil Ghimire",
+      "starters": [
+        "Raya",
+        "De Cuyper",
+        "Silva",
+        "Gabriel",
+        "Wirtz",
+        "Tavernier",
+        "Rogers",
+        "Gro\u00df",
+        "Haaland",
+        "Calvert-Lewin",
+        "Evanilson"
+      ],
+      "bench": [
+        "Kinsky",
+        "Manzambi",
+        "Van Hecke",
+        "Hume"
       ]
     },
     {
@@ -1216,30 +1216,6 @@
       ]
     },
     {
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "starters": [
-        "Kelleher",
-        "Calafiori",
-        "Kayode",
-        "De Cuyper",
-        "Cunha",
-        "Gro\u00df",
-        "Wirtz",
-        "B.Fernandes",
-        "Haaland",
-        "Evanilson",
-        "Barry"
-      ],
-      "bench": [
-        "Verbruggen",
-        "Belloumi",
-        "Justin",
-        "Ajayi"
-      ]
-    },
-    {
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
@@ -1285,6 +1261,30 @@
         "Van Hecke",
         "Barry",
         "Diop"
+      ]
+    },
+    {
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "starters": [
+        "Kelleher",
+        "Calafiori",
+        "Kayode",
+        "De Cuyper",
+        "Cunha",
+        "Gro\u00df",
+        "Wirtz",
+        "B.Fernandes",
+        "Haaland",
+        "Evanilson",
+        "Barry"
+      ],
+      "bench": [
+        "Verbruggen",
+        "Belloumi",
+        "Justin",
+        "Ajayi"
       ]
     },
     {
@@ -1717,16 +1717,6 @@
         "contribution": 0
       },
       {
-        "entry_id": 3309536,
-        "team_name": "Everest Eleven",
-        "manager": "Anil Ghimire",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 75325,
         "team_name": "CuledBarca",
         "manager": "Kaushal Raj Ghimire",
@@ -1740,6 +1730,16 @@
         "entry_id": 1548786,
         "team_name": "ThunderYeti",
         "manager": "Samir Gyawali",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 3309536,
+        "team_name": "Everest Eleven",
+        "manager": "Anil Ghimire",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1827,16 +1827,6 @@
         "contribution": 0
       },
       {
-        "entry_id": 2253554,
-        "team_name": "Soraaa",
-        "manager": "Subigya Shah",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 1664566,
         "team_name": "BIR FC",
         "manager": "Karna Karki",
@@ -1852,6 +1842,16 @@
         "manager": "Nischal Koirala",
         "element_id": 411,
         "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 2253554,
+        "team_name": "Soraaa",
+        "manager": "Subigya Shah",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
         "points": 0,
         "multiplier": 2,
         "contribution": 0

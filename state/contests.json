@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-19T13:35:26.456726+00:00",
+  "generated_at": "2026-12-19T13:40:22.115686+00:00",
   "next_deadline": "2026-12-26T11:00:00Z",
   "current_gw": 16,
   "current_gw_finalized": false,
@@ -221,14 +221,24 @@
     },
     {
       "gw": 16,
-      "points": 14,
-      "shared": false,
+      "points": 16,
+      "shared": true,
       "provisional": true,
       "winners": [
         {
-          "entry_id": 4048482,
-          "team_name": "Bhaire FC",
-          "manager": "Saujan Acharya"
+          "entry_id": 1548786,
+          "team_name": "ThunderYeti",
+          "manager": "Samir Gyawali"
+        },
+        {
+          "entry_id": 1913463,
+          "team_name": "nkzzz_21",
+          "manager": "Nischal Koirala"
+        },
+        {
+          "entry_id": 2310055,
+          "team_name": "NetSix&Chill FC",
+          "manager": "Sabin Shrestha"
         }
       ]
     }
