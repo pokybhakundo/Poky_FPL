@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-19T12:35:27.038391+00:00",
+  "generated_at": "2026-12-19T12:40:22.028451+00:00",
   "next_deadline": "2026-12-26T11:00:00Z",
   "current_gw": 16,
   "current_gw_finalized": false,
@@ -221,19 +221,14 @@
     },
     {
       "gw": 16,
-      "points": 3,
-      "shared": true,
+      "points": 6,
+      "shared": false,
       "provisional": true,
       "winners": [
         {
-          "entry_id": 558137,
-          "team_name": "Morethrillesschill11",
-          "manager": "Rajiv Bhandari"
-        },
-        {
-          "entry_id": 4048482,
-          "team_name": "Bhaire FC",
-          "manager": "Saujan Acharya"
+          "entry_id": 36783,
+          "team_name": "Kids to Unc's FC",
+          "manager": "Bishal Neupane"
         }
       ]
     }
