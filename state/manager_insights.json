@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:35:21.984976+00:00",
+  "generated_at": "2026-12-19T15:40:25.595896+00:00",
   "form": {
     "gws": [
       11,
@@ -377,21 +377,6 @@
       ]
     },
     {
-      "entry_id": 75325,
-      "team_name": "CuledBarca",
-      "manager": "Kaushal Raj Ghimire",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 4
-        }
-      ]
-    },
-    {
       "entry_id": 1548786,
       "team_name": "ThunderYeti",
       "manager": "Samir Gyawali",
@@ -407,6 +392,21 @@
         {
           "name": "wildcard",
           "gw": 6
+        }
+      ]
+    },
+    {
+      "entry_id": 75325,
+      "team_name": "CuledBarca",
+      "manager": "Kaushal Raj Ghimire",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 4
         }
       ]
     },
@@ -952,30 +952,6 @@
       ]
     },
     {
-      "entry_id": 75325,
-      "team_name": "CuledBarca",
-      "manager": "Kaushal Raj Ghimire",
-      "starters": [
-        "Verbruggen",
-        "De Cuyper",
-        "Hill",
-        "Muharemovi\u0107",
-        "Wirtz",
-        "Gibbs-White",
-        "Barnes",
-        "Tavernier",
-        "\u00d8degaard",
-        "Calvert-Lewin",
-        "Haaland"
-      ],
-      "bench": [
-        "Kinsky",
-        "N.Jackson",
-        "Van Hecke",
-        "Virgil"
-      ]
-    },
-    {
       "entry_id": 1548786,
       "team_name": "ThunderYeti",
       "manager": "Samir Gyawali",
@@ -997,6 +973,30 @@
         "Tavernier",
         "Jacquet",
         "Thomas"
+      ]
+    },
+    {
+      "entry_id": 75325,
+      "team_name": "CuledBarca",
+      "manager": "Kaushal Raj Ghimire",
+      "starters": [
+        "Verbruggen",
+        "De Cuyper",
+        "Hill",
+        "Muharemovi\u0107",
+        "Wirtz",
+        "Gibbs-White",
+        "Barnes",
+        "Tavernier",
+        "\u00d8degaard",
+        "Calvert-Lewin",
+        "Haaland"
+      ],
+      "bench": [
+        "Kinsky",
+        "N.Jackson",
+        "Van Hecke",
+        "Virgil"
       ]
     },
     {
@@ -1717,9 +1717,9 @@
         "contribution": 2
       },
       {
-        "entry_id": 75325,
-        "team_name": "CuledBarca",
-        "manager": "Kaushal Raj Ghimire",
+        "entry_id": 1548786,
+        "team_name": "ThunderYeti",
+        "manager": "Samir Gyawali",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 1,
@@ -1727,9 +1727,9 @@
         "contribution": 2
       },
       {
-        "entry_id": 1548786,
-        "team_name": "ThunderYeti",
-        "manager": "Samir Gyawali",
+        "entry_id": 75325,
+        "team_name": "CuledBarca",
+        "manager": "Kaushal Raj Ghimire",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 1,
