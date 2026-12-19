@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-19T12:30:45.086059+00:00",
+  "generated_at": "2026-12-19T12:35:27.038391+00:00",
   "next_deadline": "2026-12-26T11:00:00Z",
   "current_gw": 16,
   "current_gw_finalized": false,
@@ -221,10 +221,21 @@
     },
     {
       "gw": 16,
-      "points": 0,
-      "shared": false,
+      "points": 3,
+      "shared": true,
       "provisional": true,
-      "winners": []
+      "winners": [
+        {
+          "entry_id": 558137,
+          "team_name": "Morethrillesschill11",
+          "manager": "Rajiv Bhandari"
+        },
+        {
+          "entry_id": 4048482,
+          "team_name": "Bhaire FC",
+          "manager": "Saujan Acharya"
+        }
+      ]
     }
   ],
   "manager_of_the_month": [
