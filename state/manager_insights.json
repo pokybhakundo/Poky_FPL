@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:00:31.060812+00:00",
+  "generated_at": "2026-12-19T13:05:25.032287+00:00",
   "form": {
     "gws": [
       11,
@@ -548,21 +548,6 @@
       ]
     },
     {
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 2
-        },
-        {
-          "name": "3xc",
-          "gw": 4
-        }
-      ]
-    },
-    {
       "entry_id": 500535,
       "team_name": "Jhol Momo",
       "manager": "Akash Shrestha",
@@ -589,6 +574,21 @@
         {
           "name": "3xc",
           "gw": 16
+        }
+      ]
+    },
+    {
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 2
+        },
+        {
+          "name": "3xc",
+          "gw": 4
         }
       ]
     },
@@ -1168,30 +1168,6 @@
       ]
     },
     {
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "starters": [
-        "Kelleher",
-        "Calafiori",
-        "Kayode",
-        "De Cuyper",
-        "Cunha",
-        "Gro\u00df",
-        "Wirtz",
-        "B.Fernandes",
-        "Haaland",
-        "Evanilson",
-        "Barry"
-      ],
-      "bench": [
-        "Verbruggen",
-        "Belloumi",
-        "Justin",
-        "Ajayi"
-      ]
-    },
-    {
       "entry_id": 500535,
       "team_name": "Jhol Momo",
       "manager": "Akash Shrestha",
@@ -1237,6 +1213,30 @@
         "Hall",
         "N.Jackson",
         "M.Sangar\u00e9"
+      ]
+    },
+    {
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "starters": [
+        "Kelleher",
+        "Calafiori",
+        "Kayode",
+        "De Cuyper",
+        "Cunha",
+        "Gro\u00df",
+        "Wirtz",
+        "B.Fernandes",
+        "Haaland",
+        "Evanilson",
+        "Barry"
+      ],
+      "bench": [
+        "Verbruggen",
+        "Belloumi",
+        "Justin",
+        "Ajayi"
       ]
     },
     {
@@ -1807,16 +1807,6 @@
         "contribution": 0
       },
       {
-        "entry_id": 2253554,
-        "team_name": "Soraaa",
-        "manager": "Subigya Shah",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 500535,
         "team_name": "Jhol Momo",
         "manager": "Akash Shrestha",
@@ -1834,6 +1824,16 @@
         "player_name": "Haaland",
         "points": 0,
         "multiplier": 3,
+        "contribution": 0
+      },
+      {
+        "entry_id": 2253554,
+        "team_name": "Soraaa",
+        "manager": "Subigya Shah",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 0,
+        "multiplier": 2,
         "contribution": 0
       },
       {

@@ -1,6 +1,6 @@
 {
   "gw": 16,
-  "generated_at": "2026-12-19T13:00:31.533573+00:00",
+  "generated_at": "2026-12-19T13:05:25.441404+00:00",
   "classic": [
     {
       "rank": 1,
@@ -108,14 +108,6 @@
     },
     {
       "rank": 14,
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "gw_points": 2,
-      "total_points": 878
-    },
-    {
-      "rank": 15,
       "entry_id": 500535,
       "team_name": "Jhol Momo",
       "manager": "Akash Shrestha",
@@ -123,11 +115,19 @@
       "total_points": 877
     },
     {
-      "rank": 16,
+      "rank": 15,
       "entry_id": 1595343,
       "team_name": "Janta Tanna Chahncha",
       "manager": "Ankit Bhaukajee",
       "gw_points": 1,
+      "total_points": 875
+    },
+    {
+      "rank": 16,
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "gw_points": -1,
       "total_points": 875
     },
     {
