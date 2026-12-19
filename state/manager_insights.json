@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:10:24.959343+00:00",
+  "generated_at": "2026-12-19T19:15:25.055223+00:00",
   "form": {
     "gws": [
       11,
@@ -1480,6 +1480,30 @@
       ]
     },
     {
+      "entry_id": 2798038,
+      "team_name": "CookedRice",
+      "manager": "Abhishek Jaiswal",
+      "starters": [
+        "Verbruggen",
+        "Bogle",
+        "De Cuyper",
+        "Egan",
+        "Wirtz",
+        "Rogers",
+        "Tavernier",
+        "Gakpo",
+        "Calvert-Lewin",
+        "Haaland",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Kinsky",
+        "\u00d8degaard",
+        "Maguire",
+        "Calafiori"
+      ]
+    },
+    {
       "entry_id": 2017811,
       "team_name": "HeavyMetal Areola",
       "manager": "Aayush Palikhel",
@@ -1525,30 +1549,6 @@
         "Gomez",
         "Gu\u00e9hi",
         "van Ewijk"
-      ]
-    },
-    {
-      "entry_id": 2798038,
-      "team_name": "CookedRice",
-      "manager": "Abhishek Jaiswal",
-      "starters": [
-        "Verbruggen",
-        "Bogle",
-        "De Cuyper",
-        "Egan",
-        "Wirtz",
-        "Rogers",
-        "Tavernier",
-        "Gakpo",
-        "Calvert-Lewin",
-        "Haaland",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Kinsky",
-        "\u00d8degaard",
-        "Maguire",
-        "Calafiori"
       ]
     },
     {
@@ -1937,6 +1937,16 @@
         "contribution": 39
       },
       {
+        "entry_id": 2798038,
+        "team_name": "CookedRice",
+        "manager": "Abhishek Jaiswal",
+        "element_id": 40,
+        "player_name": "Rogers",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
         "entry_id": 2017811,
         "team_name": "HeavyMetal Areola",
         "manager": "Aayush Palikhel",
@@ -1955,16 +1965,6 @@
         "points": 13,
         "multiplier": 2,
         "contribution": 26
-      },
-      {
-        "entry_id": 2798038,
-        "team_name": "CookedRice",
-        "manager": "Abhishek Jaiswal",
-        "element_id": 40,
-        "player_name": "Rogers",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
       },
       {
         "entry_id": 1966921,
