@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-19T13:05:22.634875+00:00",
+  "generated_at": "2026-12-19T13:10:31.863238+00:00",
   "next_deadline": "2026-12-26T11:00:00Z",
   "current_gw": 16,
   "current_gw_finalized": false,
@@ -221,14 +221,24 @@
     },
     {
       "gw": 16,
-      "points": 9,
-      "shared": false,
+      "points": 13,
+      "shared": true,
       "provisional": true,
       "winners": [
         {
-          "entry_id": 36783,
-          "team_name": "Kids to Unc's FC",
-          "manager": "Bishal Neupane"
+          "entry_id": 1548786,
+          "team_name": "ThunderYeti",
+          "manager": "Samir Gyawali"
+        },
+        {
+          "entry_id": 1913463,
+          "team_name": "nkzzz_21",
+          "manager": "Nischal Koirala"
+        },
+        {
+          "entry_id": 2310055,
+          "team_name": "NetSix&Chill FC",
+          "manager": "Sabin Shrestha"
         }
       ]
     }
