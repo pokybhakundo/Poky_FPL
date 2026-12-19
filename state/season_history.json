@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:50:22.658675+00:00",
+  "generated_at": "2026-12-19T16:55:31.604054+00:00",
   "entries": {
     "1966033": {
       "entry_id": 1966033,
@@ -429,33 +429,6 @@
         }
       ]
     },
-    "1843084": {
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
-      "seasons": [
-        {
-          "season_name": "2025/26",
-          "total_points": 2200,
-          "rank": 893733
-        },
-        {
-          "season_name": "2024/25",
-          "total_points": 2219,
-          "rank": 2574655
-        },
-        {
-          "season_name": "2023/24",
-          "total_points": 2197,
-          "rank": 2227044
-        },
-        {
-          "season_name": "2022/23",
-          "total_points": 2303,
-          "rank": 1493330
-        }
-      ]
-    },
     "4122498": {
       "entry_id": 4122498,
       "team_name": "The Dawgsss",
@@ -540,6 +513,33 @@
         }
       ]
     },
+    "1843084": {
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
+      "seasons": [
+        {
+          "season_name": "2025/26",
+          "total_points": 2200,
+          "rank": 893733
+        },
+        {
+          "season_name": "2024/25",
+          "total_points": 2219,
+          "rank": 2574655
+        },
+        {
+          "season_name": "2023/24",
+          "total_points": 2197,
+          "rank": 2227044
+        },
+        {
+          "season_name": "2022/23",
+          "total_points": 2303,
+          "rank": 1493330
+        }
+      ]
+    },
     "228817": {
       "entry_id": 228817,
       "team_name": "4toothee1",
@@ -617,80 +617,6 @@
         }
       ]
     },
-    "1845615": {
-      "entry_id": 1845615,
-      "team_name": "Kylian Dictator",
-      "manager": "Rakesh Itani",
-      "seasons": [
-        {
-          "season_name": "2025/26",
-          "total_points": 1748,
-          "rank": 8434964
-        },
-        {
-          "season_name": "2024/25",
-          "total_points": 2413,
-          "rank": 490094
-        },
-        {
-          "season_name": "2023/24",
-          "total_points": 2175,
-          "rank": 2519330
-        },
-        {
-          "season_name": "2022/23",
-          "total_points": 2293,
-          "rank": 1600584
-        },
-        {
-          "season_name": "2021/22",
-          "total_points": 1798,
-          "rank": 4822541
-        },
-        {
-          "season_name": "2020/21",
-          "total_points": 1601,
-          "rank": 5978877
-        },
-        {
-          "season_name": "2019/20",
-          "total_points": 444,
-          "rank": 7478823
-        }
-      ]
-    },
-    "1913463": {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "seasons": [
-        {
-          "season_name": "2025/26",
-          "total_points": 1896,
-          "rank": 5984966
-        },
-        {
-          "season_name": "2024/25",
-          "total_points": 2242,
-          "rank": 2250336
-        },
-        {
-          "season_name": "2023/24",
-          "total_points": 2277,
-          "rank": 1262608
-        },
-        {
-          "season_name": "2022/23",
-          "total_points": 2383,
-          "rank": 776057
-        },
-        {
-          "season_name": "2021/22",
-          "total_points": 2112,
-          "rank": 1826181
-        }
-      ]
-    },
     "254926": {
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
@@ -763,6 +689,38 @@
         }
       ]
     },
+    "1913463": {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "seasons": [
+        {
+          "season_name": "2025/26",
+          "total_points": 1896,
+          "rank": 5984966
+        },
+        {
+          "season_name": "2024/25",
+          "total_points": 2242,
+          "rank": 2250336
+        },
+        {
+          "season_name": "2023/24",
+          "total_points": 2277,
+          "rank": 1262608
+        },
+        {
+          "season_name": "2022/23",
+          "total_points": 2383,
+          "rank": 776057
+        },
+        {
+          "season_name": "2021/22",
+          "total_points": 2112,
+          "rank": 1826181
+        }
+      ]
+    },
     "969893": {
       "entry_id": 969893,
       "team_name": "Team Utthan",
@@ -797,6 +755,48 @@
           "season_name": "2020/21",
           "total_points": 2121,
           "rank": 1520478
+        }
+      ]
+    },
+    "1845615": {
+      "entry_id": 1845615,
+      "team_name": "Kylian Dictator",
+      "manager": "Rakesh Itani",
+      "seasons": [
+        {
+          "season_name": "2025/26",
+          "total_points": 1748,
+          "rank": 8434964
+        },
+        {
+          "season_name": "2024/25",
+          "total_points": 2413,
+          "rank": 490094
+        },
+        {
+          "season_name": "2023/24",
+          "total_points": 2175,
+          "rank": 2519330
+        },
+        {
+          "season_name": "2022/23",
+          "total_points": 2293,
+          "rank": 1600584
+        },
+        {
+          "season_name": "2021/22",
+          "total_points": 1798,
+          "rank": 4822541
+        },
+        {
+          "season_name": "2020/21",
+          "total_points": 1601,
+          "rank": 5978877
+        },
+        {
+          "season_name": "2019/20",
+          "total_points": 444,
+          "rank": 7478823
         }
       ]
     },
@@ -1342,63 +1342,6 @@
       "manager": "Rijan Bajagain",
       "seasons": []
     },
-    "558137": {
-      "entry_id": 558137,
-      "team_name": "Morethrillesschill11",
-      "manager": "Rajiv Bhandari",
-      "seasons": [
-        {
-          "season_name": "2025/26",
-          "total_points": 1905,
-          "rank": 5821587
-        },
-        {
-          "season_name": "2024/25",
-          "total_points": 2249,
-          "rank": 2156530
-        },
-        {
-          "season_name": "2023/24",
-          "total_points": 2201,
-          "rank": 2175572
-        },
-        {
-          "season_name": "2022/23",
-          "total_points": 2284,
-          "rank": 1703714
-        },
-        {
-          "season_name": "2021/22",
-          "total_points": 2322,
-          "rank": 565692
-        },
-        {
-          "season_name": "2020/21",
-          "total_points": 2083,
-          "rank": 1847672
-        },
-        {
-          "season_name": "2019/20",
-          "total_points": 1787,
-          "rank": 4431307
-        },
-        {
-          "season_name": "2018/19",
-          "total_points": 1915,
-          "rank": 2920309
-        },
-        {
-          "season_name": "2017/18",
-          "total_points": 1673,
-          "rank": 3766903
-        },
-        {
-          "season_name": "2016/17",
-          "total_points": 1688,
-          "rank": 2565142
-        }
-      ]
-    },
     "2798038": {
       "entry_id": 2798038,
       "team_name": "CookedRice",
@@ -1453,6 +1396,63 @@
           "season_name": "2016/17",
           "total_points": 1899,
           "rank": 1172988
+        }
+      ]
+    },
+    "558137": {
+      "entry_id": 558137,
+      "team_name": "Morethrillesschill11",
+      "manager": "Rajiv Bhandari",
+      "seasons": [
+        {
+          "season_name": "2025/26",
+          "total_points": 1905,
+          "rank": 5821587
+        },
+        {
+          "season_name": "2024/25",
+          "total_points": 2249,
+          "rank": 2156530
+        },
+        {
+          "season_name": "2023/24",
+          "total_points": 2201,
+          "rank": 2175572
+        },
+        {
+          "season_name": "2022/23",
+          "total_points": 2284,
+          "rank": 1703714
+        },
+        {
+          "season_name": "2021/22",
+          "total_points": 2322,
+          "rank": 565692
+        },
+        {
+          "season_name": "2020/21",
+          "total_points": 2083,
+          "rank": 1847672
+        },
+        {
+          "season_name": "2019/20",
+          "total_points": 1787,
+          "rank": 4431307
+        },
+        {
+          "season_name": "2018/19",
+          "total_points": 1915,
+          "rank": 2920309
+        },
+        {
+          "season_name": "2017/18",
+          "total_points": 1673,
+          "rank": 3766903
+        },
+        {
+          "season_name": "2016/17",
+          "total_points": 1688,
+          "rank": 2565142
         }
       ]
     },

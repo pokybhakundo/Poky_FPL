@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:50:25.409194+00:00",
+  "generated_at": "2026-12-19T16:55:32.664928+00:00",
   "form": {
     "gws": [
       11,
@@ -464,29 +464,6 @@
       ]
     },
     {
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 4
-        },
-        {
-          "name": "freehit",
-          "gw": 9
-        }
-      ]
-    },
-    {
       "entry_id": 4122498,
       "team_name": "The Dawgsss",
       "manager": "Rosham Sharma",
@@ -529,24 +506,9 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 4
-        },
-        {
-          "name": "3xc",
-          "gw": 7
-        }
-      ]
-    },
-    {
-      "entry_id": 1845615,
-      "team_name": "Kylian Dictator",
-      "manager": "Rakesh Itani",
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
       "chips": [
         {
           "name": "bboost",
@@ -562,18 +524,22 @@
         },
         {
           "name": "freehit",
-          "gw": 5
+          "gw": 9
         }
       ]
     },
     {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
       "chips": [
         {
           "name": "wildcard",
-          "gw": 9
+          "gw": 4
+        },
+        {
+          "name": "3xc",
+          "gw": 7
         }
       ]
     },
@@ -597,6 +563,17 @@
       ]
     },
     {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 9
+        }
+      ]
+    },
+    {
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
@@ -616,6 +593,29 @@
         {
           "name": "3xc",
           "gw": 16
+        }
+      ]
+    },
+    {
+      "entry_id": 1845615,
+      "team_name": "Kylian Dictator",
+      "manager": "Rakesh Itani",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 4
+        },
+        {
+          "name": "freehit",
+          "gw": 5
         }
       ]
     },
@@ -1072,30 +1072,6 @@
       ]
     },
     {
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
-      "starters": [
-        "Leno",
-        "De Cuyper",
-        "Hall",
-        "Vuskovic",
-        "Rogers",
-        "\u00d8degaard",
-        "Wirtz",
-        "Tavernier",
-        "Haaland",
-        "Evanilson",
-        "Kostoulas"
-      ],
-      "bench": [
-        "Kinsky",
-        "Calafiori",
-        "Manzambi",
-        "Konsa"
-      ]
-    },
-    {
       "entry_id": 4122498,
       "team_name": "The Dawgsss",
       "manager": "Rosham Sharma",
@@ -1144,6 +1120,30 @@
       ]
     },
     {
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
+      "starters": [
+        "Leno",
+        "De Cuyper",
+        "Hall",
+        "Vuskovic",
+        "Rogers",
+        "\u00d8degaard",
+        "Wirtz",
+        "Tavernier",
+        "Haaland",
+        "Evanilson",
+        "Kostoulas"
+      ],
+      "bench": [
+        "Kinsky",
+        "Calafiori",
+        "Manzambi",
+        "Konsa"
+      ]
+    },
+    {
       "entry_id": 228817,
       "team_name": "4toothee1",
       "manager": "shakti karki",
@@ -1165,54 +1165,6 @@
         "Schade",
         "Egan",
         "Van Hecke"
-      ]
-    },
-    {
-      "entry_id": 1845615,
-      "team_name": "Kylian Dictator",
-      "manager": "Rakesh Itani",
-      "starters": [
-        "Horn\u00ed\u010dek",
-        "De Cuyper",
-        "Gvardiol",
-        "Muharemovi\u0107",
-        "Gro\u00df",
-        "Gomez",
-        "Gibbs-White",
-        "Tavernier",
-        "Haaland",
-        "Evanilson",
-        "Thiago"
-      ],
-      "bench": [
-        "Raya",
-        "O.Dango",
-        "Mykolenko",
-        "Mitchell"
-      ]
-    },
-    {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "starters": [
-        "Raya",
-        "De Cuyper",
-        "Vuskovic",
-        "Hill",
-        "Rogers",
-        "Gro\u00df",
-        "Tavernier",
-        "Barnes",
-        "Gibbs-White",
-        "Haaland",
-        "Thiago"
-      ],
-      "bench": [
-        "Kinsky",
-        "Van Hecke",
-        "Barry",
-        "Diop"
       ]
     },
     {
@@ -1240,6 +1192,30 @@
       ]
     },
     {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "starters": [
+        "Raya",
+        "De Cuyper",
+        "Vuskovic",
+        "Hill",
+        "Rogers",
+        "Gro\u00df",
+        "Tavernier",
+        "Barnes",
+        "Gibbs-White",
+        "Haaland",
+        "Thiago"
+      ],
+      "bench": [
+        "Kinsky",
+        "Van Hecke",
+        "Barry",
+        "Diop"
+      ]
+    },
+    {
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
@@ -1261,6 +1237,30 @@
         "N.Jackson",
         "Barnes",
         "Konsa"
+      ]
+    },
+    {
+      "entry_id": 1845615,
+      "team_name": "Kylian Dictator",
+      "manager": "Rakesh Itani",
+      "starters": [
+        "Horn\u00ed\u010dek",
+        "De Cuyper",
+        "Gvardiol",
+        "Muharemovi\u0107",
+        "Gro\u00df",
+        "Gomez",
+        "Gibbs-White",
+        "Tavernier",
+        "Haaland",
+        "Evanilson",
+        "Thiago"
+      ],
+      "bench": [
+        "Raya",
+        "O.Dango",
+        "Mykolenko",
+        "Mitchell"
       ]
     },
     {
@@ -1552,30 +1552,6 @@
       ]
     },
     {
-      "entry_id": 558137,
-      "team_name": "Morethrillesschill11",
-      "manager": "Rajiv Bhandari",
-      "starters": [
-        "Rushworth",
-        "De Cuyper",
-        "Hall",
-        "Khalaili",
-        "Rayan",
-        "Tavernier",
-        "Gro\u00df",
-        "Doku",
-        "Fernandez-Pardo",
-        "Thiago",
-        "Haaland"
-      ],
-      "bench": [
-        "Trafford",
-        "Vuskovic",
-        "Amad",
-        "Silva"
-      ]
-    },
-    {
       "entry_id": 2798038,
       "team_name": "CookedRice",
       "manager": "Abhishek Jaiswal",
@@ -1597,6 +1573,30 @@
         "\u00d8degaard",
         "Maguire",
         "Calafiori"
+      ]
+    },
+    {
+      "entry_id": 558137,
+      "team_name": "Morethrillesschill11",
+      "manager": "Rajiv Bhandari",
+      "starters": [
+        "Rushworth",
+        "De Cuyper",
+        "Hall",
+        "Khalaili",
+        "Rayan",
+        "Tavernier",
+        "Gro\u00df",
+        "Doku",
+        "Fernandez-Pardo",
+        "Thiago",
+        "Haaland"
+      ],
+      "bench": [
+        "Trafford",
+        "Vuskovic",
+        "Amad",
+        "Silva"
       ]
     },
     {
@@ -1767,16 +1767,6 @@
         "contribution": 39
       },
       {
-        "entry_id": 1843084,
-        "team_name": "Gura's Invincibles",
-        "manager": "Prashant Guragai",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 13,
-        "multiplier": 2,
-        "contribution": 26
-      },
-      {
         "entry_id": 4122498,
         "team_name": "The Dawgsss",
         "manager": "Rosham Sharma",
@@ -1797,6 +1787,16 @@
         "contribution": 26
       },
       {
+        "entry_id": 1843084,
+        "team_name": "Gura's Invincibles",
+        "manager": "Prashant Guragai",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 13,
+        "multiplier": 2,
+        "contribution": 26
+      },
+      {
         "entry_id": 228817,
         "team_name": "4toothee1",
         "manager": "shakti karki",
@@ -1805,26 +1805,6 @@
         "points": 3,
         "multiplier": 2,
         "contribution": 6
-      },
-      {
-        "entry_id": 1845615,
-        "team_name": "Kylian Dictator",
-        "manager": "Rakesh Itani",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 13,
-        "multiplier": 2,
-        "contribution": 26
-      },
-      {
-        "entry_id": 1913463,
-        "team_name": "nkzzz_21",
-        "manager": "Nischal Koirala",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 13,
-        "multiplier": 2,
-        "contribution": 26
       },
       {
         "entry_id": 254926,
@@ -1837,6 +1817,16 @@
         "contribution": 6
       },
       {
+        "entry_id": 1913463,
+        "team_name": "nkzzz_21",
+        "manager": "Nischal Koirala",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 13,
+        "multiplier": 2,
+        "contribution": 26
+      },
+      {
         "entry_id": 969893,
         "team_name": "Team Utthan",
         "manager": "Anit Yadav",
@@ -1845,6 +1835,16 @@
         "points": 13,
         "multiplier": 3,
         "contribution": 39
+      },
+      {
+        "entry_id": 1845615,
+        "team_name": "Kylian Dictator",
+        "manager": "Rakesh Itani",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 13,
+        "multiplier": 2,
+        "contribution": 26
       },
       {
         "entry_id": 1664566,
@@ -1967,16 +1967,6 @@
         "contribution": 0
       },
       {
-        "entry_id": 558137,
-        "team_name": "Morethrillesschill11",
-        "manager": "Rajiv Bhandari",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 13,
-        "multiplier": 2,
-        "contribution": 26
-      },
-      {
         "entry_id": 2798038,
         "team_name": "CookedRice",
         "manager": "Abhishek Jaiswal",
@@ -1985,6 +1975,16 @@
         "points": 0,
         "multiplier": 2,
         "contribution": 0
+      },
+      {
+        "entry_id": 558137,
+        "team_name": "Morethrillesschill11",
+        "manager": "Rajiv Bhandari",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 13,
+        "multiplier": 2,
+        "contribution": 26
       },
       {
         "entry_id": 1955412,
