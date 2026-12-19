@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:40:23.378676+00:00",
+  "generated_at": "2026-12-19T13:45:35.489461+00:00",
   "form": {
     "gws": [
       11,
@@ -491,6 +491,21 @@
       ]
     },
     {
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 6
+        },
+        {
+          "name": "3xc",
+          "gw": 16
+        }
+      ]
+    },
+    {
       "entry_id": 228817,
       "team_name": "4toothee1",
       "manager": "shakti karki",
@@ -529,21 +544,6 @@
       ]
     },
     {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 6
-        },
-        {
-          "name": "3xc",
-          "gw": 16
-        }
-      ]
-    },
-    {
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
@@ -559,6 +559,17 @@
         {
           "name": "freehit",
           "gw": 14
+        }
+      ]
+    },
+    {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 9
         }
       ]
     },
@@ -593,17 +604,6 @@
         {
           "name": "wildcard",
           "gw": 6
-        }
-      ]
-    },
-    {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 9
         }
       ]
     },
@@ -1096,6 +1096,30 @@
       ]
     },
     {
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "starters": [
+        "Raya",
+        "Silva",
+        "De Cuyper",
+        "Vuskovic",
+        "Muharemovi\u0107",
+        "Barnes",
+        "Gro\u00df",
+        "Wirtz",
+        "Tavernier",
+        "Evanilson",
+        "Haaland"
+      ],
+      "bench": [
+        "Kinsky",
+        "Hall",
+        "N.Jackson",
+        "M.Sangar\u00e9"
+      ]
+    },
+    {
       "entry_id": 228817,
       "team_name": "4toothee1",
       "manager": "shakti karki",
@@ -1144,30 +1168,6 @@
       ]
     },
     {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
-      "starters": [
-        "Raya",
-        "Silva",
-        "De Cuyper",
-        "Vuskovic",
-        "Muharemovi\u0107",
-        "Barnes",
-        "Gro\u00df",
-        "Wirtz",
-        "Tavernier",
-        "Evanilson",
-        "Haaland"
-      ],
-      "bench": [
-        "Kinsky",
-        "Hall",
-        "N.Jackson",
-        "M.Sangar\u00e9"
-      ]
-    },
-    {
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
@@ -1189,6 +1189,30 @@
         "Calafiori",
         "Barry",
         "Davis"
+      ]
+    },
+    {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "starters": [
+        "Raya",
+        "De Cuyper",
+        "Vuskovic",
+        "Hill",
+        "Rogers",
+        "Gro\u00df",
+        "Tavernier",
+        "Barnes",
+        "Gibbs-White",
+        "Haaland",
+        "Thiago"
+      ],
+      "bench": [
+        "Kinsky",
+        "Van Hecke",
+        "Barry",
+        "Diop"
       ]
     },
     {
@@ -1237,30 +1261,6 @@
         "Barnes",
         "Hall",
         "Calafiori"
-      ]
-    },
-    {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "starters": [
-        "Raya",
-        "De Cuyper",
-        "Vuskovic",
-        "Hill",
-        "Rogers",
-        "Gro\u00df",
-        "Tavernier",
-        "Barnes",
-        "Gibbs-White",
-        "Haaland",
-        "Thiago"
-      ],
-      "bench": [
-        "Kinsky",
-        "Van Hecke",
-        "Barry",
-        "Diop"
       ]
     },
     {
@@ -1777,6 +1777,16 @@
         "contribution": 0
       },
       {
+        "entry_id": 1595343,
+        "team_name": "Janta Tanna Chahncha",
+        "manager": "Ankit Bhaukajee",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 3,
+        "contribution": 0
+      },
+      {
         "entry_id": 228817,
         "team_name": "4toothee1",
         "manager": "shakti karki",
@@ -1797,21 +1807,21 @@
         "contribution": 0
       },
       {
-        "entry_id": 1595343,
-        "team_name": "Janta Tanna Chahncha",
-        "manager": "Ankit Bhaukajee",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 3,
-        "contribution": 0
-      },
-      {
         "entry_id": 254926,
         "team_name": "Vrum Vrummmmmm",
         "manager": "Mahesh Acharya",
         "element_id": 68,
         "player_name": "Tavernier",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 1913463,
+        "team_name": "nkzzz_21",
+        "manager": "Nischal Koirala",
+        "element_id": 411,
+        "player_name": "Haaland",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
@@ -1832,16 +1842,6 @@
         "manager": "Karna Karki",
         "element_id": 79,
         "player_name": "Evanilson",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
-        "entry_id": 1913463,
-        "team_name": "nkzzz_21",
-        "manager": "Nischal Koirala",
-        "element_id": 411,
-        "player_name": "Haaland",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
