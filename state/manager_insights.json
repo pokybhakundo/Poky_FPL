@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:30:28.217034+00:00",
+  "generated_at": "2026-12-20T15:35:26.582915+00:00",
   "form": {
     "gws": [
       11,
@@ -343,21 +343,6 @@
       ]
     },
     {
-      "entry_id": 2310055,
-      "team_name": "NetSix&Chill FC",
-      "manager": "Sabin Shrestha",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 14
-        }
-      ]
-    },
-    {
       "entry_id": 75325,
       "team_name": "CuledBarca",
       "manager": "Kaushal Raj Ghimire",
@@ -369,6 +354,21 @@
         {
           "name": "wildcard",
           "gw": 4
+        }
+      ]
+    },
+    {
+      "entry_id": 2310055,
+      "team_name": "NetSix&Chill FC",
+      "manager": "Sabin Shrestha",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 14
         }
       ]
     },
@@ -521,29 +521,6 @@
       ]
     },
     {
-      "entry_id": 969893,
-      "team_name": "Team Utthan",
-      "manager": "Anit Yadav",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "bboost",
-          "gw": 4
-        },
-        {
-          "name": "freehit",
-          "gw": 15
-        },
-        {
-          "name": "3xc",
-          "gw": 16
-        }
-      ]
-    },
-    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -563,6 +540,29 @@
         {
           "name": "freehit",
           "gw": 9
+        }
+      ]
+    },
+    {
+      "entry_id": 969893,
+      "team_name": "Team Utthan",
+      "manager": "Anit Yadav",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "bboost",
+          "gw": 4
+        },
+        {
+          "name": "freehit",
+          "gw": 15
+        },
+        {
+          "name": "3xc",
+          "gw": 16
         }
       ]
     },
@@ -824,6 +824,17 @@
       ]
     },
     {
+      "entry_id": 3479050,
+      "team_name": "chelsea FC",
+      "manager": "Prasis Timilsena",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 3
+        }
+      ]
+    },
+    {
       "entry_id": 1955412,
       "team_name": "MAGA",
       "manager": "MESSI GOAT",
@@ -839,17 +850,6 @@
         {
           "name": "freehit",
           "gw": 14
-        }
-      ]
-    },
-    {
-      "entry_id": 3479050,
-      "team_name": "chelsea FC",
-      "manager": "Prasis Timilsena",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
         }
       ]
     }
@@ -904,30 +904,6 @@
       ]
     },
     {
-      "entry_id": 2310055,
-      "team_name": "NetSix&Chill FC",
-      "manager": "Sabin Shrestha",
-      "starters": [
-        "Raya",
-        "De Cuyper",
-        "Hill",
-        "Calafiori",
-        "Barnes",
-        "Wirtz",
-        "Gro\u00df",
-        "Tavernier",
-        "Thiago",
-        "Isak",
-        "Haaland"
-      ],
-      "bench": [
-        "Austin",
-        "Ajer",
-        "Manzambi",
-        "van Ewijk"
-      ]
-    },
-    {
       "entry_id": 75325,
       "team_name": "CuledBarca",
       "manager": "Kaushal Raj Ghimire",
@@ -949,6 +925,30 @@
         "N.Jackson",
         "Van Hecke",
         "Virgil"
+      ]
+    },
+    {
+      "entry_id": 2310055,
+      "team_name": "NetSix&Chill FC",
+      "manager": "Sabin Shrestha",
+      "starters": [
+        "Raya",
+        "De Cuyper",
+        "Hill",
+        "Calafiori",
+        "Barnes",
+        "Wirtz",
+        "Gro\u00df",
+        "Tavernier",
+        "Thiago",
+        "Isak",
+        "Haaland"
+      ],
+      "bench": [
+        "Austin",
+        "Ajer",
+        "Manzambi",
+        "van Ewijk"
       ]
     },
     {
@@ -1144,30 +1144,6 @@
       ]
     },
     {
-      "entry_id": 969893,
-      "team_name": "Team Utthan",
-      "manager": "Anit Yadav",
-      "starters": [
-        "Verbruggen",
-        "Silva",
-        "De Cuyper",
-        "Jacquet",
-        "Calafiori",
-        "Wirtz",
-        "Gro\u00df",
-        "Tavernier",
-        "Gibbs-White",
-        "Haaland",
-        "Evanilson"
-      ],
-      "bench": [
-        "Kinsky",
-        "N.Jackson",
-        "Barnes",
-        "Konsa"
-      ]
-    },
-    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -1188,6 +1164,30 @@
         "Kinsky",
         "Calafiori",
         "Manzambi",
+        "Konsa"
+      ]
+    },
+    {
+      "entry_id": 969893,
+      "team_name": "Team Utthan",
+      "manager": "Anit Yadav",
+      "starters": [
+        "Verbruggen",
+        "Silva",
+        "De Cuyper",
+        "Jacquet",
+        "Calafiori",
+        "Wirtz",
+        "Gro\u00df",
+        "Tavernier",
+        "Gibbs-White",
+        "Haaland",
+        "Evanilson"
+      ],
+      "bench": [
+        "Kinsky",
+        "N.Jackson",
+        "Barnes",
         "Konsa"
       ]
     },
@@ -1600,30 +1600,6 @@
       ]
     },
     {
-      "entry_id": 1955412,
-      "team_name": "MAGA",
-      "manager": "MESSI GOAT",
-      "starters": [
-        "Suzuki",
-        "Calafiori",
-        "Konsa",
-        "Silva",
-        "Gibbs-White",
-        "Manzambi",
-        "Gro\u00df",
-        "Tavernier",
-        "Enzo",
-        "Isak",
-        "Evanilson"
-      ],
-      "bench": [
-        "Kinsky",
-        "N.Jackson",
-        "Lewis",
-        "Van Hecke"
-      ]
-    },
-    {
       "entry_id": 3479050,
       "team_name": "chelsea FC",
       "manager": "Prasis Timilsena",
@@ -1645,6 +1621,30 @@
         "Ajayi",
         "van Ewijk",
         "Jo\u00e3o Pedro"
+      ]
+    },
+    {
+      "entry_id": 1955412,
+      "team_name": "MAGA",
+      "manager": "MESSI GOAT",
+      "starters": [
+        "Suzuki",
+        "Calafiori",
+        "Konsa",
+        "Silva",
+        "Gibbs-White",
+        "Manzambi",
+        "Gro\u00df",
+        "Tavernier",
+        "Enzo",
+        "Isak",
+        "Evanilson"
+      ],
+      "bench": [
+        "Kinsky",
+        "N.Jackson",
+        "Lewis",
+        "Van Hecke"
       ]
     },
     {
@@ -1697,9 +1697,9 @@
         "contribution": 26
       },
       {
-        "entry_id": 2310055,
-        "team_name": "NetSix&Chill FC",
-        "manager": "Sabin Shrestha",
+        "entry_id": 75325,
+        "team_name": "CuledBarca",
+        "manager": "Kaushal Raj Ghimire",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 13,
@@ -1707,9 +1707,9 @@
         "contribution": 26
       },
       {
-        "entry_id": 75325,
-        "team_name": "CuledBarca",
-        "manager": "Kaushal Raj Ghimire",
+        "entry_id": 2310055,
+        "team_name": "NetSix&Chill FC",
+        "manager": "Sabin Shrestha",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 13,
@@ -1797,16 +1797,6 @@
         "contribution": 6
       },
       {
-        "entry_id": 969893,
-        "team_name": "Team Utthan",
-        "manager": "Anit Yadav",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 13,
-        "multiplier": 3,
-        "contribution": 39
-      },
-      {
         "entry_id": 1843084,
         "team_name": "Gura's Invincibles",
         "manager": "Prashant Guragai",
@@ -1815,6 +1805,16 @@
         "points": 13,
         "multiplier": 2,
         "contribution": 26
+      },
+      {
+        "entry_id": 969893,
+        "team_name": "Team Utthan",
+        "manager": "Anit Yadav",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 13,
+        "multiplier": 3,
+        "contribution": 39
       },
       {
         "entry_id": 254926,
@@ -1987,16 +1987,6 @@
         "contribution": 26
       },
       {
-        "entry_id": 1955412,
-        "team_name": "MAGA",
-        "manager": "MESSI GOAT",
-        "element_id": 155,
-        "player_name": "Enzo",
-        "points": 6,
-        "multiplier": 2,
-        "contribution": 12
-      },
-      {
         "entry_id": 3479050,
         "team_name": "chelsea FC",
         "manager": "Prasis Timilsena",
@@ -2005,6 +1995,16 @@
         "points": 13,
         "multiplier": 2,
         "contribution": 26
+      },
+      {
+        "entry_id": 1955412,
+        "team_name": "MAGA",
+        "manager": "MESSI GOAT",
+        "element_id": 155,
+        "player_name": "Enzo",
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 2435657,
