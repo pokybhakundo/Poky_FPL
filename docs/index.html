@@ -666,6 +666,7 @@
   .chip-pill.freehit { background: rgba(var(--live-rgb), 0.18); color: var(--live); }
   .chip-pill.bboost { background: rgba(var(--winner-rgb), 0.18); color: var(--winner); }
   .chip-pill.threexc, .chip-pill.manager { background: rgba(var(--highlight-rgb), 0.18); color: var(--highlight); }
+  .captaincy-tc-row > td { background: rgba(var(--highlight-rgb), 0.12); }
 
   .champ-wall-heading {
     font-family: var(--condensed);
@@ -2877,6 +2878,13 @@ document.addEventListener('click', (e) => {
     renderSeasonHistoryProfile(seasonEl.dataset.entryId, seasonEl.textContent.trim());
     return;
   }
+  const captaincyRowEl = e.target.closest('.captaincy-row-trigger');
+  if (captaincyRowEl) {
+    const entryId = captaincyRowEl.dataset.entryId;
+    const name = captaincyRowEl.textContent.trim();
+    openChartDialog(`Captain's Crown — ${name}`, () => renderCaptaincyKingDetail(entryId));
+    return;
+  }
   const profileTabEl = e.target.closest('.profile-tab-btn');
   if (profileTabEl) {
     profileTabState.tab = profileTabEl.dataset.tab;
@@ -3492,16 +3500,45 @@ function renderCaptaincyKing() {
   const body = leaderboard.length
     ? leaderboard.map((r, i) => `<tr>
         <td>${i + 1}</td>
-        <td>${managerLinkHTML(r.entry_id, r.manager, r.team_name)}</td>
+        <td><button type="button" class="btn btn-link hof-name captaincy-row-trigger" data-entry-id="${r.entry_id}">${escapeHTML(r.manager)}</button> <span class="contest-meta">(${escapeHTML(r.team_name)})</span></td>
         <td class="pts">${r.total}</td>
       </tr>`).join('')
     : '<tr><td colspan="3" class="empty">No captaincy data recorded yet.</td></tr>';
   document.getElementById('captaincyContent').innerHTML = `
     <div class="champ-wall-heading">Captain's Crown ${captaincy?.through_gw ? `&middot; Through GW ${captaincy.through_gw}` : ''}</div>
-    <p class="contest-rule">Click on <strong>Rulebook</strong> from Nav Bar to See Contest Details</p>
+    <p class="contest-rule">Click a manager to see their Gameweek-by-Gameweek captain picks. Click on <strong>Rulebook</strong> from Nav Bar to See Contest Details</p>
     <table class="table table-dark table-hover align-middle contest-table">
       <thead><tr><th>Rank</th><th>Manager</th><th>Total</th></tr></thead>
       <tbody>${body}</tbody>
+    </table>`;
+}
+
+function renderCaptaincyKingDetail(entryId) {
+  const body = document.getElementById('chartDialogBody');
+  if (!body) return;
+  const leaderboard = managerInsightsData?.captaincy_king?.leaderboard || [];
+  const row = leaderboard.find((r) => String(r.entry_id) === String(entryId));
+  if (!row) {
+    body.innerHTML = '<p class="trend-empty">No data for this manager yet.</p>';
+    return;
+  }
+  const gws = Object.keys(row.gws).map(Number).sort((a, b) => b - a);
+  const rows = gws.map((gw) => {
+    const g = row.gws[String(gw)];
+    const isObj = g && typeof g === 'object';
+    const points = isObj ? g.points : g;
+    const playerName = isObj ? (g.player_name || '—') : '—';
+    const isTc = isObj && g.is_tc;
+    return `<tr${isTc ? ' class="captaincy-tc-row"' : ''}>
+        <td>GW${gw}</td>
+        <td>${escapeHTML(playerName)}${isTc ? ' <span class="chip-pill threexc" title="Triple Captain">TC</span>' : ''}</td>
+        <td class="pts">${points}</td>
+      </tr>`;
+  }).join('');
+  body.innerHTML = `
+    <table class="table table-dark table-hover align-middle contest-table">
+      <thead><tr><th>Gameweek</th><th>Captain</th><th>Points</th></tr></thead>
+      <tbody>${rows}</tbody>
     </table>`;
 }
 

@@ -656,13 +656,27 @@ def _update_captaincy_ledger(members, meta, finalized_gws, current_gw, current_l
     single API response. Backfills up to CAPTAINCY_BACKFILL_PER_RUN missing
     past finalized GWs per run to keep each poll's cost bounded; the current
     GW is free since it reuses the picks already fetched this run for
-    captain-of-the-week."""
+    captain-of-the-week. Each recorded GW stores the captain's name and
+    whether Triple Captain was played, not just the points total, so the
+    per-GW detail popup has something to show; older runs only wrote a bare
+    number, so those GWs are treated as not-yet-recorded and re-backfilled
+    once to fill in the detail."""
     path = os.path.join(STATE_DIR, "captaincy_points.json")
     state = read_json(path) if os.path.exists(path) else {}
     ledger = state.get("ledger", {})
     recorded = set(state.get("recorded_gws", []))
 
+    legacy_gws = {
+        int(gw_str)
+        for eid_gws in ledger.values()
+        for gw_str, v in eid_gws.items()
+        if not isinstance(v, dict)
+    }
+    recorded -= legacy_gws
+
     missing = [gw for gw in finalized_gws if gw not in recorded]
+    if missing:
+        bootstrap_elements = {el["id"]: el["web_name"] for el in get_bootstrap()["elements"]}
     for gw in missing[:CAPTAINCY_BACKFILL_PER_RUN]:
         live_stats = get_live_stats(gw)
         for row in members:
@@ -671,23 +685,33 @@ def _update_captaincy_ledger(members, meta, finalized_gws, current_gw, current_l
             captain = next((p for p in picks.get("picks", []) if p.get("is_captain")), None)
             if not captain:
                 continue
-            pts = live_stats.get(captain["element"], {}).get("total_points", 0) * captain.get("multiplier", 2)
-            ledger.setdefault(str(eid), {})[str(gw)] = pts
+            element_id = captain["element"]
+            pts = live_stats.get(element_id, {}).get("total_points", 0) * captain.get("multiplier", 2)
+            ledger.setdefault(str(eid), {})[str(gw)] = {
+                "points": pts,
+                "player_name": bootstrap_elements.get(element_id, "Unknown"),
+                "is_tc": picks.get("active_chip") == "3xc",
+            }
         recorded.add(gw)
 
-    for eid, (multiplier, points) in current_live_captains.items():
-        ledger.setdefault(str(eid), {})[str(current_gw)] = points * multiplier
+    for eid, info in current_live_captains.items():
+        ledger.setdefault(str(eid), {})[str(current_gw)] = {
+            "points": info["points"] * info["multiplier"],
+            "player_name": info["player_name"],
+            "is_tc": info["chip"] == "3xc",
+        }
     if current_gw in finalized_gws:
         recorded.add(current_gw)
 
     write_json(path, {"ledger": ledger, "recorded_gws": sorted(recorded)})
 
     rank_by_eid = {row["entry_id"]: row.get("rank") for row in members}
-    leaderboard = [
-        {**meta[int(eid_str)], "total": sum(gws.values()), "gws": gws}
-        for eid_str, gws in ledger.items()
-        if int(eid_str) in meta
-    ]
+    leaderboard = []
+    for eid_str, gws in ledger.items():
+        if int(eid_str) not in meta:
+            continue
+        total = sum(g["points"] if isinstance(g, dict) else g for g in gws.values())
+        leaderboard.append({**meta[int(eid_str)], "total": total, "gws": gws})
     # Tie-breaker: current season Classic League ranking (lower rank wins).
     leaderboard.sort(key=lambda r: (-r["total"], rank_by_eid.get(r["entry_id"]) or float("inf")))
     return {"leaderboard": leaderboard, "through_gw": current_gw}
@@ -769,7 +793,12 @@ def build_manager_insights():
             })
             bucket = captain_counts.setdefault(element_id, {"player_name": player_name, "count": 0, "points": points})
             bucket["count"] += 1
-            current_live_captains[eid] = (captain.get("multiplier", 2), points)
+            current_live_captains[eid] = {
+                "multiplier": multiplier,
+                "points": points,
+                "player_name": player_name,
+                "chip": picks.get("active_chip"),
+            }
 
     captaincy_king = _update_captaincy_ledger(members, meta, finalized_gws, current_gw, current_live_captains)
 
