@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:00:48.420436+00:00",
+  "generated_at": "2026-12-20T14:05:22.877460+00:00",
   "form": {
     "gws": [
       11,
@@ -483,21 +483,6 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 4
-        },
-        {
-          "name": "3xc",
-          "gw": 7
-        }
-      ]
-    },
-    {
       "entry_id": 4122498,
       "team_name": "The Dawgsss",
       "manager": "Rosham Sharma",
@@ -517,6 +502,21 @@
         {
           "name": "3xc",
           "gw": 14
+        }
+      ]
+    },
+    {
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 4
+        },
+        {
+          "name": "3xc",
+          "gw": 7
         }
       ]
     },
@@ -1096,30 +1096,6 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
-      "starters": [
-        "Petrovi\u0107",
-        "Jacquet",
-        "De Cuyper",
-        "Muharemovi\u0107",
-        "Tavernier",
-        "Wirtz",
-        "B.Fernandes",
-        "Gro\u00df",
-        "Calvert-Lewin",
-        "Haaland",
-        "Evanilson"
-      ],
-      "bench": [
-        "Kinsky",
-        "Schade",
-        "Egan",
-        "Van Hecke"
-      ]
-    },
-    {
       "entry_id": 4122498,
       "team_name": "The Dawgsss",
       "manager": "Rosham Sharma",
@@ -1141,6 +1117,30 @@
         "Muharemovi\u0107",
         "Davis",
         "Slater"
+      ]
+    },
+    {
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
+      "starters": [
+        "Petrovi\u0107",
+        "Jacquet",
+        "De Cuyper",
+        "Muharemovi\u0107",
+        "Tavernier",
+        "Wirtz",
+        "B.Fernandes",
+        "Gro\u00df",
+        "Calvert-Lewin",
+        "Haaland",
+        "Evanilson"
+      ],
+      "bench": [
+        "Kinsky",
+        "Schade",
+        "Egan",
+        "Van Hecke"
       ]
     },
     {
@@ -1777,16 +1777,6 @@
         "contribution": 26
       },
       {
-        "entry_id": 228817,
-        "team_name": "4toothee1",
-        "manager": "shakti karki",
-        "element_id": 68,
-        "player_name": "Tavernier",
-        "points": 3,
-        "multiplier": 2,
-        "contribution": 6
-      },
-      {
         "entry_id": 4122498,
         "team_name": "The Dawgsss",
         "manager": "Rosham Sharma",
@@ -1795,6 +1785,16 @@
         "points": 13,
         "multiplier": 2,
         "contribution": 26
+      },
+      {
+        "entry_id": 228817,
+        "team_name": "4toothee1",
+        "manager": "shakti karki",
+        "element_id": 68,
+        "player_name": "Tavernier",
+        "points": 3,
+        "multiplier": 2,
+        "contribution": 6
       },
       {
         "entry_id": 1843084,
@@ -1972,9 +1972,9 @@
         "manager": "Rijan Bajagain",
         "element_id": 115,
         "player_name": "De Cuyper",
-        "points": 0,
+        "points": 1,
         "multiplier": 2,
-        "contribution": 0
+        "contribution": 2
       },
       {
         "entry_id": 558137,
@@ -2046,7 +2046,7 @@
       {
         "player_name": "De Cuyper",
         "count": 1,
-        "points": 0
+        "points": 1
       },
       {
         "player_name": "Enzo",
@@ -2829,7 +2829,7 @@
         "entry_id": 1966921,
         "team_name": "FalamBottleKagaj",
         "manager": "Rijan Bajagain",
-        "total": 129,
+        "total": 131,
         "gws": {
           "1": 4,
           "14": 4,
@@ -2846,7 +2846,7 @@
           "12": 2,
           "13": 4,
           "15": 6,
-          "16": 0
+          "16": 2
         }
       },
       {
