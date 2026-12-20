@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:30:33.888358+00:00",
+  "generated_at": "2026-12-20T16:35:25.324444+00:00",
   "form": {
     "gws": [
       11,
@@ -407,6 +407,25 @@
       ]
     },
     {
+      "entry_id": 1548786,
+      "team_name": "ThunderYeti",
+      "manager": "Samir Gyawali",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 6
+        }
+      ]
+    },
+    {
       "entry_id": 464574,
       "team_name": "The Carrick Masters",
       "manager": "Mohan S Madai",
@@ -422,25 +441,6 @@
         {
           "name": "freehit",
           "gw": 5
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
-        }
-      ]
-    },
-    {
-      "entry_id": 1548786,
-      "team_name": "ThunderYeti",
-      "manager": "Samir Gyawali",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
         },
         {
           "name": "wildcard",
@@ -1000,30 +1000,6 @@
       ]
     },
     {
-      "entry_id": 464574,
-      "team_name": "The Carrick Masters",
-      "manager": "Mohan S Madai",
-      "starters": [
-        "Verbruggen",
-        "Silva",
-        "Calafiori",
-        "De Cuyper",
-        "Wirtz",
-        "Gro\u00df",
-        "Rogers",
-        "Tavernier",
-        "Thiago",
-        "Haaland",
-        "Evanilson"
-      ],
-      "bench": [
-        "Palmer",
-        "Barnes",
-        "Thomas",
-        "Van Hecke"
-      ]
-    },
-    {
       "entry_id": 1548786,
       "team_name": "ThunderYeti",
       "manager": "Samir Gyawali",
@@ -1045,6 +1021,30 @@
         "Tavernier",
         "Jacquet",
         "Thomas"
+      ]
+    },
+    {
+      "entry_id": 464574,
+      "team_name": "The Carrick Masters",
+      "manager": "Mohan S Madai",
+      "starters": [
+        "Verbruggen",
+        "Silva",
+        "Calafiori",
+        "De Cuyper",
+        "Wirtz",
+        "Gro\u00df",
+        "Rogers",
+        "Tavernier",
+        "Thiago",
+        "Haaland",
+        "Evanilson"
+      ],
+      "bench": [
+        "Palmer",
+        "Barnes",
+        "Thomas",
+        "Van Hecke"
       ]
     },
     {
@@ -1737,9 +1737,9 @@
         "contribution": 26
       },
       {
-        "entry_id": 464574,
-        "team_name": "The Carrick Masters",
-        "manager": "Mohan S Madai",
+        "entry_id": 1548786,
+        "team_name": "ThunderYeti",
+        "manager": "Samir Gyawali",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 13,
@@ -1747,9 +1747,9 @@
         "contribution": 26
       },
       {
-        "entry_id": 1548786,
-        "team_name": "ThunderYeti",
-        "manager": "Samir Gyawali",
+        "entry_id": 464574,
+        "team_name": "The Carrick Masters",
+        "manager": "Mohan S Madai",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 13,
@@ -1892,9 +1892,9 @@
         "manager": "Akash Shrestha",
         "element_id": 426,
         "player_name": "B.Fernandes",
-        "points": 0,
+        "points": 1,
         "multiplier": 2,
-        "contribution": 0
+        "contribution": 2
       },
       {
         "entry_id": 2253554,
@@ -1902,9 +1902,9 @@
         "manager": "Subigya Shah",
         "element_id": 426,
         "player_name": "B.Fernandes",
-        "points": 0,
+        "points": 1,
         "multiplier": 2,
-        "contribution": 0
+        "contribution": 2
       },
       {
         "entry_id": 165293,
@@ -2036,7 +2036,7 @@
       {
         "player_name": "B.Fernandes",
         "count": 2,
-        "points": 0
+        "points": 1
       },
       {
         "player_name": "De Cuyper",
@@ -2586,6 +2586,30 @@
         }
       },
       {
+        "entry_id": 2253554,
+        "team_name": "Soraaa",
+        "manager": "Subigya Shah",
+        "total": 187,
+        "gws": {
+          "1": 4,
+          "14": 4,
+          "2": 26,
+          "3": 18,
+          "4": 27,
+          "5": 12,
+          "6": 12,
+          "7": 26,
+          "8": 16,
+          "9": 4,
+          "10": 4,
+          "11": 4,
+          "12": 2,
+          "13": 20,
+          "15": 6,
+          "16": 2
+        }
+      },
+      {
         "entry_id": 395170,
         "team_name": "Idaho Potatoes XI",
         "manager": "Rajesh Baduwal",
@@ -2610,6 +2634,30 @@
         }
       },
       {
+        "entry_id": 500535,
+        "team_name": "Jhol Momo",
+        "manager": "Akash Shrestha",
+        "total": 186,
+        "gws": {
+          "1": 4,
+          "14": 48,
+          "2": 22,
+          "3": 18,
+          "4": 4,
+          "5": 4,
+          "6": 2,
+          "7": 16,
+          "8": 4,
+          "9": 4,
+          "10": 20,
+          "11": 4,
+          "12": 8,
+          "13": 20,
+          "15": 6,
+          "16": 2
+        }
+      },
+      {
         "entry_id": 75325,
         "team_name": "CuledBarca",
         "manager": "Kaushal Raj Ghimire",
@@ -2631,54 +2679,6 @@
           "13": 16,
           "15": 6,
           "16": 26
-        }
-      },
-      {
-        "entry_id": 2253554,
-        "team_name": "Soraaa",
-        "manager": "Subigya Shah",
-        "total": 185,
-        "gws": {
-          "1": 4,
-          "14": 4,
-          "2": 26,
-          "3": 18,
-          "4": 27,
-          "5": 12,
-          "6": 12,
-          "7": 26,
-          "8": 16,
-          "9": 4,
-          "10": 4,
-          "11": 4,
-          "12": 2,
-          "13": 20,
-          "15": 6,
-          "16": 0
-        }
-      },
-      {
-        "entry_id": 500535,
-        "team_name": "Jhol Momo",
-        "manager": "Akash Shrestha",
-        "total": 184,
-        "gws": {
-          "1": 4,
-          "14": 48,
-          "2": 22,
-          "3": 18,
-          "4": 4,
-          "5": 4,
-          "6": 2,
-          "7": 16,
-          "8": 4,
-          "9": 4,
-          "10": 20,
-          "11": 4,
-          "12": 8,
-          "13": 20,
-          "15": 6,
-          "16": 0
         }
       },
       {
