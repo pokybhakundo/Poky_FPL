@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:10:27.350357+00:00",
+  "generated_at": "2026-12-20T18:15:25.320940+00:00",
   "form": {
     "gws": [
       11,
@@ -643,17 +643,6 @@
       ]
     },
     {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 9
-        }
-      ]
-    },
-    {
       "entry_id": 2253554,
       "team_name": "Soraaa",
       "manager": "Subigya Shah",
@@ -665,6 +654,17 @@
         {
           "name": "3xc",
           "gw": 4
+        }
+      ]
+    },
+    {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 9
         }
       ]
     },
@@ -1288,30 +1288,6 @@
       ]
     },
     {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "starters": [
-        "Raya",
-        "De Cuyper",
-        "Vuskovic",
-        "Hill",
-        "Rogers",
-        "Gro\u00df",
-        "Tavernier",
-        "Barnes",
-        "Gibbs-White",
-        "Haaland",
-        "Thiago"
-      ],
-      "bench": [
-        "Kinsky",
-        "Van Hecke",
-        "Barry",
-        "Diop"
-      ]
-    },
-    {
       "entry_id": 2253554,
       "team_name": "Soraaa",
       "manager": "Subigya Shah",
@@ -1333,6 +1309,30 @@
         "Belloumi",
         "Justin",
         "Ajayi"
+      ]
+    },
+    {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "starters": [
+        "Raya",
+        "De Cuyper",
+        "Vuskovic",
+        "Hill",
+        "Rogers",
+        "Gro\u00df",
+        "Tavernier",
+        "Barnes",
+        "Gibbs-White",
+        "Haaland",
+        "Thiago"
+      ],
+      "bench": [
+        "Kinsky",
+        "Van Hecke",
+        "Barry",
+        "Diop"
       ]
     },
     {
@@ -1857,16 +1857,6 @@
         "contribution": 4
       },
       {
-        "entry_id": 1913463,
-        "team_name": "nkzzz_21",
-        "manager": "Nischal Koirala",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 13,
-        "multiplier": 2,
-        "contribution": 26
-      },
-      {
         "entry_id": 2253554,
         "team_name": "Soraaa",
         "manager": "Subigya Shah",
@@ -1875,6 +1865,16 @@
         "points": 15,
         "multiplier": 2,
         "contribution": 30
+      },
+      {
+        "entry_id": 1913463,
+        "team_name": "nkzzz_21",
+        "manager": "Nischal Koirala",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 13,
+        "multiplier": 2,
+        "contribution": 26
       },
       {
         "entry_id": 3769764,
