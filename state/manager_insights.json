@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:15:29.535539+00:00",
+  "generated_at": "2026-12-20T17:20:23.676099+00:00",
   "form": {
     "gws": [
       11,
@@ -343,6 +343,25 @@
       ]
     },
     {
+      "entry_id": 1575639,
+      "team_name": "SpecialOne",
+      "manager": "Ganesh Sapkota",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 6
+        }
+      ]
+    },
+    {
       "entry_id": 75325,
       "team_name": "CuledBarca",
       "manager": "Kaushal Raj Ghimire",
@@ -369,25 +388,6 @@
         {
           "name": "freehit",
           "gw": 14
-        }
-      ]
-    },
-    {
-      "entry_id": 1575639,
-      "team_name": "SpecialOne",
-      "manager": "Ganesh Sapkota",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
         }
       ]
     },
@@ -464,6 +464,21 @@
       ]
     },
     {
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 4
+        },
+        {
+          "name": "3xc",
+          "gw": 7
+        }
+      ]
+    },
+    {
       "entry_id": 4122498,
       "team_name": "The Dawgsss",
       "manager": "Rosham Sharma",
@@ -506,21 +521,6 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 4
-        },
-        {
-          "name": "3xc",
-          "gw": 7
-        }
-      ]
-    },
-    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -540,6 +540,25 @@
         {
           "name": "freehit",
           "gw": 9
+        }
+      ]
+    },
+    {
+      "entry_id": 254926,
+      "team_name": "Vrum Vrummmmmm",
+      "manager": "Mahesh Acharya",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 14
         }
       ]
     },
@@ -609,25 +628,6 @@
       ]
     },
     {
-      "entry_id": 254926,
-      "team_name": "Vrum Vrummmmmm",
-      "manager": "Mahesh Acharya",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 14
-        }
-      ]
-    },
-    {
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
@@ -665,25 +665,6 @@
       ]
     },
     {
-      "entry_id": 395170,
-      "team_name": "Idaho Potatoes XI",
-      "manager": "Rajesh Baduwal",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 13
-        }
-      ]
-    },
-    {
       "entry_id": 500535,
       "team_name": "Jhol Momo",
       "manager": "Akash Shrestha",
@@ -710,6 +691,25 @@
         {
           "name": "3xc",
           "gw": 4
+        }
+      ]
+    },
+    {
+      "entry_id": 395170,
+      "team_name": "Idaho Potatoes XI",
+      "manager": "Rajesh Baduwal",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 13
         }
       ]
     },
@@ -904,6 +904,30 @@
       ]
     },
     {
+      "entry_id": 1575639,
+      "team_name": "SpecialOne",
+      "manager": "Ganesh Sapkota",
+      "starters": [
+        "Raya",
+        "Silva",
+        "Muharemovi\u0107",
+        "De Cuyper",
+        "B.Fernandes",
+        "Gro\u00df",
+        "Rogers",
+        "Tavernier",
+        "Haaland",
+        "Calvert-Lewin",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Dubravka",
+        "Manzambi",
+        "Thomas",
+        "Egan"
+      ]
+    },
+    {
       "entry_id": 75325,
       "team_name": "CuledBarca",
       "manager": "Kaushal Raj Ghimire",
@@ -949,30 +973,6 @@
         "Ajer",
         "Manzambi",
         "van Ewijk"
-      ]
-    },
-    {
-      "entry_id": 1575639,
-      "team_name": "SpecialOne",
-      "manager": "Ganesh Sapkota",
-      "starters": [
-        "Raya",
-        "Silva",
-        "Muharemovi\u0107",
-        "De Cuyper",
-        "B.Fernandes",
-        "Gro\u00df",
-        "Rogers",
-        "Tavernier",
-        "Haaland",
-        "Calvert-Lewin",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Dubravka",
-        "Manzambi",
-        "Thomas",
-        "Egan"
       ]
     },
     {
@@ -1072,6 +1072,30 @@
       ]
     },
     {
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
+      "starters": [
+        "Petrovi\u0107",
+        "Jacquet",
+        "De Cuyper",
+        "Muharemovi\u0107",
+        "Tavernier",
+        "Wirtz",
+        "B.Fernandes",
+        "Gro\u00df",
+        "Calvert-Lewin",
+        "Haaland",
+        "Evanilson"
+      ],
+      "bench": [
+        "Kinsky",
+        "Schade",
+        "Egan",
+        "Van Hecke"
+      ]
+    },
+    {
       "entry_id": 4122498,
       "team_name": "The Dawgsss",
       "manager": "Rosham Sharma",
@@ -1120,30 +1144,6 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
-      "starters": [
-        "Petrovi\u0107",
-        "Jacquet",
-        "De Cuyper",
-        "Muharemovi\u0107",
-        "Tavernier",
-        "Wirtz",
-        "B.Fernandes",
-        "Gro\u00df",
-        "Calvert-Lewin",
-        "Haaland",
-        "Evanilson"
-      ],
-      "bench": [
-        "Kinsky",
-        "Schade",
-        "Egan",
-        "Van Hecke"
-      ]
-    },
-    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -1165,6 +1165,30 @@
         "Calafiori",
         "Manzambi",
         "Konsa"
+      ]
+    },
+    {
+      "entry_id": 254926,
+      "team_name": "Vrum Vrummmmmm",
+      "manager": "Mahesh Acharya",
+      "starters": [
+        "Verbruggen",
+        "Vuskovic",
+        "Hill",
+        "Muharemovi\u0107",
+        "B.Fernandes",
+        "Rogers",
+        "Gro\u00df",
+        "Wirtz",
+        "Tavernier",
+        "Calvert-Lewin",
+        "Haaland"
+      ],
+      "bench": [
+        "Forster",
+        "Calafiori",
+        "Barry",
+        "Davis"
       ]
     },
     {
@@ -1240,30 +1264,6 @@
       ]
     },
     {
-      "entry_id": 254926,
-      "team_name": "Vrum Vrummmmmm",
-      "manager": "Mahesh Acharya",
-      "starters": [
-        "Verbruggen",
-        "Vuskovic",
-        "Hill",
-        "Muharemovi\u0107",
-        "B.Fernandes",
-        "Rogers",
-        "Gro\u00df",
-        "Wirtz",
-        "Tavernier",
-        "Calvert-Lewin",
-        "Haaland"
-      ],
-      "bench": [
-        "Forster",
-        "Calafiori",
-        "Barry",
-        "Davis"
-      ]
-    },
-    {
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
@@ -1336,30 +1336,6 @@
       ]
     },
     {
-      "entry_id": 395170,
-      "team_name": "Idaho Potatoes XI",
-      "manager": "Rajesh Baduwal",
-      "starters": [
-        "Verbruggen",
-        "Muharemovi\u0107",
-        "Konsa",
-        "De Cuyper",
-        "Tavernier",
-        "Rogers",
-        "Cunha",
-        "Gro\u00df",
-        "Evanilson",
-        "Haaland",
-        "Calvert-Lewin"
-      ],
-      "bench": [
-        "Tzolakis",
-        "Manzambi",
-        "Hall",
-        "Van Hecke"
-      ]
-    },
-    {
       "entry_id": 500535,
       "team_name": "Jhol Momo",
       "manager": "Akash Shrestha",
@@ -1405,6 +1381,30 @@
         "Belloumi",
         "Justin",
         "Ajayi"
+      ]
+    },
+    {
+      "entry_id": 395170,
+      "team_name": "Idaho Potatoes XI",
+      "manager": "Rajesh Baduwal",
+      "starters": [
+        "Verbruggen",
+        "Muharemovi\u0107",
+        "Konsa",
+        "De Cuyper",
+        "Tavernier",
+        "Rogers",
+        "Cunha",
+        "Gro\u00df",
+        "Evanilson",
+        "Haaland",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Tzolakis",
+        "Manzambi",
+        "Hall",
+        "Van Hecke"
       ]
     },
     {
@@ -1697,6 +1697,16 @@
         "contribution": 26
       },
       {
+        "entry_id": 1575639,
+        "team_name": "SpecialOne",
+        "manager": "Ganesh Sapkota",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 13,
+        "multiplier": 2,
+        "contribution": 26
+      },
+      {
         "entry_id": 75325,
         "team_name": "CuledBarca",
         "manager": "Kaushal Raj Ghimire",
@@ -1710,16 +1720,6 @@
         "entry_id": 2310055,
         "team_name": "NetSix&Chill FC",
         "manager": "Sabin Shrestha",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 13,
-        "multiplier": 2,
-        "contribution": 26
-      },
-      {
-        "entry_id": 1575639,
-        "team_name": "SpecialOne",
-        "manager": "Ganesh Sapkota",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 13,
@@ -1767,6 +1767,16 @@
         "contribution": 39
       },
       {
+        "entry_id": 228817,
+        "team_name": "4toothee1",
+        "manager": "shakti karki",
+        "element_id": 68,
+        "player_name": "Tavernier",
+        "points": 3,
+        "multiplier": 2,
+        "contribution": 6
+      },
+      {
         "entry_id": 4122498,
         "team_name": "The Dawgsss",
         "manager": "Rosham Sharma",
@@ -1787,16 +1797,6 @@
         "contribution": 26
       },
       {
-        "entry_id": 228817,
-        "team_name": "4toothee1",
-        "manager": "shakti karki",
-        "element_id": 68,
-        "player_name": "Tavernier",
-        "points": 3,
-        "multiplier": 2,
-        "contribution": 6
-      },
-      {
         "entry_id": 1843084,
         "team_name": "Gura's Invincibles",
         "manager": "Prashant Guragai",
@@ -1805,6 +1805,16 @@
         "points": 13,
         "multiplier": 2,
         "contribution": 26
+      },
+      {
+        "entry_id": 254926,
+        "team_name": "Vrum Vrummmmmm",
+        "manager": "Mahesh Acharya",
+        "element_id": 68,
+        "player_name": "Tavernier",
+        "points": 3,
+        "multiplier": 2,
+        "contribution": 6
       },
       {
         "entry_id": 969893,
@@ -1837,16 +1847,6 @@
         "contribution": 4
       },
       {
-        "entry_id": 254926,
-        "team_name": "Vrum Vrummmmmm",
-        "manager": "Mahesh Acharya",
-        "element_id": 68,
-        "player_name": "Tavernier",
-        "points": 3,
-        "multiplier": 2,
-        "contribution": 6
-      },
-      {
         "entry_id": 1913463,
         "team_name": "nkzzz_21",
         "manager": "Nischal Koirala",
@@ -1877,6 +1877,26 @@
         "contribution": 39
       },
       {
+        "entry_id": 500535,
+        "team_name": "Jhol Momo",
+        "manager": "Akash Shrestha",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 7,
+        "multiplier": 2,
+        "contribution": 14
+      },
+      {
+        "entry_id": 2253554,
+        "team_name": "Soraaa",
+        "manager": "Subigya Shah",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 7,
+        "multiplier": 2,
+        "contribution": 14
+      },
+      {
         "entry_id": 395170,
         "team_name": "Idaho Potatoes XI",
         "manager": "Rajesh Baduwal",
@@ -1885,26 +1905,6 @@
         "points": 3,
         "multiplier": 2,
         "contribution": 6
-      },
-      {
-        "entry_id": 500535,
-        "team_name": "Jhol Momo",
-        "manager": "Akash Shrestha",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 1,
-        "multiplier": 2,
-        "contribution": 2
-      },
-      {
-        "entry_id": 2253554,
-        "team_name": "Soraaa",
-        "manager": "Subigya Shah",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 1,
-        "multiplier": 2,
-        "contribution": 2
       },
       {
         "entry_id": 165293,
@@ -2036,7 +2036,7 @@
       {
         "player_name": "B.Fernandes",
         "count": 2,
-        "points": 1
+        "points": 7
       },
       {
         "player_name": "De Cuyper",
@@ -2562,6 +2562,54 @@
         }
       },
       {
+        "entry_id": 2253554,
+        "team_name": "Soraaa",
+        "manager": "Subigya Shah",
+        "total": 199,
+        "gws": {
+          "1": 4,
+          "14": 4,
+          "2": 26,
+          "3": 18,
+          "4": 27,
+          "5": 12,
+          "6": 12,
+          "7": 26,
+          "8": 16,
+          "9": 4,
+          "10": 4,
+          "11": 4,
+          "12": 2,
+          "13": 20,
+          "15": 6,
+          "16": 14
+        }
+      },
+      {
+        "entry_id": 500535,
+        "team_name": "Jhol Momo",
+        "manager": "Akash Shrestha",
+        "total": 198,
+        "gws": {
+          "1": 4,
+          "14": 48,
+          "2": 22,
+          "3": 18,
+          "4": 4,
+          "5": 4,
+          "6": 2,
+          "7": 16,
+          "8": 4,
+          "9": 4,
+          "10": 20,
+          "11": 4,
+          "12": 8,
+          "13": 20,
+          "15": 6,
+          "16": 14
+        }
+      },
+      {
         "entry_id": 1664566,
         "team_name": "BIR FC",
         "manager": "Karna Karki",
@@ -2586,30 +2634,6 @@
         }
       },
       {
-        "entry_id": 2253554,
-        "team_name": "Soraaa",
-        "manager": "Subigya Shah",
-        "total": 187,
-        "gws": {
-          "1": 4,
-          "14": 4,
-          "2": 26,
-          "3": 18,
-          "4": 27,
-          "5": 12,
-          "6": 12,
-          "7": 26,
-          "8": 16,
-          "9": 4,
-          "10": 4,
-          "11": 4,
-          "12": 2,
-          "13": 20,
-          "15": 6,
-          "16": 2
-        }
-      },
-      {
         "entry_id": 395170,
         "team_name": "Idaho Potatoes XI",
         "manager": "Rajesh Baduwal",
@@ -2631,30 +2655,6 @@
           "13": 4,
           "15": 0,
           "16": 6
-        }
-      },
-      {
-        "entry_id": 500535,
-        "team_name": "Jhol Momo",
-        "manager": "Akash Shrestha",
-        "total": 186,
-        "gws": {
-          "1": 4,
-          "14": 48,
-          "2": 22,
-          "3": 18,
-          "4": 4,
-          "5": 4,
-          "6": 2,
-          "7": 16,
-          "8": 4,
-          "9": 4,
-          "10": 20,
-          "11": 4,
-          "12": 8,
-          "13": 20,
-          "15": 6,
-          "16": 2
         }
       },
       {
