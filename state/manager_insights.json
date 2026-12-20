@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:50:23.460269+00:00",
+  "generated_at": "2026-12-20T16:55:39.343039+00:00",
   "form": {
     "gws": [
       11,
@@ -628,17 +628,6 @@
       ]
     },
     {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 9
-        }
-      ]
-    },
-    {
       "entry_id": 3769764,
       "team_name": "XabiBaby",
       "manager": "Rikesh Puri",
@@ -650,6 +639,17 @@
         {
           "name": "3xc",
           "gw": 16
+        }
+      ]
+    },
+    {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 9
         }
       ]
     },
@@ -1264,30 +1264,6 @@
       ]
     },
     {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "starters": [
-        "Raya",
-        "De Cuyper",
-        "Vuskovic",
-        "Hill",
-        "Rogers",
-        "Gro\u00df",
-        "Tavernier",
-        "Barnes",
-        "Gibbs-White",
-        "Haaland",
-        "Thiago"
-      ],
-      "bench": [
-        "Kinsky",
-        "Van Hecke",
-        "Barry",
-        "Diop"
-      ]
-    },
-    {
       "entry_id": 3769764,
       "team_name": "XabiBaby",
       "manager": "Rikesh Puri",
@@ -1309,6 +1285,30 @@
         "Hall",
         "Rudoni",
         "Thomas"
+      ]
+    },
+    {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "starters": [
+        "Raya",
+        "De Cuyper",
+        "Vuskovic",
+        "Hill",
+        "Rogers",
+        "Gro\u00df",
+        "Tavernier",
+        "Barnes",
+        "Gibbs-White",
+        "Haaland",
+        "Thiago"
+      ],
+      "bench": [
+        "Kinsky",
+        "Van Hecke",
+        "Barry",
+        "Diop"
       ]
     },
     {
@@ -1847,16 +1847,6 @@
         "contribution": 6
       },
       {
-        "entry_id": 1913463,
-        "team_name": "nkzzz_21",
-        "manager": "Nischal Koirala",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 13,
-        "multiplier": 2,
-        "contribution": 26
-      },
-      {
         "entry_id": 3769764,
         "team_name": "XabiBaby",
         "manager": "Rikesh Puri",
@@ -1865,6 +1855,16 @@
         "points": 13,
         "multiplier": 3,
         "contribution": 39
+      },
+      {
+        "entry_id": 1913463,
+        "team_name": "nkzzz_21",
+        "manager": "Nischal Koirala",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 13,
+        "multiplier": 2,
+        "contribution": 26
       },
       {
         "entry_id": 4048482,
