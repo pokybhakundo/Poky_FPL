@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:40:27.975399+00:00",
+  "generated_at": "2026-12-20T15:45:27.021171+00:00",
   "form": {
     "gws": [
       11,
@@ -343,21 +343,6 @@
       ]
     },
     {
-      "entry_id": 75325,
-      "team_name": "CuledBarca",
-      "manager": "Kaushal Raj Ghimire",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 4
-        }
-      ]
-    },
-    {
       "entry_id": 2310055,
       "team_name": "NetSix&Chill FC",
       "manager": "Sabin Shrestha",
@@ -369,6 +354,21 @@
         {
           "name": "freehit",
           "gw": 14
+        }
+      ]
+    },
+    {
+      "entry_id": 75325,
+      "team_name": "CuledBarca",
+      "manager": "Kaushal Raj Ghimire",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 4
         }
       ]
     },
@@ -567,25 +567,6 @@
       ]
     },
     {
-      "entry_id": 254926,
-      "team_name": "Vrum Vrummmmmm",
-      "manager": "Mahesh Acharya",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 14
-        }
-      ]
-    },
-    {
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
@@ -624,6 +605,25 @@
         {
           "name": "freehit",
           "gw": 5
+        }
+      ]
+    },
+    {
+      "entry_id": 254926,
+      "team_name": "Vrum Vrummmmmm",
+      "manager": "Mahesh Acharya",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 14
         }
       ]
     },
@@ -737,16 +737,24 @@
       ]
     },
     {
-      "entry_id": 2546180,
-      "team_name": "Pharaoh's Team",
-      "manager": "Don theGod",
+      "entry_id": 1966921,
+      "team_name": "FalamBottleKagaj",
+      "manager": "Rijan Bajagain",
       "chips": [
         {
-          "name": "3xc",
-          "gw": 3
+          "name": "bboost",
+          "gw": 1
         },
         {
           "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 5
+        },
+        {
+          "name": "3xc",
           "gw": 7
         }
       ]
@@ -771,24 +779,16 @@
       ]
     },
     {
-      "entry_id": 1966921,
-      "team_name": "FalamBottleKagaj",
-      "manager": "Rijan Bajagain",
+      "entry_id": 2546180,
+      "team_name": "Pharaoh's Team",
+      "manager": "Don theGod",
       "chips": [
         {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
+          "name": "3xc",
           "gw": 3
         },
         {
-          "name": "freehit",
-          "gw": 5
-        },
-        {
-          "name": "3xc",
+          "name": "wildcard",
           "gw": 7
         }
       ]
@@ -824,6 +824,17 @@
       ]
     },
     {
+      "entry_id": 3479050,
+      "team_name": "chelsea FC",
+      "manager": "Prasis Timilsena",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 3
+        }
+      ]
+    },
+    {
       "entry_id": 1955412,
       "team_name": "MAGA",
       "manager": "MESSI GOAT",
@@ -839,17 +850,6 @@
         {
           "name": "freehit",
           "gw": 14
-        }
-      ]
-    },
-    {
-      "entry_id": 3479050,
-      "team_name": "chelsea FC",
-      "manager": "Prasis Timilsena",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
         }
       ]
     }
@@ -904,30 +904,6 @@
       ]
     },
     {
-      "entry_id": 75325,
-      "team_name": "CuledBarca",
-      "manager": "Kaushal Raj Ghimire",
-      "starters": [
-        "Verbruggen",
-        "De Cuyper",
-        "Hill",
-        "Muharemovi\u0107",
-        "Wirtz",
-        "Gibbs-White",
-        "Barnes",
-        "Tavernier",
-        "\u00d8degaard",
-        "Calvert-Lewin",
-        "Haaland"
-      ],
-      "bench": [
-        "Kinsky",
-        "N.Jackson",
-        "Van Hecke",
-        "Virgil"
-      ]
-    },
-    {
       "entry_id": 2310055,
       "team_name": "NetSix&Chill FC",
       "manager": "Sabin Shrestha",
@@ -949,6 +925,30 @@
         "Ajer",
         "Manzambi",
         "van Ewijk"
+      ]
+    },
+    {
+      "entry_id": 75325,
+      "team_name": "CuledBarca",
+      "manager": "Kaushal Raj Ghimire",
+      "starters": [
+        "Verbruggen",
+        "De Cuyper",
+        "Hill",
+        "Muharemovi\u0107",
+        "Wirtz",
+        "Gibbs-White",
+        "Barnes",
+        "Tavernier",
+        "\u00d8degaard",
+        "Calvert-Lewin",
+        "Haaland"
+      ],
+      "bench": [
+        "Kinsky",
+        "N.Jackson",
+        "Van Hecke",
+        "Virgil"
       ]
     },
     {
@@ -1192,30 +1192,6 @@
       ]
     },
     {
-      "entry_id": 254926,
-      "team_name": "Vrum Vrummmmmm",
-      "manager": "Mahesh Acharya",
-      "starters": [
-        "Verbruggen",
-        "Vuskovic",
-        "Hill",
-        "Muharemovi\u0107",
-        "B.Fernandes",
-        "Rogers",
-        "Gro\u00df",
-        "Wirtz",
-        "Tavernier",
-        "Calvert-Lewin",
-        "Haaland"
-      ],
-      "bench": [
-        "Forster",
-        "Calafiori",
-        "Barry",
-        "Davis"
-      ]
-    },
-    {
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
@@ -1261,6 +1237,30 @@
         "O.Dango",
         "Mykolenko",
         "Mitchell"
+      ]
+    },
+    {
+      "entry_id": 254926,
+      "team_name": "Vrum Vrummmmmm",
+      "manager": "Mahesh Acharya",
+      "starters": [
+        "Verbruggen",
+        "Vuskovic",
+        "Hill",
+        "Muharemovi\u0107",
+        "B.Fernandes",
+        "Rogers",
+        "Gro\u00df",
+        "Wirtz",
+        "Tavernier",
+        "Calvert-Lewin",
+        "Haaland"
+      ],
+      "bench": [
+        "Forster",
+        "Calafiori",
+        "Barry",
+        "Davis"
       ]
     },
     {
@@ -1432,27 +1432,27 @@
       ]
     },
     {
-      "entry_id": 2546180,
-      "team_name": "Pharaoh's Team",
-      "manager": "Don theGod",
+      "entry_id": 1966921,
+      "team_name": "FalamBottleKagaj",
+      "manager": "Rijan Bajagain",
       "starters": [
-        "Petrovi\u0107",
+        "Trafford",
+        "Silva",
         "Vuskovic",
-        "Calafiori",
-        "Gu\u00e9hi",
+        "De Cuyper",
+        "Muharemovi\u0107",
         "Tavernier",
+        "Rogers",
         "Gro\u00df",
-        "\u00d8degaard",
-        "Wirtz",
-        "N.Jackson",
+        "Szoboszlai",
         "Haaland",
-        "Isak"
+        "Thiago"
       ],
       "bench": [
-        "Kinsky",
-        "McGinn",
-        "Davis",
-        "Egan"
+        "Dubravka",
+        "Barnes",
+        "Barry",
+        "Konsa"
       ]
     },
     {
@@ -1480,27 +1480,27 @@
       ]
     },
     {
-      "entry_id": 1966921,
-      "team_name": "FalamBottleKagaj",
-      "manager": "Rijan Bajagain",
+      "entry_id": 2546180,
+      "team_name": "Pharaoh's Team",
+      "manager": "Don theGod",
       "starters": [
-        "Trafford",
-        "Silva",
+        "Petrovi\u0107",
         "Vuskovic",
-        "De Cuyper",
-        "Muharemovi\u0107",
+        "Calafiori",
+        "Gu\u00e9hi",
         "Tavernier",
-        "Rogers",
         "Gro\u00df",
-        "Szoboszlai",
+        "\u00d8degaard",
+        "Wirtz",
+        "N.Jackson",
         "Haaland",
-        "Thiago"
+        "Isak"
       ],
       "bench": [
-        "Dubravka",
-        "Barnes",
-        "Barry",
-        "Konsa"
+        "Kinsky",
+        "McGinn",
+        "Davis",
+        "Egan"
       ]
     },
     {
@@ -1600,30 +1600,6 @@
       ]
     },
     {
-      "entry_id": 1955412,
-      "team_name": "MAGA",
-      "manager": "MESSI GOAT",
-      "starters": [
-        "Suzuki",
-        "Calafiori",
-        "Konsa",
-        "Silva",
-        "Gibbs-White",
-        "Manzambi",
-        "Gro\u00df",
-        "Tavernier",
-        "Enzo",
-        "Isak",
-        "Evanilson"
-      ],
-      "bench": [
-        "Kinsky",
-        "N.Jackson",
-        "Lewis",
-        "Van Hecke"
-      ]
-    },
-    {
       "entry_id": 3479050,
       "team_name": "chelsea FC",
       "manager": "Prasis Timilsena",
@@ -1645,6 +1621,30 @@
         "Ajayi",
         "van Ewijk",
         "Jo\u00e3o Pedro"
+      ]
+    },
+    {
+      "entry_id": 1955412,
+      "team_name": "MAGA",
+      "manager": "MESSI GOAT",
+      "starters": [
+        "Suzuki",
+        "Calafiori",
+        "Konsa",
+        "Silva",
+        "Gibbs-White",
+        "Manzambi",
+        "Gro\u00df",
+        "Tavernier",
+        "Enzo",
+        "Isak",
+        "Evanilson"
+      ],
+      "bench": [
+        "Kinsky",
+        "N.Jackson",
+        "Lewis",
+        "Van Hecke"
       ]
     },
     {
@@ -1697,9 +1697,9 @@
         "contribution": 26
       },
       {
-        "entry_id": 75325,
-        "team_name": "CuledBarca",
-        "manager": "Kaushal Raj Ghimire",
+        "entry_id": 2310055,
+        "team_name": "NetSix&Chill FC",
+        "manager": "Sabin Shrestha",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 13,
@@ -1707,9 +1707,9 @@
         "contribution": 26
       },
       {
-        "entry_id": 2310055,
-        "team_name": "NetSix&Chill FC",
-        "manager": "Sabin Shrestha",
+        "entry_id": 75325,
+        "team_name": "CuledBarca",
+        "manager": "Kaushal Raj Ghimire",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 13,
@@ -1817,16 +1817,6 @@
         "contribution": 39
       },
       {
-        "entry_id": 254926,
-        "team_name": "Vrum Vrummmmmm",
-        "manager": "Mahesh Acharya",
-        "element_id": 68,
-        "player_name": "Tavernier",
-        "points": 3,
-        "multiplier": 2,
-        "contribution": 6
-      },
-      {
         "entry_id": 1664566,
         "team_name": "BIR FC",
         "manager": "Karna Karki",
@@ -1845,6 +1835,16 @@
         "points": 13,
         "multiplier": 2,
         "contribution": 26
+      },
+      {
+        "entry_id": 254926,
+        "team_name": "Vrum Vrummmmmm",
+        "manager": "Mahesh Acharya",
+        "element_id": 68,
+        "player_name": "Tavernier",
+        "points": 3,
+        "multiplier": 2,
+        "contribution": 6
       },
       {
         "entry_id": 1913463,
@@ -1917,14 +1917,14 @@
         "contribution": 39
       },
       {
-        "entry_id": 2546180,
-        "team_name": "Pharaoh's Team",
-        "manager": "Don theGod",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 13,
+        "entry_id": 1966921,
+        "team_name": "FalamBottleKagaj",
+        "manager": "Rijan Bajagain",
+        "element_id": 115,
+        "player_name": "De Cuyper",
+        "points": 14,
         "multiplier": 2,
-        "contribution": 26
+        "contribution": 28
       },
       {
         "entry_id": 2659214,
@@ -1937,14 +1937,14 @@
         "contribution": 26
       },
       {
-        "entry_id": 1966921,
-        "team_name": "FalamBottleKagaj",
-        "manager": "Rijan Bajagain",
-        "element_id": 115,
-        "player_name": "De Cuyper",
-        "points": 9,
+        "entry_id": 2546180,
+        "team_name": "Pharaoh's Team",
+        "manager": "Don theGod",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 13,
         "multiplier": 2,
-        "contribution": 18
+        "contribution": 26
       },
       {
         "entry_id": 2798038,
@@ -1987,16 +1987,6 @@
         "contribution": 26
       },
       {
-        "entry_id": 1955412,
-        "team_name": "MAGA",
-        "manager": "MESSI GOAT",
-        "element_id": 155,
-        "player_name": "Enzo",
-        "points": 6,
-        "multiplier": 2,
-        "contribution": 12
-      },
-      {
         "entry_id": 3479050,
         "team_name": "chelsea FC",
         "manager": "Prasis Timilsena",
@@ -2005,6 +1995,16 @@
         "points": 13,
         "multiplier": 2,
         "contribution": 26
+      },
+      {
+        "entry_id": 1955412,
+        "team_name": "MAGA",
+        "manager": "MESSI GOAT",
+        "element_id": 155,
+        "player_name": "Enzo",
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 2435657,
@@ -2041,7 +2041,7 @@
       {
         "player_name": "De Cuyper",
         "count": 1,
-        "points": 9
+        "points": 14
       },
       {
         "player_name": "Rogers",
@@ -2829,7 +2829,7 @@
         "entry_id": 1966921,
         "team_name": "FalamBottleKagaj",
         "manager": "Rijan Bajagain",
-        "total": 147,
+        "total": 157,
         "gws": {
           "1": 4,
           "14": 4,
@@ -2846,7 +2846,7 @@
           "12": 2,
           "13": 4,
           "15": 6,
-          "16": 18
+          "16": 28
         }
       },
       {
