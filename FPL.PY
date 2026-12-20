@@ -668,7 +668,8 @@ def _update_captaincy_ledger(members, meta, finalized_gws, current_gw, current_l
 
     legacy_gws = {
         int(gw_str)
-        for eid_gws in ledger.values()
+        for eid_str, eid_gws in ledger.items()
+        if int(eid_str) in meta
         for gw_str, v in eid_gws.items()
         if not isinstance(v, dict)
     }
