@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:35:26.236998+00:00",
+  "generated_at": "2026-12-20T14:40:26.833509+00:00",
   "form": {
     "gws": [
       11,
@@ -605,28 +605,6 @@
       ]
     },
     {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 9
-        }
-      ]
-    },
-    {
-      "entry_id": 4048482,
-      "team_name": "Bhaire FC",
-      "manager": "Saujan Acharya",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 16
-        }
-      ]
-    },
-    {
       "entry_id": 1845615,
       "team_name": "Kylian Dictator",
       "manager": "Rakesh Itani",
@@ -646,6 +624,28 @@
         {
           "name": "freehit",
           "gw": 5
+        }
+      ]
+    },
+    {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 9
+        }
+      ]
+    },
+    {
+      "entry_id": 4048482,
+      "team_name": "Bhaire FC",
+      "manager": "Saujan Acharya",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 16
         }
       ]
     },
@@ -1240,6 +1240,30 @@
       ]
     },
     {
+      "entry_id": 1845615,
+      "team_name": "Kylian Dictator",
+      "manager": "Rakesh Itani",
+      "starters": [
+        "Horn\u00ed\u010dek",
+        "De Cuyper",
+        "Gvardiol",
+        "Muharemovi\u0107",
+        "Gro\u00df",
+        "Gomez",
+        "Gibbs-White",
+        "Tavernier",
+        "Haaland",
+        "Evanilson",
+        "Thiago"
+      ],
+      "bench": [
+        "Raya",
+        "O.Dango",
+        "Mykolenko",
+        "Mitchell"
+      ]
+    },
+    {
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
@@ -1285,30 +1309,6 @@
         "Calafiori",
         "Belloumi",
         "Van Hecke"
-      ]
-    },
-    {
-      "entry_id": 1845615,
-      "team_name": "Kylian Dictator",
-      "manager": "Rakesh Itani",
-      "starters": [
-        "Horn\u00ed\u010dek",
-        "De Cuyper",
-        "Gvardiol",
-        "Muharemovi\u0107",
-        "Gro\u00df",
-        "Gomez",
-        "Gibbs-White",
-        "Tavernier",
-        "Haaland",
-        "Evanilson",
-        "Thiago"
-      ],
-      "bench": [
-        "Raya",
-        "O.Dango",
-        "Mykolenko",
-        "Mitchell"
       ]
     },
     {
@@ -1837,6 +1837,16 @@
         "contribution": 4
       },
       {
+        "entry_id": 1845615,
+        "team_name": "Kylian Dictator",
+        "manager": "Rakesh Itani",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 13,
+        "multiplier": 2,
+        "contribution": 26
+      },
+      {
         "entry_id": 1913463,
         "team_name": "nkzzz_21",
         "manager": "Nischal Koirala",
@@ -1855,16 +1865,6 @@
         "points": 13,
         "multiplier": 3,
         "contribution": 39
-      },
-      {
-        "entry_id": 1845615,
-        "team_name": "Kylian Dictator",
-        "manager": "Rakesh Itani",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 13,
-        "multiplier": 2,
-        "contribution": 26
       },
       {
         "entry_id": 3769764,
