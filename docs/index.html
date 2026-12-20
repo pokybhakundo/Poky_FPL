@@ -2882,7 +2882,7 @@ document.addEventListener('click', (e) => {
   if (captaincyRowEl) {
     const entryId = captaincyRowEl.dataset.entryId;
     const name = captaincyRowEl.textContent.trim();
-    openChartDialog(`Captain's Crown — ${name}`, () => renderCaptaincyKingDetail(entryId));
+    openChartDialog(`${name} - Points Details`, () => renderCaptaincyKingDetail(entryId));
     return;
   }
   const profileTabEl = e.target.closest('.profile-tab-btn');
@@ -3506,7 +3506,7 @@ function renderCaptaincyKing() {
     : '<tr><td colspan="3" class="empty">No captaincy data recorded yet.</td></tr>';
   document.getElementById('captaincyContent').innerHTML = `
     <div class="champ-wall-heading">Captain's Crown ${captaincy?.through_gw ? `&middot; Through GW ${captaincy.through_gw}` : ''}</div>
-    <p class="contest-rule">Click a manager to see their Gameweek-by-Gameweek captain picks. Click on <strong>Rulebook</strong> from Nav Bar to See Contest Details</p>
+    <p class="contest-rule">Click on Manager to view each GW captain points. Click on <strong>Rulebook</strong> from Nav Bar to See Contest Details</p>
     <table class="table table-dark table-hover align-middle contest-table">
       <thead><tr><th>Rank</th><th>Manager</th><th>Total</th></tr></thead>
       <tbody>${body}</tbody>
