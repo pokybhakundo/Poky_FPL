@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:20:30.406042+00:00",
+  "generated_at": "2026-12-20T14:30:32.623180+00:00",
   "form": {
     "gws": [
       11,
@@ -616,17 +616,6 @@
       ]
     },
     {
-      "entry_id": 4048482,
-      "team_name": "Bhaire FC",
-      "manager": "Saujan Acharya",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 16
-        }
-      ]
-    },
-    {
       "entry_id": 1845615,
       "team_name": "Kylian Dictator",
       "manager": "Rakesh Itani",
@@ -646,6 +635,17 @@
         {
           "name": "freehit",
           "gw": 5
+        }
+      ]
+    },
+    {
+      "entry_id": 4048482,
+      "team_name": "Bhaire FC",
+      "manager": "Saujan Acharya",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 16
         }
       ]
     },
@@ -1264,30 +1264,6 @@
       ]
     },
     {
-      "entry_id": 4048482,
-      "team_name": "Bhaire FC",
-      "manager": "Saujan Acharya",
-      "starters": [
-        "Verbruggen",
-        "Hall",
-        "De Cuyper",
-        "Ajer",
-        "Wirtz",
-        "Gro\u00df",
-        "Ndiaye",
-        "Barnes",
-        "Evanilson",
-        "N.Jackson",
-        "Haaland"
-      ],
-      "bench": [
-        "Sels",
-        "Calafiori",
-        "Belloumi",
-        "Van Hecke"
-      ]
-    },
-    {
       "entry_id": 1845615,
       "team_name": "Kylian Dictator",
       "manager": "Rakesh Itani",
@@ -1309,6 +1285,30 @@
         "O.Dango",
         "Mykolenko",
         "Mitchell"
+      ]
+    },
+    {
+      "entry_id": 4048482,
+      "team_name": "Bhaire FC",
+      "manager": "Saujan Acharya",
+      "starters": [
+        "Verbruggen",
+        "Hall",
+        "De Cuyper",
+        "Ajer",
+        "Wirtz",
+        "Gro\u00df",
+        "Ndiaye",
+        "Barnes",
+        "Evanilson",
+        "N.Jackson",
+        "Haaland"
+      ],
+      "bench": [
+        "Sels",
+        "Calafiori",
+        "Belloumi",
+        "Van Hecke"
       ]
     },
     {
@@ -1847,16 +1847,6 @@
         "contribution": 26
       },
       {
-        "entry_id": 4048482,
-        "team_name": "Bhaire FC",
-        "manager": "Saujan Acharya",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 13,
-        "multiplier": 3,
-        "contribution": 39
-      },
-      {
         "entry_id": 1845615,
         "team_name": "Kylian Dictator",
         "manager": "Rakesh Itani",
@@ -1865,6 +1855,16 @@
         "points": 13,
         "multiplier": 2,
         "contribution": 26
+      },
+      {
+        "entry_id": 4048482,
+        "team_name": "Bhaire FC",
+        "manager": "Saujan Acharya",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 13,
+        "multiplier": 3,
+        "contribution": 39
       },
       {
         "entry_id": 3769764,
