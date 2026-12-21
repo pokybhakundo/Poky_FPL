@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:10:30.702819+00:00",
+  "generated_at": "2026-12-21T20:15:25.235015+00:00",
   "form": {
     "gws": [
       11,
@@ -540,6 +540,21 @@
       ]
     },
     {
+      "entry_id": 500535,
+      "team_name": "Jhol Momo",
+      "manager": "Akash Shrestha",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "3xc",
+          "gw": 14
+        }
+      ]
+    },
+    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -559,21 +574,6 @@
         {
           "name": "freehit",
           "gw": 9
-        }
-      ]
-    },
-    {
-      "entry_id": 500535,
-      "team_name": "Jhol Momo",
-      "manager": "Akash Shrestha",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "3xc",
-          "gw": 14
         }
       ]
     },
@@ -1168,30 +1168,6 @@
       ]
     },
     {
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
-      "starters": [
-        "Leno",
-        "De Cuyper",
-        "Hall",
-        "Vuskovic",
-        "Rogers",
-        "\u00d8degaard",
-        "Wirtz",
-        "Tavernier",
-        "Haaland",
-        "Evanilson",
-        "Kostoulas"
-      ],
-      "bench": [
-        "Kinsky",
-        "Calafiori",
-        "Manzambi",
-        "Konsa"
-      ]
-    },
-    {
       "entry_id": 500535,
       "team_name": "Jhol Momo",
       "manager": "Akash Shrestha",
@@ -1213,6 +1189,30 @@
         "Belloumi",
         "Egan",
         "Thomas"
+      ]
+    },
+    {
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
+      "starters": [
+        "Leno",
+        "De Cuyper",
+        "Hall",
+        "Vuskovic",
+        "Rogers",
+        "\u00d8degaard",
+        "Wirtz",
+        "Tavernier",
+        "Haaland",
+        "Evanilson",
+        "Kostoulas"
+      ],
+      "bench": [
+        "Kinsky",
+        "Calafiori",
+        "Manzambi",
+        "Konsa"
       ]
     },
     {
@@ -1807,16 +1807,6 @@
         "contribution": 6
       },
       {
-        "entry_id": 1843084,
-        "team_name": "Gura's Invincibles",
-        "manager": "Prashant Guragai",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 13,
-        "multiplier": 2,
-        "contribution": 26
-      },
-      {
         "entry_id": 500535,
         "team_name": "Jhol Momo",
         "manager": "Akash Shrestha",
@@ -1825,6 +1815,16 @@
         "points": 15,
         "multiplier": 2,
         "contribution": 30
+      },
+      {
+        "entry_id": 1843084,
+        "team_name": "Gura's Invincibles",
+        "manager": "Prashant Guragai",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 13,
+        "multiplier": 2,
+        "contribution": 26
       },
       {
         "entry_id": 969893,
