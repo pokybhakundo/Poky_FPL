@@ -1,6 +1,6 @@
 {
   "gw": 16,
-  "generated_at": "2026-12-21T20:35:24.081705+00:00",
+  "generated_at": "2026-12-21T20:40:25.222608+00:00",
   "classic": [
     {
       "rank": 1,
@@ -100,19 +100,19 @@
     },
     {
       "rank": 13,
+      "entry_id": 500535,
+      "team_name": "Jhol Momo",
+      "manager": "Akash Shrestha",
+      "gw_points": 88,
+      "total_points": 965
+    },
+    {
+      "rank": 14,
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
       "gw_points": 85,
       "total_points": 965
-    },
-    {
-      "rank": 14,
-      "entry_id": 500535,
-      "team_name": "Jhol Momo",
-      "manager": "Akash Shrestha",
-      "gw_points": 85,
-      "total_points": 962
     },
     {
       "rank": 15,
@@ -252,18 +252,18 @@
     },
     {
       "rank": 32,
-      "entry_id": 3479050,
-      "team_name": "chelsea FC",
-      "manager": "Prasis Timilsena",
-      "gw_points": 69,
-      "total_points": 849
-    },
-    {
-      "rank": 33,
       "entry_id": 1955412,
       "team_name": "MAGA",
       "manager": "MESSI GOAT",
-      "gw_points": 47,
+      "gw_points": 49,
+      "total_points": 850
+    },
+    {
+      "rank": 33,
+      "entry_id": 3479050,
+      "team_name": "chelsea FC",
+      "manager": "Prasis Timilsena",
+      "gw_points": 68,
       "total_points": 848
     },
     {
