@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:00:40.657999+00:00",
+  "generated_at": "2026-12-21T20:05:24.889343+00:00",
   "form": {
     "gws": [
       11,
@@ -737,6 +737,25 @@
       ]
     },
     {
+      "entry_id": 2659214,
+      "team_name": "Yoro Wizard Harry",
+      "manager": "Aayush Jha",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 5
+        },
+        {
+          "name": "3xc",
+          "gw": 7
+        },
+        {
+          "name": "freehit",
+          "gw": 14
+        }
+      ]
+    },
+    {
       "entry_id": 1966921,
       "team_name": "FalamBottleKagaj",
       "manager": "Rijan Bajagain",
@@ -756,25 +775,6 @@
         {
           "name": "3xc",
           "gw": 7
-        }
-      ]
-    },
-    {
-      "entry_id": 2659214,
-      "team_name": "Yoro Wizard Harry",
-      "manager": "Aayush Jha",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 5
-        },
-        {
-          "name": "3xc",
-          "gw": 7
-        },
-        {
-          "name": "freehit",
-          "gw": 14
         }
       ]
     },
@@ -1432,30 +1432,6 @@
       ]
     },
     {
-      "entry_id": 1966921,
-      "team_name": "FalamBottleKagaj",
-      "manager": "Rijan Bajagain",
-      "starters": [
-        "Trafford",
-        "Silva",
-        "Vuskovic",
-        "De Cuyper",
-        "Muharemovi\u0107",
-        "Tavernier",
-        "Rogers",
-        "Gro\u00df",
-        "Szoboszlai",
-        "Haaland",
-        "Thiago"
-      ],
-      "bench": [
-        "Dubravka",
-        "Barnes",
-        "Barry",
-        "Konsa"
-      ]
-    },
-    {
       "entry_id": 2659214,
       "team_name": "Yoro Wizard Harry",
       "manager": "Aayush Jha",
@@ -1477,6 +1453,30 @@
         "Barry",
         "Konsa",
         "Belloumi"
+      ]
+    },
+    {
+      "entry_id": 1966921,
+      "team_name": "FalamBottleKagaj",
+      "manager": "Rijan Bajagain",
+      "starters": [
+        "Trafford",
+        "Silva",
+        "Vuskovic",
+        "De Cuyper",
+        "Muharemovi\u0107",
+        "Tavernier",
+        "Rogers",
+        "Gro\u00df",
+        "Szoboszlai",
+        "Haaland",
+        "Thiago"
+      ],
+      "bench": [
+        "Dubravka",
+        "Barnes",
+        "Barry",
+        "Konsa"
       ]
     },
     {
@@ -1528,30 +1528,6 @@
       ]
     },
     {
-      "entry_id": 2017811,
-      "team_name": "HeavyMetal Areola",
-      "manager": "Aayush Palikhel",
-      "starters": [
-        "Roefs",
-        "Calafiori",
-        "De Cuyper",
-        "Gabriel",
-        "Hill",
-        "Wirtz",
-        "Neto",
-        "Tavernier",
-        "Gro\u00df",
-        "Evanilson",
-        "Haaland"
-      ],
-      "bench": [
-        "Palmer",
-        "Rice",
-        "Kostoulas",
-        "Justin"
-      ]
-    },
-    {
       "entry_id": 2798038,
       "team_name": "CookedRice",
       "manager": "Abhishek Jaiswal",
@@ -1573,6 +1549,30 @@
         "\u00d8degaard",
         "Maguire",
         "Calafiori"
+      ]
+    },
+    {
+      "entry_id": 2017811,
+      "team_name": "HeavyMetal Areola",
+      "manager": "Aayush Palikhel",
+      "starters": [
+        "Roefs",
+        "Calafiori",
+        "De Cuyper",
+        "Gabriel",
+        "Hill",
+        "Wirtz",
+        "Neto",
+        "Tavernier",
+        "Gro\u00df",
+        "Evanilson",
+        "Haaland"
+      ],
+      "bench": [
+        "Palmer",
+        "Rice",
+        "Kostoulas",
+        "Justin"
       ]
     },
     {
@@ -1917,16 +1917,6 @@
         "contribution": 39
       },
       {
-        "entry_id": 1966921,
-        "team_name": "FalamBottleKagaj",
-        "manager": "Rijan Bajagain",
-        "element_id": 115,
-        "player_name": "De Cuyper",
-        "points": 14,
-        "multiplier": 2,
-        "contribution": 28
-      },
-      {
         "entry_id": 2659214,
         "team_name": "Yoro Wizard Harry",
         "manager": "Aayush Jha",
@@ -1935,6 +1925,16 @@
         "points": 13,
         "multiplier": 2,
         "contribution": 26
+      },
+      {
+        "entry_id": 1966921,
+        "team_name": "FalamBottleKagaj",
+        "manager": "Rijan Bajagain",
+        "element_id": 115,
+        "player_name": "De Cuyper",
+        "points": 14,
+        "multiplier": 2,
+        "contribution": 28
       },
       {
         "entry_id": 2546180,
@@ -1957,6 +1957,16 @@
         "contribution": 26
       },
       {
+        "entry_id": 2798038,
+        "team_name": "CookedRice",
+        "manager": "Abhishek Jaiswal",
+        "element_id": 40,
+        "player_name": "Rogers",
+        "points": 1,
+        "multiplier": 2,
+        "contribution": 2
+      },
+      {
         "entry_id": 2017811,
         "team_name": "HeavyMetal Areola",
         "manager": "Aayush Palikhel",
@@ -1965,16 +1975,6 @@
         "points": 2,
         "multiplier": 2,
         "contribution": 4
-      },
-      {
-        "entry_id": 2798038,
-        "team_name": "CookedRice",
-        "manager": "Abhishek Jaiswal",
-        "element_id": 40,
-        "player_name": "Rogers",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
       },
       {
         "entry_id": 558137,
@@ -2046,7 +2046,7 @@
       {
         "player_name": "Rogers",
         "count": 1,
-        "points": 0
+        "points": 1
       },
       {
         "player_name": "Enzo",
@@ -4437,7 +4437,7 @@
         "entry_id": 2798038,
         "team_name": "CookedRice",
         "manager": "Abhishek Jaiswal",
-        "total": 180,
+        "total": 182,
         "gws": {
           "1": {
             "points": 4,
@@ -4515,7 +4515,7 @@
             "is_tc": false
           },
           "16": {
-            "points": 0,
+            "points": 2,
             "player_name": "Rogers",
             "is_tc": false
           }
