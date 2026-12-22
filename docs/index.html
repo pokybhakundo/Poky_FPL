@@ -533,6 +533,15 @@
   }
   .badge.shared { background: rgba(var(--highlight-rgb), 0.18); color: var(--highlight); }
   .badge.live { background: var(--live); color: #fff; box-shadow: 0 0 0 3px rgba(var(--live-rgb), 0.18); }
+  .gw-current {
+    display: inline-block;
+    padding: 0 6px;
+    border-radius: 999px;
+    background: var(--live);
+    color: #fff;
+    font-weight: 800;
+    box-shadow: 0 0 0 3px rgba(var(--live-rgb), 0.18);
+  }
 
   .card { color: var(--text); }
   .btn-link,
@@ -2256,6 +2265,10 @@ function awardStatHTML(label, value) {
   </div>`;
 }
 
+function gwListHTML(gameweeks, currentGw) {
+  return gameweeks.map((gw) => gw === currentGw ? `<span class="gw-current">${gw}</span>` : gw).join(', ');
+}
+
 function winnerCardTriggerHTML(winners, points, kind, periodValue, separator = '<br>') {
   return winners.map((w) => `<button type="button" class="btn btn-link hof-name winner-card-trigger" data-entry-id="${w.entry_id}" data-team="${escapeHTML(w.team_name)}" data-manager="${escapeHTML(w.manager)}" data-points="${points}" data-kind="${kind}" data-period="${escapeHTML(String(periodValue))}">${escapeHTML(w.team_name)}</button> <span class="contest-meta">(${escapeHTML(w.manager)})</span>`).join(separator);
 }
@@ -3362,6 +3375,7 @@ function renderStandingsTable() {
 }
 
 function renderHome(data) {
+  const currentGw = standingsData?.gw;
   const mowRows = data?.manager_of_the_week || [];
   const mow = mowRows.length ? mowRows[mowRows.length - 1] : null;
   const mowWinners = mow?.winners || [];
@@ -3436,7 +3450,10 @@ function renderHome(data) {
           <div class="award-winners">${momWinnerCards}</div>
           <div class="award-scoreboard d-flex">
             ${awardStatHTML('Points', mom?.points == null ? '—' : `${mom.points} pts`)}
-            ${awardStatHTML('Gameweeks', mom ? `GW ${mom.gameweeks.join(', ')}` : '—')}
+            <div class="award-stat">
+              <span class="award-stat-label">Gameweeks</span>
+              <strong class="award-stat-value">${mom ? `GW ${gwListHTML(mom.gameweeks, currentGw)}` : '—'}</strong>
+            </div>
           </div>
         </div>
       </article>
@@ -3491,6 +3508,7 @@ function renderMow(data) {
 }
 
 function renderMom(data) {
+  const currentGw = standingsData?.gw;
   const rows = data?.manager_of_the_month || [];
   const body = rows.length
     ? rows.map((r) => {
@@ -3499,7 +3517,7 @@ function renderMom(data) {
           r.provisional ? '<span class="badge rounded-pill live">Live</span>' : '',
         ].join('');
         return `<tr>
-          <td>${escapeHTML(r.label)}${badges}<div class="contest-meta">GW ${r.gameweeks.join(', ')}</div></td>
+          <td>${escapeHTML(r.label)}${badges}<div class="contest-meta">GW ${gwListHTML(r.gameweeks, currentGw)}</div></td>
           <td>${winnerCardTriggerHTML(r.winners, r.points, 'mom', r.label)}</td>
           <td class="pts">${r.points}</td>
         </tr>`;
