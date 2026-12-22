@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:11:09.273395+00:00",
+  "generated_at": "2026-12-22T10:15:44.237202+00:00",
   "form": {
     "gws": [
       11,
@@ -479,6 +479,25 @@
       ]
     },
     {
+      "entry_id": 36783,
+      "team_name": "Kids to Unc's FC",
+      "manager": "Bishal Neupane",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 6
+        }
+      ]
+    },
+    {
       "entry_id": 4122498,
       "team_name": "The Dawgsss",
       "manager": "Rosham Sharma",
@@ -498,25 +517,6 @@
         {
           "name": "3xc",
           "gw": 14
-        }
-      ]
-    },
-    {
-      "entry_id": 36783,
-      "team_name": "Kids to Unc's FC",
-      "manager": "Bishal Neupane",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
         }
       ]
     },
@@ -601,6 +601,21 @@
       ]
     },
     {
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 2
+        },
+        {
+          "name": "3xc",
+          "gw": 4
+        }
+      ]
+    },
+    {
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
@@ -650,21 +665,6 @@
         {
           "name": "wildcard",
           "gw": 9
-        }
-      ]
-    },
-    {
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 2
-        },
-        {
-          "name": "3xc",
-          "gw": 4
         }
       ]
     },
@@ -1096,30 +1096,6 @@
       ]
     },
     {
-      "entry_id": 4122498,
-      "team_name": "The Dawgsss",
-      "manager": "Rosham Sharma",
-      "starters": [
-        "Raya",
-        "Hill",
-        "Gabriel",
-        "De Cuyper",
-        "Tavernier",
-        "Gro\u00df",
-        "Rogers",
-        "Wirtz",
-        "Barry",
-        "Haaland",
-        "Kostoulas"
-      ],
-      "bench": [
-        "Zetterer",
-        "Muharemovi\u0107",
-        "Davis",
-        "Slater"
-      ]
-    },
-    {
       "entry_id": 36783,
       "team_name": "Kids to Unc's FC",
       "manager": "Bishal Neupane",
@@ -1141,6 +1117,30 @@
         "Manzambi",
         "Calafiori",
         "Egan"
+      ]
+    },
+    {
+      "entry_id": 4122498,
+      "team_name": "The Dawgsss",
+      "manager": "Rosham Sharma",
+      "starters": [
+        "Raya",
+        "Hill",
+        "Gabriel",
+        "De Cuyper",
+        "Tavernier",
+        "Gro\u00df",
+        "Rogers",
+        "Wirtz",
+        "Barry",
+        "Haaland",
+        "Kostoulas"
+      ],
+      "bench": [
+        "Zetterer",
+        "Muharemovi\u0107",
+        "Davis",
+        "Slater"
       ]
     },
     {
@@ -1240,6 +1240,30 @@
       ]
     },
     {
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "starters": [
+        "Kelleher",
+        "Justin",
+        "De Cuyper",
+        "Kayode",
+        "B.Fernandes",
+        "Cunha",
+        "Wirtz",
+        "Gro\u00df",
+        "Evanilson",
+        "Barry",
+        "Haaland"
+      ],
+      "bench": [
+        "Verbruggen",
+        "Belloumi",
+        "Calafiori",
+        "Ajayi"
+      ]
+    },
+    {
       "entry_id": 1664566,
       "team_name": "BIR FC",
       "manager": "Karna Karki",
@@ -1309,30 +1333,6 @@
         "Van Hecke",
         "Barry",
         "Diop"
-      ]
-    },
-    {
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "starters": [
-        "Kelleher",
-        "Justin",
-        "De Cuyper",
-        "Kayode",
-        "B.Fernandes",
-        "Cunha",
-        "Wirtz",
-        "Gro\u00df",
-        "Evanilson",
-        "Barry",
-        "Haaland"
-      ],
-      "bench": [
-        "Verbruggen",
-        "Belloumi",
-        "Calafiori",
-        "Ajayi"
       ]
     },
     {
@@ -1456,6 +1456,30 @@
       ]
     },
     {
+      "entry_id": 5917809,
+      "team_name": "Sanjeev's Team",
+      "manager": "Sanjeev Niroula",
+      "starters": [
+        "Raya",
+        "Gu\u00e9hi",
+        "van Ewijk",
+        "Davis",
+        "Palmer",
+        "B.Fernandes",
+        "Gro\u00df",
+        "Slater",
+        "Jo\u00e3o Pedro",
+        "Haaland",
+        "Delap"
+      ],
+      "bench": [
+        "Palmer",
+        "Gomez",
+        "Calafiori",
+        "Mitchell"
+      ]
+    },
+    {
       "entry_id": 1966921,
       "team_name": "FalamBottleKagaj",
       "manager": "Rijan Bajagain",
@@ -1504,27 +1528,27 @@
       ]
     },
     {
-      "entry_id": 5917809,
-      "team_name": "Sanjeev's Team",
-      "manager": "Sanjeev Niroula",
+      "entry_id": 2017811,
+      "team_name": "HeavyMetal Areola",
+      "manager": "Aayush Palikhel",
       "starters": [
-        "Raya",
-        "Gu\u00e9hi",
-        "van Ewijk",
-        "Davis",
-        "Palmer",
-        "B.Fernandes",
+        "Roefs",
+        "Hill",
+        "Gabriel",
+        "De Cuyper",
+        "Rice",
+        "Wirtz",
         "Gro\u00df",
-        "Slater",
-        "Jo\u00e3o Pedro",
+        "Tavernier",
+        "Neto",
         "Haaland",
-        "Delap"
+        "Evanilson"
       ],
       "bench": [
         "Palmer",
-        "Gomez",
         "Calafiori",
-        "Mitchell"
+        "Kostoulas",
+        "Justin"
       ]
     },
     {
@@ -1549,30 +1573,6 @@
         "\u00d8degaard",
         "Maguire",
         "Calafiori"
-      ]
-    },
-    {
-      "entry_id": 2017811,
-      "team_name": "HeavyMetal Areola",
-      "manager": "Aayush Palikhel",
-      "starters": [
-        "Roefs",
-        "Hill",
-        "Gabriel",
-        "De Cuyper",
-        "Rice",
-        "Wirtz",
-        "Gro\u00df",
-        "Tavernier",
-        "Neto",
-        "Haaland",
-        "Evanilson"
-      ],
-      "bench": [
-        "Palmer",
-        "Calafiori",
-        "Kostoulas",
-        "Justin"
       ]
     },
     {
@@ -1777,9 +1777,9 @@
         "contribution": 6
       },
       {
-        "entry_id": 4122498,
-        "team_name": "The Dawgsss",
-        "manager": "Rosham Sharma",
+        "entry_id": 36783,
+        "team_name": "Kids to Unc's FC",
+        "manager": "Bishal Neupane",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 13,
@@ -1787,9 +1787,9 @@
         "contribution": 26
       },
       {
-        "entry_id": 36783,
-        "team_name": "Kids to Unc's FC",
-        "manager": "Bishal Neupane",
+        "entry_id": 4122498,
+        "team_name": "The Dawgsss",
+        "manager": "Rosham Sharma",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 13,
@@ -1837,6 +1837,16 @@
         "contribution": 39
       },
       {
+        "entry_id": 2253554,
+        "team_name": "Soraaa",
+        "manager": "Subigya Shah",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 15,
+        "multiplier": 2,
+        "contribution": 30
+      },
+      {
         "entry_id": 1664566,
         "team_name": "BIR FC",
         "manager": "Karna Karki",
@@ -1865,16 +1875,6 @@
         "points": 13,
         "multiplier": 2,
         "contribution": 26
-      },
-      {
-        "entry_id": 2253554,
-        "team_name": "Soraaa",
-        "manager": "Subigya Shah",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 15,
-        "multiplier": 2,
-        "contribution": 30
       },
       {
         "entry_id": 4048482,
@@ -1927,6 +1927,16 @@
         "contribution": 26
       },
       {
+        "entry_id": 5917809,
+        "team_name": "Sanjeev's Team",
+        "manager": "Sanjeev Niroula",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 13,
+        "multiplier": 2,
+        "contribution": 26
+      },
+      {
         "entry_id": 1966921,
         "team_name": "FalamBottleKagaj",
         "manager": "Rijan Bajagain",
@@ -1947,14 +1957,14 @@
         "contribution": 26
       },
       {
-        "entry_id": 5917809,
-        "team_name": "Sanjeev's Team",
-        "manager": "Sanjeev Niroula",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 13,
+        "entry_id": 2017811,
+        "team_name": "HeavyMetal Areola",
+        "manager": "Aayush Palikhel",
+        "element_id": 79,
+        "player_name": "Evanilson",
+        "points": 2,
         "multiplier": 2,
-        "contribution": 26
+        "contribution": 4
       },
       {
         "entry_id": 2798038,
@@ -1962,16 +1972,6 @@
         "manager": "Abhishek Jaiswal",
         "element_id": 40,
         "player_name": "Rogers",
-        "points": 2,
-        "multiplier": 2,
-        "contribution": 4
-      },
-      {
-        "entry_id": 2017811,
-        "team_name": "HeavyMetal Areola",
-        "manager": "Aayush Palikhel",
-        "element_id": 79,
-        "player_name": "Evanilson",
         "points": 2,
         "multiplier": 2,
         "contribution": 4
