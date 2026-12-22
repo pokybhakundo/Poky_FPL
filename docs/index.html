@@ -348,6 +348,8 @@
   .award-card--king { --award-color: var(--highlight); --award-rgb: var(--highlight-rgb); }
   .award-card--centurion { --award-color: var(--winner); --award-rgb: var(--winner-rgb); }
   .award-card--captaincy { --award-color: var(--winner); --award-rgb: var(--winner-rgb); }
+  .award-card--mow { --award-color: var(--accent); --award-rgb: var(--accent-rgb); }
+  .award-card--mom { --award-color: var(--winner); --award-rgb: var(--winner-rgb); }
   /* Flat broadcast-graphic band, not a gradient tile -- the bottom-left notch
      is the card's one signature move, echoed at small scale by the pennant
      bullets in .award-winner-marker below. */
@@ -1577,6 +1579,9 @@
       <span class="nav-drawer-title">Menu</span>
     </div>
     <span class="tab-wrap nav-item">
+      <button type="button" id="mainTabHome" data-panel="home" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-home" tabindex="-1">Home</button>
+    </span>
+    <span class="tab-wrap nav-item">
       <button type="button" id="mainTabStandings" data-panel="standings" class="nav-link active" role="tab" aria-selected="true" aria-controls="panel-standings" tabindex="0">Current GW Rankings</button>
     </span>
     <span class="tab-wrap nav-item">
@@ -1601,6 +1606,10 @@
       <button type="button" id="rulesNavBtn" data-panel="rules" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-rules" tabindex="-1">Rulebook</button>
     </span>
   </nav>
+
+  <section id="panel-home" class="panel" role="tabpanel" aria-labelledby="mainTabHome" tabindex="-1" hidden>
+    <div class="contest-panel" id="homeContent"></div>
+  </section>
 
   <section id="panel-standings" class="panel active" role="tabpanel" aria-labelledby="mainTabStandings" tabindex="-1">
     <nav class="toolbar sub nav nav-pills" id="standingsTabs" role="tablist" aria-label="Standings league">
@@ -3351,6 +3360,111 @@ function renderStandingsTable() {
   if (h2hCompareOpen && league === 'h2h') renderH2hCompare();
 }
 
+function renderHome(data) {
+  const mowRows = data?.manager_of_the_week || [];
+  const mow = mowRows.length ? mowRows[mowRows.length - 1] : null;
+  const mowWinners = mow?.winners || [];
+  const mowBadges = [
+    mow?.shared ? '<span class="badge rounded-pill shared">Shared</span>' : '',
+    mow?.provisional ? '<span class="badge rounded-pill live">Live</span>' : '',
+  ].join('');
+  const mowWinnerCards = mowWinners.length
+    ? mowWinners.map((winner) => awardWinnerHTML(winner, mow.shared ? 'Joint winner' : 'Winner')).join('')
+    : awardWinnerHTML({ team_name: 'Awaiting results', manager: 'Winner locks in once the gameweek finalizes' }, 'Current status', true);
+
+  const momRows = data?.manager_of_the_month || [];
+  const mom = momRows.length ? momRows[momRows.length - 1] : null;
+  const momWinners = mom?.winners || [];
+  const momBadges = [
+    mom?.shared ? '<span class="badge rounded-pill shared">Shared</span>' : '',
+    mom?.provisional ? '<span class="badge rounded-pill live">Live</span>' : '',
+  ].join('');
+  const momWinnerCards = momWinners.length
+    ? momWinners.map((winner) => awardWinnerHTML(winner, mom.shared ? 'Joint winner' : 'Winner')).join('')
+    : awardWinnerHTML({ team_name: 'Awaiting results', manager: 'Winner locks in once the month finalizes' }, 'Current status', true);
+
+  const king = data?.king_of_the_ring;
+  const kingWinners = king?.winners || [];
+  const kingBadges = [
+    king?.shared ? '<span class="badge rounded-pill shared">Shared</span>' : '',
+    king?.provisional ? '<span class="badge rounded-pill live">Live</span>' : '',
+  ].join('');
+  const kingGameweeks = [...new Set(kingWinners.map((winner) => winner.gw).filter(Boolean))];
+  const kingWinnerCards = kingWinners.length
+    ? kingWinners.map((winner) => awardWinnerHTML(winner, king?.shared ? 'Joint season leader' : 'Season leader')).join('')
+    : awardWinnerHTML({ team_name: 'Awaiting standings', manager: 'The first completed gameweek will set the leader' }, 'Current status', true);
+
+  document.getElementById('homeContent').innerHTML = `
+    <div class="award-grid row g-3">
+      <div class="col-12 col-md-4">
+      <article class="card award-card award-card--mow h-100">
+        <div class="award-band d-flex">
+          <span class="award-emblem">${awardIcon('captain')}</span>
+          <div class="award-heading">
+            <span class="award-kicker">Top score this gameweek</span>
+            <h2 class="award-title">Manager of the Week</h2>
+          </div>
+        </div>
+        <div class="award-body d-flex flex-column flex-grow-1">
+          <div class="award-strapline d-flex">
+            <span class="award-subtitle">${mow ? `GW ${mow.gw}` : 'Season 2026/27'}</span>
+            <span class="award-status">${mowBadges}</span>
+          </div>
+          <div class="award-winners">${mowWinnerCards}</div>
+          <div class="award-scoreboard d-flex">
+            ${awardStatHTML('Points', mow?.points == null ? '—' : `${mow.points} pts`)}
+            ${awardStatHTML('Gameweek', mow ? `GW ${mow.gw}` : '—')}
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="col-12 col-md-4">
+      <article class="card award-card award-card--mom h-100">
+        <div class="award-band d-flex">
+          <span class="award-emblem">${awardIcon('captain')}</span>
+          <div class="award-heading">
+            <span class="award-kicker">Top score this month</span>
+            <h2 class="award-title">Manager of the Month</h2>
+          </div>
+        </div>
+        <div class="award-body d-flex flex-column flex-grow-1">
+          <div class="award-strapline d-flex">
+            <span class="award-subtitle">${mom ? escapeHTML(mom.label) : 'Season 2026/27'}</span>
+            <span class="award-status">${momBadges}</span>
+          </div>
+          <div class="award-winners">${momWinnerCards}</div>
+          <div class="award-scoreboard d-flex">
+            ${awardStatHTML('Points', mom?.points == null ? '—' : `${mom.points} pts`)}
+            ${awardStatHTML('Gameweeks', mom ? `GW ${mom.gameweeks.join(', ')}` : '—')}
+          </div>
+        </div>
+      </article>
+      </div>
+      <div class="col-12 col-md-4">
+      <article class="card award-card award-card--king h-100">
+        <div class="award-band d-flex">
+          <span class="award-emblem">${awardIcon('crown')}</span>
+          <div class="award-heading">
+            <span class="award-kicker">Highest single-GW score</span>
+            <h2 class="award-title">King of the Ring</h2>
+          </div>
+        </div>
+        <div class="award-body d-flex flex-column flex-grow-1">
+          <div class="award-strapline d-flex">
+            <span class="award-subtitle">Season 2026/27</span>
+            <span class="award-status">${kingBadges}</span>
+          </div>
+          <div class="award-winners">${kingWinnerCards}</div>
+          <div class="award-scoreboard d-flex">
+            ${awardStatHTML('Points', king?.points == null ? '—' : `${king.points} pts`)}
+            ${awardStatHTML(kingGameweeks.length > 1 ? 'Gameweeks' : 'Gameweek', kingGameweeks.length ? `GW ${kingGameweeks.join(', ')}` : '—')}
+          </div>
+        </div>
+      </article>
+      </div>
+    </div>`;
+}
+
 function renderMow(data) {
   const rows = data?.manager_of_the_week || [];
   const body = rows.length
@@ -3756,6 +3870,7 @@ async function loadState() {
       renderStandingsTable();
     }
     if (contests) {
+      renderHome(contests);
       renderMow(contests);
       renderMom(contests);
       renderKing(contests);
