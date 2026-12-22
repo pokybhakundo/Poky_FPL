@@ -1589,10 +1589,10 @@
       <span class="nav-drawer-title">Menu</span>
     </div>
     <span class="tab-wrap nav-item">
-      <button type="button" id="mainTabHome" data-panel="home" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-home" tabindex="-1">Home</button>
+      <button type="button" id="mainTabHome" data-panel="home" class="nav-link active" role="tab" aria-selected="true" aria-controls="panel-home" tabindex="0">Home</button>
     </span>
     <span class="tab-wrap nav-item">
-      <button type="button" id="mainTabStandings" data-panel="standings" class="nav-link active" role="tab" aria-selected="true" aria-controls="panel-standings" tabindex="0">Current GW Rankings</button>
+      <button type="button" id="mainTabStandings" data-panel="standings" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-standings" tabindex="-1">Current GW Rankings</button>
     </span>
     <span class="tab-wrap nav-item">
       <button type="button" id="mainTabMow" data-panel="mow" class="nav-link" role="tab" aria-selected="false" aria-controls="panel-mow" tabindex="-1">Manager of the Week</button>
@@ -2193,7 +2193,7 @@ function renderBracket(container, state) {
 }
 
 let currentLeague = 'classic';
-let currentPanel = 'standings';
+let currentPanel = 'home';
 let currentStandingsLeague = 'classic';
 let standingsData = { gw: null, classic: [], h2h: [] };
 let seasonHistoryData = null;
