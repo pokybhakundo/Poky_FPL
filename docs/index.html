@@ -493,8 +493,8 @@
   }
   .home-hero-trophy {
     flex: 0 0 auto;
-    width: 96px;
-    height: 96px;
+    width: 88px;
+    height: 104px;
     display: grid;
     place-items: center;
     position: relative;
@@ -3481,18 +3481,25 @@ function renderStandingsTable() {
 }
 
 function homeTrophySVG(id) {
-  return `<svg viewBox="0 0 64 64" aria-hidden="true">
+  return `<svg viewBox="0 0 100 120" aria-hidden="true">
     <defs>
       <linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#ffe8a3"/>
-        <stop offset="0.45" stop-color="#f2b705"/>
-        <stop offset="1" stop-color="#b8870a"/>
+        <stop offset="0" stop-color="#fff2c6"/>
+        <stop offset="0.35" stop-color="#ffd76b"/>
+        <stop offset="0.7" stop-color="#f2b705"/>
+        <stop offset="1" stop-color="#a97a06"/>
       </linearGradient>
     </defs>
-    <path d="M14 12h36v5c0 8.8-6.9 15.3-15.8 15.9V38h3.3a2.3 2.3 0 0 1 2.3 2.3V42H24v-1.7a2.3 2.3 0 0 1 2.3-2.3h3.3v-5.1C20.9 32.3 14 25.8 14 17Z" fill="url(#${id})"/>
-    <path d="M14 14H8a3.5 3.5 0 0 0 0 7h3.4M50 14h6a3.5 3.5 0 0 1 0 7h-3.4" stroke="url(#${id})" stroke-width="3.2" stroke-linecap="round" fill="none"/>
-    <rect x="20" y="48" width="24" height="4.5" rx="2.2" fill="url(#${id})"/>
-    <rect x="24.5" y="43.5" width="15" height="5.5" rx="2.2" fill="url(#${id})"/>
+    <path d="M18 23h-2a9 9 0 0 0-9 9c0 10.5 8.3 19.1 19 19.9" fill="none" stroke="url(#${id})" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M82 23h2a9 9 0 0 1 9 9c0 10.5-8.3 19.1-19 19.9" fill="none" stroke="url(#${id})" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M16 36 10 52 20 52Z" fill="#241350"/>
+    <path d="M84 36 90 52 80 52Z" fill="#241350"/>
+    <path d="M50 10c-12.5 0-21 6.2-21 14.4 0 11.6 7.4 22 16.8 25.8V60h-6.3a5.3 5.3 0 0 0-5.3 5.3h31.6a5.3 5.3 0 0 0-5.3-5.3h-6.3V50.2C63.6 46.4 71 36 71 24.4 71 16.2 62.5 10 50 10Z" fill="url(#${id})"/>
+    <path d="M35 24c0-7.4 7.2-13.2 16.6-14.3-9.6 2-16.6 7.7-16.6 14.3 0 10 6 19.3 14 23.9-8.8-4.2-14-13.8-14-23.9Z" fill="#fff" opacity="0.4"/>
+    <path d="M44.5 23 47 28.2l5.7 0.8-4.1 4 1 5.6-5.1-2.7-5.1 2.7 1-5.6-4.1-4 5.7-0.8Z" fill="#fff9e6"/>
+    <rect x="41" y="65.3" width="18" height="7.5" rx="3.2" fill="url(#${id})"/>
+    <rect x="29" y="72.8" width="42" height="11" rx="4.5" fill="url(#${id})"/>
+    <rect x="29" y="72.8" width="42" height="4" rx="2" fill="#fff" opacity="0.3"/>
   </svg>`;
 }
 
