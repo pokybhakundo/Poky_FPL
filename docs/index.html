@@ -509,8 +509,11 @@
   .home-hero-trophy svg { width: 100%; height: 100%; position: relative; filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.45)); }
   .home-hero-main { flex: 1 1 auto; min-width: 0; }
   .home-hero-label { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
-  .home-hero-label-icon { width: 18px; height: 18px; color: var(--home-gold); flex: 0 0 auto; }
-  .home-hero-label-icon svg, .home-sub-icon svg { width: 100%; height: 100%; }
+  .home-icon-chip { display: inline-grid; place-items: center; width: 27px; height: 27px; border-radius: 9px; color: #fff; flex: 0 0 auto; box-shadow: 0 3px 9px rgba(0, 0, 0, 0.22); }
+  .home-icon-chip svg { width: 60%; height: 60%; }
+  .home-icon-chip--gold { background: linear-gradient(135deg, #ffd76b, #c9960a); }
+  .home-icon-chip--blue { background: linear-gradient(135deg, #5fc6f7, #0d6baf); }
+  .home-icon-chip--red { background: linear-gradient(135deg, #ff8a9b, #c21e4a); }
   .home-hero-label-text { font-family: var(--home-font); font-weight: 700; letter-spacing: 0.6px; color: #fff; font-size: var(--font-sm); text-transform: uppercase; }
   .home-hero-pill { background: var(--home-gold); color: var(--home-purple); font-weight: 700; font-size: var(--font-xs); padding: 3px 13px; border-radius: 999px; font-family: var(--home-font); }
   .home-hero-pill--shared { background: rgba(255, 255, 255, 0.2); color: #fff; }
@@ -523,10 +526,30 @@
   .home-hero-stat-value { color: #fff; font-family: var(--home-font); font-weight: 800; font-size: 54px; line-height: 1; }
   .home-hero-stat-value .pts-suffix { font-size: 16px; margin-left: 2px; }
   .home-sub-row { display: flex; gap: 18px; flex-wrap: wrap; }
-  .home-sub-card { flex: 1 1 260px; background: #fff; border-radius: 20px; padding: 18px 22px 20px; position: relative; overflow: hidden; box-shadow: 0 4px 16px rgba(44, 23, 96, 0.1); }
-  .home-sub-card::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: linear-gradient(90deg, var(--home-purple), var(--home-gold)); }
+  .home-sub-card {
+    --card-c1: var(--home-purple);
+    --card-c2: var(--home-gold);
+    --card-tint: rgba(74, 42, 143, 0.1);
+    flex: 1 1 260px;
+    background: #fff;
+    border-radius: 20px;
+    padding: 18px 22px 20px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(44, 23, 96, 0.1);
+  }
+  .home-sub-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(150% 130% at 100% 0%, var(--card-tint), #fff 58%);
+    z-index: 0;
+  }
+  .home-sub-card::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: linear-gradient(90deg, var(--card-c1), var(--card-c2)); z-index: 1; }
+  .home-sub-card > * { position: relative; z-index: 1; }
+  .home-sub-card--month { --card-c1: #0d6baf; --card-c2: #5fc6f7; --card-tint: rgba(13, 107, 175, 0.12); }
+  .home-sub-card--king { --card-c1: #c21e4a; --card-c2: #ff8a9b; --card-tint: rgba(194, 30, 74, 0.12); }
   .home-sub-head { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
-  .home-sub-icon { width: 18px; height: 18px; color: var(--home-purple); flex: 0 0 auto; }
   .home-sub-label { font-family: var(--home-font); font-weight: 700; letter-spacing: 0.5px; color: var(--home-purple); font-size: var(--font-sm); text-transform: uppercase; }
   .home-sub-pill { background: #ece6fb; color: var(--home-purple-2); font-weight: 700; font-size: var(--font-xs); padding: 3px 13px; border-radius: 999px; font-family: var(--home-font); }
   .home-sub-body { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
@@ -3509,7 +3532,7 @@ function renderHome(data) {
         <span class="home-hero-trophy">${homeTrophySVG('homeTrophyBig')}</span>
         <div class="home-hero-main">
           <div class="home-hero-label">
-            <span class="home-hero-label-icon">${homeTrophySVG('homeTrophySmall')}</span>
+            <span class="home-icon-chip home-icon-chip--gold">${awardIcon('trophy')}</span>
             <span class="home-hero-label-text">Manager of the Week</span>
             <span class="home-hero-pill">${mow ? `GW ${mow.gw}` : '—'}</span>
             ${mow?.shared ? '<span class="home-hero-pill home-hero-pill--shared">Shared</span>' : ''}
@@ -3525,9 +3548,9 @@ function renderHome(data) {
       </div>
 
       <div class="home-sub-row">
-        <div class="home-sub-card">
+        <div class="home-sub-card home-sub-card--month">
           <div class="home-sub-head">
-            <span class="home-sub-icon">${awardIcon('calendar')}</span>
+            <span class="home-icon-chip home-icon-chip--blue">${awardIcon('calendar')}</span>
             <span class="home-sub-label">Manager of the Month</span>
             <span class="home-sub-pill">${mom ? escapeHTML(mom.label) : '—'}</span>
             ${mom?.shared ? '<span class="home-sub-pill">Shared</span>' : ''}
@@ -3541,9 +3564,9 @@ function renderHome(data) {
             <strong class="home-sub-points">${mom?.points == null ? '—' : mom.points}<span>PTS</span></strong>
           </div>
         </div>
-        <div class="home-sub-card">
+        <div class="home-sub-card home-sub-card--king">
           <div class="home-sub-head">
-            <span class="home-sub-icon">${awardIcon('crown')}</span>
+            <span class="home-icon-chip home-icon-chip--red">${awardIcon('crown')}</span>
             <span class="home-sub-label">King of the Ring</span>
             <span class="home-sub-pill">${kingGameweeks.length ? `GW ${gwListHTML(kingGameweeks, currentGw)}` : '—'}</span>
             ${king?.shared ? '<span class="home-sub-pill">Shared</span>' : ''}
