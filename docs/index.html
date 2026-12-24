@@ -465,6 +465,7 @@
   }
 
   /* Home tab -- Weekly Highlights poster */
+  .captaincy-highlight { margin-bottom: 24px; }
   .home-weekly { background: #f5f3fb; border-radius: 22px; padding: 30px 26px 26px; }
   .home-weekly-heading { display: flex; align-items: center; gap: 18px; justify-content: center; margin-bottom: 22px; }
   .home-weekly-rule { flex: 1 1 auto; max-width: 300px; height: 2px; background: var(--home-purple-2); opacity: 0.55; }
@@ -3738,6 +3739,7 @@ function renderKing(data) {
 function renderCaptaincyKing() {
   const captaincy = managerInsightsData?.captaincy_king;
   const leaderboard = captaincy?.leaderboard || [];
+  const leaders = leaderboard.length ? leaderboard.filter((row) => row.total === leaderboard[0].total) : [];
   const body = leaderboard.length
     ? leaderboard.map((r, i) => `<tr>
         <td>${i + 1}</td>
@@ -3746,7 +3748,33 @@ function renderCaptaincyKing() {
       </tr>`).join('')
     : '<tr><td colspan="3" class="empty">No captaincy data recorded yet.</td></tr>';
   document.getElementById('captaincyContent').innerHTML = `
-    <div class="champ-wall-heading">Captain's Crown ${captaincy?.through_gw ? `&middot; Through GW ${captaincy.through_gw}` : ''}</div>
+    <div class="home-weekly captaincy-highlight">
+      <div class="home-weekly-heading">
+        <span class="home-weekly-rule"></span>
+        <div class="home-weekly-title-wrap">
+          <h2 class="home-weekly-title">Captain's Crown</h2>
+          <p class="home-weekly-subtitle">Celebrating the season's top captaincy performers</p>
+        </div>
+        <span class="home-weekly-rule"></span>
+      </div>
+      <div class="home-hero">
+        <span class="home-hero-trophy">${homeTrophySVG('captaincyTrophy')}</span>
+        <div class="home-hero-main">
+          <div class="home-hero-label">
+            <span class="home-icon-chip home-icon-chip--gold">${awardIcon('crown')}</span>
+            <span class="home-hero-label-text">${leaders.length > 1 ? 'Joint season leaders' : 'Season leader'}</span>
+            ${captaincy?.through_gw ? `<span class="home-hero-pill">Through GW ${escapeHTML(String(captaincy.through_gw))}</span>` : ''}
+          </div>
+          <div class="home-hero-name">${leaders.length ? homeWinnerNamesHTML(leaders, 'manager') : 'Awaiting standings'}</div>
+          <div class="home-hero-team">${leaders.length ? homeWinnerNamesHTML(leaders, 'team_name') : 'Captaincy results will appear here'}</div>
+        </div>
+        <div class="home-hero-stat">
+          <span class="home-hero-stat-label">Captaincy points</span>
+          <strong class="home-hero-stat-value">${leaders.length ? escapeHTML(String(leaders[0].total)) : '—'}<span class="pts-suffix">PTS</span></strong>
+        </div>
+      </div>
+    </div>
+    <div class="champ-wall-heading">Leaderboard</div>
     <p class="contest-rule">Click on Manager to view each GW captain points. Click on <strong>Rulebook</strong> from Nav Bar to See Contest Details</p>
     <table class="table table-dark table-hover align-middle contest-table">
       <thead><tr><th>Rank</th><th>Manager</th><th>Total</th></tr></thead>
