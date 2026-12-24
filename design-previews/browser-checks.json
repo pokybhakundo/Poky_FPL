@@ -1,0 +1,266 @@
+{
+  "mainPages": [
+    {
+      "design": "royal",
+      "name": "Home",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-home"
+    },
+    {
+      "design": "royal",
+      "name": "Current GW Rankings",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-standings"
+    },
+    {
+      "design": "royal",
+      "name": "Manager of the Week",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-mow"
+    },
+    {
+      "design": "royal",
+      "name": "Manager of the Month",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-mom"
+    },
+    {
+      "design": "royal",
+      "name": "King of the Ring & First Centurion",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-king"
+    },
+    {
+      "design": "royal",
+      "name": "Knock Out Contest",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-knockout"
+    },
+    {
+      "design": "royal",
+      "name": "Champions Wall",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-champions"
+    },
+    {
+      "design": "royal",
+      "name": "Captain's Crown",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-captaincy"
+    },
+    {
+      "design": "royal",
+      "name": "Rulebook",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-rules"
+    },
+    {
+      "design": "matchday",
+      "name": "Home",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-home"
+    },
+    {
+      "design": "matchday",
+      "name": "Current GW Rankings",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-standings"
+    },
+    {
+      "design": "matchday",
+      "name": "Manager of the Week",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-mow"
+    },
+    {
+      "design": "matchday",
+      "name": "Manager of the Month",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-mom"
+    },
+    {
+      "design": "matchday",
+      "name": "King of the Ring & First Centurion",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-king"
+    },
+    {
+      "design": "matchday",
+      "name": "Knock Out Contest",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-knockout"
+    },
+    {
+      "design": "matchday",
+      "name": "Champions Wall",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-champions"
+    },
+    {
+      "design": "matchday",
+      "name": "Captain's Crown",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-captaincy"
+    },
+    {
+      "design": "matchday",
+      "name": "Rulebook",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-rules"
+    },
+    {
+      "design": "clubhouse",
+      "name": "Home",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-home"
+    },
+    {
+      "design": "clubhouse",
+      "name": "Current GW Rankings",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-standings"
+    },
+    {
+      "design": "clubhouse",
+      "name": "Manager of the Week",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-mow"
+    },
+    {
+      "design": "clubhouse",
+      "name": "Manager of the Month",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-mom"
+    },
+    {
+      "design": "clubhouse",
+      "name": "King of the Ring & First Centurion",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-king"
+    },
+    {
+      "design": "clubhouse",
+      "name": "Knock Out Contest",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-knockout"
+    },
+    {
+      "design": "clubhouse",
+      "name": "Champions Wall",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-champions"
+    },
+    {
+      "design": "clubhouse",
+      "name": "Captain's Crown",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-captaincy"
+    },
+    {
+      "design": "clubhouse",
+      "name": "Rulebook",
+      "hasContent": true,
+      "overflow": false,
+      "panel": "panel-rules"
+    }
+  ],
+  "responsive": [
+    {
+      "theme": "royal",
+      "size": "tablet",
+      "bodyOverflow": false,
+      "homeOverflow": false,
+      "width": 766
+    },
+    {
+      "theme": "matchday",
+      "size": "tablet",
+      "bodyOverflow": false,
+      "homeOverflow": false,
+      "width": 766
+    },
+    {
+      "theme": "clubhouse",
+      "size": "tablet",
+      "bodyOverflow": false,
+      "homeOverflow": false,
+      "width": 766
+    },
+    {
+      "theme": "royal",
+      "size": "mobile",
+      "bodyOverflow": false,
+      "homeOverflow": false,
+      "width": 388
+    },
+    {
+      "theme": "matchday",
+      "size": "mobile",
+      "bodyOverflow": false,
+      "homeOverflow": false,
+      "width": 388
+    },
+    {
+      "theme": "clubhouse",
+      "size": "mobile",
+      "bodyOverflow": false,
+      "homeOverflow": false,
+      "width": 388
+    },
+    {
+      "theme": "royal",
+      "size": "narrow",
+      "bodyOverflow": false,
+      "homeOverflow": false,
+      "width": 310
+    },
+    {
+      "theme": "matchday",
+      "size": "narrow",
+      "bodyOverflow": false,
+      "homeOverflow": false,
+      "width": 310
+    },
+    {
+      "theme": "clubhouse",
+      "size": "narrow",
+      "bodyOverflow": false,
+      "homeOverflow": false,
+      "width": 310
+    }
+  ],
+  "interactions": {
+    "rankingSort": true,
+    "captaincyDialog": true,
+    "mobileMenu": true
+  },
+  "limitations": [
+    "No populated knockout bracket snapshot is available. Local feeds cover different saved gameweeks."
+  ]
+}

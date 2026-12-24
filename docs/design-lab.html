@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poky FPL · Design Lab</title>
+<style>
+  * { box-sizing: border-box; }
+  body { height: 100dvh; overflow: hidden; display: flex; flex-direction: column; margin: 0; background: #e8e8e5; color: #202520; font: 14px/1.5 system-ui, sans-serif; }
+  [hidden] { display: none !important; }
+  button, a { font: inherit; }
+  button { cursor: pointer; }
+  .lab-header { flex: 0 0 auto; padding: 18px 28px; background: #fafbf8; border-bottom: 1px solid #d1d5cd; }
+  .lab-top { display: flex; gap: 20px; align-items: center; justify-content: space-between; }
+  .lab-title { margin: 0; font-size: 20px; letter-spacing: -.5px; }
+  .lab-title span { color: #666e62; font-weight: 400; }
+  .lab-original { color: #44523d; text-underline-offset: 4px; }
+  .lab-controls { display: flex; align-items: stretch; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+  .concept { display: grid; grid-template-columns: 12px 1fr; gap: 0 10px; padding: 10px 14px; border: 1px solid #d0d5cb; background: transparent; border-radius: 8px; color: #303a2c; text-align: left; }
+  .concept[aria-pressed=true] { border-color: #303a2c; background: #eef1e9; box-shadow: 0 0 0 1px #303a2c; }
+  .swatch { grid-row: span 2; align-self: center; height: 26px; border-radius: 3px; }
+  .concept strong { font-size: 13px; }
+  .concept small { font-size: 11px; color: #66705f; }
+  .sizes { display: flex; margin-left: auto; align-items: center; gap: 4px; }
+  .size { border: 0; padding: 9px 12px; border-radius: 6px; background: transparent; color: #53604d; }
+  .size[aria-pressed=true] { background: #303a2c; color: white; }
+  .lab-description { margin: 12px 0 0; font-size: 12px; color: #5d6756; }
+  .preview-stage { flex: 1; min-height: 0; padding: 20px; display: flex; justify-content: center; }
+  iframe { display: block; width: 100%; height: 100%; min-height: 0; border: 1px solid #c9cfc2; border-radius: 10px; background: #fff; box-shadow: 0 10px 35px #28341d14; transition: width 220ms ease; }
+  #previewStatus { padding: 30px; }
+  :focus-visible { outline: 3px solid #576a44; outline-offset: 3px; }
+  @media(max-width:700px) { .lab-header {padding:14px;} .lab-top {gap:10px;} .lab-title {font-size:16px;} .lab-original {font-size:11px;} .lab-controls {gap:8px;} .concept {padding:8px; flex:1;} .concept small {display:none;} .sizes {width:100%; margin:0;} .preview-stage {padding:8px;} iframe {height:100%;} }
+  @media(prefers-reduced-motion:reduce) { iframe {transition:none;} }
+</style>
+</head>
+<body>
+<header class="lab-header">
+  <div class="lab-top"><h1 class="lab-title">Poky FPL <span>/ Design Lab</span></h1><a class="lab-original" href="index.html" target="_blank" rel="noopener">Open current site ↗</a></div>
+  <div class="lab-controls" aria-label="Design concepts">
+    <button class="concept" data-theme="royal" aria-pressed="true"><span class="swatch" style="background:#3d1268"></span><strong>Royal Broadcast</strong><small>Recommended · purple &amp; gold</small></button>
+    <button class="concept" data-theme="matchday" aria-pressed="false"><span class="swatch" style="background:#137968"></span><strong>Matchday Dark</strong><small>Charcoal &amp; mint · compact</small></button>
+    <button class="concept" data-theme="clubhouse" aria-pressed="false"><span class="swatch" style="background:#c7dbb1"></span><strong>Clubhouse Light</strong><small>Ivory &amp; forest · editorial</small></button>
+    <div class="sizes" aria-label="Preview width"><button class="size" data-width="100%" aria-pressed="true">Desktop</button><button class="size" data-width="768px" aria-pressed="false">Tablet</button><button class="size" data-width="390px" aria-pressed="false">Mobile</button></div>
+  </div>
+  <p class="lab-description" id="description" aria-live="polite">Royal Broadcast: your award-poster identity, carried through every page. Try the navigation, rankings, trophies and manager dialogs. Uses saved local snapshots.</p>
+</header>
+<main class="preview-stage"><p id="previewStatus" role="status">Loading the site preview…</p><iframe id="preview" title="Interactive FPL design preview" hidden></iframe></main>
+<script>
+const preview = document.getElementById('preview');
+const descriptions = {
+  royal: 'Royal Broadcast: your award-poster identity, carried through every page. Try the navigation, rankings, trophies and manager dialogs. Uses saved local snapshots.',
+  matchday: 'Matchday Dark: a score-first dashboard with a desktop side rail, compact tables and mint highlights. Use Mobile to test the menu.',
+  clubhouse: 'Clubhouse Light: a football annual with an editorial title, forest-green navigation and clean, spacious standings.'
+};
+let theme = new URLSearchParams(location.search).get('theme') || 'royal';
+if (!Object.hasOwn(descriptions, theme)) theme = 'royal';
+function selectTheme(value) {
+  theme = value;
+  document.querySelectorAll('[data-theme]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.theme === theme)));
+  document.getElementById('description').textContent = descriptions[theme];
+  if (preview.contentDocument?.documentElement) {
+    preview.contentDocument.documentElement.dataset.design = theme;
+    preview.contentDocument.documentElement.dataset.bsTheme = theme === 'matchday' ? 'dark' : 'light';
+  }
+  const url = new URL(location.href); url.searchParams.set('theme', theme); history.replaceState(null, '', url);
+}
+document.querySelectorAll('[data-theme]').forEach(button => button.addEventListener('click', () => selectTheme(button.dataset.theme)));
+document.querySelectorAll('[data-width]').forEach(button => button.addEventListener('click', () => {
+  preview.style.width = button.dataset.width;
+  document.querySelectorAll('[data-width]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+}));
+(async () => {
+  try {
+    const response = await fetch('index.html');
+    if (!response.ok) throw new Error('Site could not be loaded');
+    const source = await response.text();
+    const base = new URL('./', location.href).href;
+    const stylesheet = new URL('design-lab.css', base).href;
+    const markup = source.replace('<head>', `<head><base href="${base}">`).replace('</head>', `<link rel="stylesheet" href="${stylesheet}"></head>`).replace(/<html\b[^>]*>/, `<html lang="en" data-bs-theme="${theme === 'matchday' ? 'dark' : 'light'}" data-design="${theme}">`);
+    preview.addEventListener('load', () => {
+      selectTheme(theme);
+      document.getElementById('previewStatus').hidden = true;
+      preview.hidden = false;
+    });
+    preview.srcdoc = markup;
+  } catch (error) {
+    document.getElementById('previewStatus').textContent = 'Open this preview through the local server: python3 tools/preview_designs.py, then http://127.0.0.1:8765/design-lab.html';
+  }
+})();
+selectTheme(theme);
+</script>
+</body>
+</html>

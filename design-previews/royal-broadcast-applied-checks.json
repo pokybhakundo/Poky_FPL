@@ -1,0 +1,105 @@
+{
+  "pages": [
+    {
+      "page": "Home",
+      "content": true,
+      "id": "panel-home",
+      "overflow": false
+    },
+    {
+      "page": "Current GW Rankings",
+      "content": true,
+      "id": "panel-standings",
+      "overflow": false
+    },
+    {
+      "page": "Manager of the Week",
+      "content": true,
+      "id": "panel-mow",
+      "overflow": false
+    },
+    {
+      "page": "Manager of the Month",
+      "content": true,
+      "id": "panel-mom",
+      "overflow": false
+    },
+    {
+      "page": "King of the Ring & First Centurion",
+      "content": true,
+      "id": "panel-king",
+      "overflow": false
+    },
+    {
+      "page": "Knock Out Contest",
+      "content": true,
+      "id": "panel-knockout",
+      "overflow": false
+    },
+    {
+      "page": "Champions Wall",
+      "content": true,
+      "id": "panel-champions",
+      "overflow": false
+    },
+    {
+      "page": "Captain's Crown",
+      "content": true,
+      "id": "panel-captaincy",
+      "overflow": false
+    },
+    {
+      "page": "Rulebook",
+      "content": true,
+      "id": "panel-rules",
+      "overflow": false
+    }
+  ],
+  "responsive": [
+    {
+      "requested": {
+        "width": 1024,
+        "height": 900
+      },
+      "bodyOverflow": false,
+      "homeOverflow": false,
+      "width": 1024
+    },
+    {
+      "requested": {
+        "width": 768,
+        "height": 900
+      },
+      "bodyOverflow": false,
+      "homeOverflow": false,
+      "width": 768
+    },
+    {
+      "requested": {
+        "width": 320,
+        "height": 900
+      },
+      "bodyOverflow": false,
+      "homeOverflow": false,
+      "width": 320
+    }
+  ],
+  "interactions": {
+    "keyboardTabs": true,
+    "rankSort": true,
+    "leagueSwitch": true,
+    "managerProfile": true,
+    "captaincyDetails": true,
+    "mobileMenu": true,
+    "captainPie": true,
+    "ownershipBars": true
+  },
+  "mobileChart": {
+    "width": 272,
+    "scrollWidth": 272
+  },
+  "console": [],
+  "limitations": [
+    "Knockout has no populated local bracket snapshot; its empty state was checked. Saved feeds cover different gameweeks."
+  ]
+}

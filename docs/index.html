@@ -1,19 +1,19 @@
 <!doctype html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en" data-bs-theme="light">
 <head>
 <meta charset="utf-8" />
 <title>Poky भकुण्डो FPL 2026/27</title>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="description" content="Live knockout bracket, contest standings, and Hall of Fame for the Poky भकुण्डो Fantasy Premier League leagues." />
-<meta name="theme-color" content="#08111f" />
+<meta name="theme-color" content="#f4f1f8" />
 <meta property="og:title" content="Poky भकुण्डो FPL 2026/27" />
 <meta property="og:description" content="Live knockout bracket, contest standings, and Hall of Fame." />
 <meta property="og:image" content="LOGO.jpeg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet" />
-<!-- Bootstrap supplies the shared component and utility layer. The local
-     theme below maps those components to the Poky matchday palette. -->
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700;800&family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet" />
+<!-- Bootstrap supplies shared components and utilities. The styles below
+     establish component structure; royal-broadcast.css sets the site theme. -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
 <style>
   :root {
@@ -1674,6 +1674,7 @@
     }
   }
 </style>
+<link rel="stylesheet" href="royal-broadcast.css?v=20261224" />
 </head>
 <body>
   <div class="site-header">
@@ -3133,13 +3134,18 @@ function chipPillHTML(chip) {
   return `<span class="chip-pill ${meta.cls}" title="${escapeHTML(meta.title)} — GW${chip.gw}">${meta.label} <span class="contest-meta">GW${chip.gw}</span></span>`;
 }
 
-const CATEGORICAL_COLORS = ['#3987e5', '#d95926', '#199e70', '#c98500', '#d55181', '#008300'];
-const PLOTLY_BASE_LAYOUT = {
-  paper_bgcolor: 'rgba(0,0,0,0)',
-  plot_bgcolor: 'rgba(0,0,0,0)',
-  font: { family: 'Barlow, sans-serif', color: '#9fb2c8', size: 12 },
-  margin: { l: 44, r: 16, t: 12, b: 36 },
-};
+const CATEGORICAL_COLORS = ['#5b2687', '#875c08', '#316342', '#ad2854', '#315f8c', '#72578b'];
+function themeColor(name) {
+  return getComputedStyle(document.documentElement).getPropertyValue(`--${name}`).trim();
+}
+function plotlyBaseLayout() {
+  return {
+    paper_bgcolor: 'rgba(0,0,0,0)',
+    plot_bgcolor: 'rgba(0,0,0,0)',
+    font: { family: 'Barlow, sans-serif', color: themeColor('sub'), size: 12 },
+    margin: { l: 44, r: 16, t: 12, b: 36 },
+  };
+}
 // Charts inside the popup dialog get an explicit width computed once at
 // render time, with responsive/auto-resize turned off -- letting Plotly's
 // own ResizeObserver chase the dialog's size caused it to occasionally
@@ -3147,7 +3153,7 @@ const PLOTLY_BASE_LAYOUT = {
 const DIALOG_CHART_CONFIG = { displayModeBar: false, responsive: false };
 function dialogChartWidth() {
   // 44 = dialog padding; 16 more for .trend-chart-wrap's padding + border
-  return Math.max(260, chartDialog.clientWidth - 60);
+  return Math.max(180, chartDialog.clientWidth - 60);
 }
 
 function renderCaptainPie(slices, containerId) {
@@ -3165,22 +3171,24 @@ function renderCaptainPie(slices, containerId) {
     type: 'pie',
     labels: slices.map((s) => s.label),
     values: slices.map((s) => s.value),
-    marker: { colors: slices.map((s) => s.color), line: { color: '#13243b', width: 2 } },
+    marker: { colors: slices.map((s) => s.color), line: { color: themeColor('card'), width: 2 } },
     text: slices.map((s) => s.detail),
     hovertemplate: '%{label} — %{text}<extra></extra>',
     textinfo: narrow ? 'percent' : 'label+percent',
     textposition: narrow ? 'inside' : 'auto',
     automargin: !narrow,
-    textfont: { color: '#f7fafc', size: narrow ? 11 : 13 },
+    textfont: { size: narrow ? 11 : 13 },
+    insidetextfont: { color: '#fff' },
+    outsidetextfont: { color: themeColor('text') },
   }], {
-    ...PLOTLY_BASE_LAYOUT,
+    ...plotlyBaseLayout(),
     width,
     height: narrow ? width + 30 + slices.length * 20 : Math.max(500, 160 + slices.length * 30),
     margin: narrow ? { l: 10, r: 10, t: 10, b: 10 } : { l: 70, r: 70, t: 50, b: 50 },
     showlegend: true,
     legend: narrow
-      ? { font: { color: '#9fb2c8', size: 11 }, orientation: 'h', x: 0.5, xanchor: 'center', y: -0.02, yanchor: 'top' }
-      : { font: { color: '#9fb2c8' }, orientation: 'v' },
+      ? { font: { color: themeColor('sub'), size: 11 }, orientation: 'h', x: 0.5, xanchor: 'center', y: -0.02, yanchor: 'top' }
+      : { font: { color: themeColor('sub') }, orientation: 'v' },
   }, DIALOG_CHART_CONFIG);
 }
 
@@ -3215,18 +3223,18 @@ function renderOwnedPlayersChart() {
     orientation: 'h',
     x: ordered.map((p) => p.pct),
     y: ordered.map((p) => p.name),
-    marker: { color: '#5b8def' },
+    marker: { color: themeColor('accent') },
     text: ordered.map((p) => `${p.pct.toFixed(0)}%`),
     textposition: 'outside',
-    textfont: { color: '#f1f5f9' },
+    textfont: { color: themeColor('text') },
     hoverinfo: 'none',
   }], {
-    ...PLOTLY_BASE_LAYOUT,
+    ...plotlyBaseLayout(),
     width: dialogChartWidth(),
     height: 90 + top.length * 36,
     margin: { l: 10, r: 50, t: 10, b: 40 },
-    xaxis: { title: 'Owned by (%)', range: [0, 112], gridcolor: 'rgba(91,134,181,0.22)', color: '#9fb2c8' },
-    yaxis: { color: '#9fb2c8', automargin: true },
+    xaxis: { title: 'Owned by (%)', range: [0, 112], gridcolor: themeColor('card-border'), color: themeColor('sub') },
+    yaxis: { color: themeColor('sub'), automargin: true },
   }, { ...DIALOG_CHART_CONFIG, staticPlot: true }); // all 15 bars already show their %, so no tap/hover interaction
 }
 
