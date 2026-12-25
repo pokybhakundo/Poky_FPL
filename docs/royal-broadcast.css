@@ -308,18 +308,11 @@ html .profile-dialog { border:0; border-top:6px solid var(--accent) }
 html .profile-dialog::backdrop { background:#101c2ebd }
 html .profile-close { background:var(--navy); color:white }
 
-/* Latest results and season awards */
-.featured-winner,html .award-card,html .hof-podium {
+/* Season awards */
+html .award-card,html .hof-podium {
   color:white; background:var(--award-surface); box-shadow:var(--panel-shadow);
   border:0; border-radius:14px; overflow:hidden;
 }
-.featured-winner { display:grid; grid-template-columns:20% 55% 25%; align-items:center; text-align:center; margin-bottom:22px }
-.featured-winner .home-hero-trophy { max-width:248px }
-.featured-copy { margin:16px 0; border-inline:2px solid var(--gold); padding:0 6%; overflow-wrap:anywhere; font-size:clamp(16px,1.7vw,26px) }
-.featured-period { font-weight:800; text-transform:uppercase; font-size:.85em }
-.featured-copy .home-hero-name { display:block; margin:10px 0; font-size:clamp(26px,3.3vw,52px); line-height:1.2 }
-.featured-score { font-weight:800; font-style:italic; font-size:clamp(16px,2vw,30px) }
-.featured-score strong { font-size:2.8em }
 html .award-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; max-width:none }
 html .award-card {
   --award-color:var(--gold); --award-rgb:229,188,115;
@@ -384,11 +377,6 @@ html .match-box .team.winner,html .mobile-team.winner { background:#e5bc7333; bo
   html .contest-table .hof-name { font-size:14px; overflow-wrap:anywhere }
   html .contest-table .badge { margin:4px 0 0; display:block; width:max-content; margin-inline:auto }
   html .contest-rule,html .champ-wall-note { font-size:13px; margin-bottom:14px }
-  .featured-winner { grid-template-columns:30% 70%; padding:12px 0; margin-bottom:14px }
-  .featured-copy { margin:0; border-right:0; padding:0 8px; font-size:15px }
-  .featured-copy .home-hero-name { font-size:clamp(19px,5vw,26px); padding:5px 10px }
-  .featured-score { grid-column:1/-1; border-top:1px solid #ffffff40; margin-top:12px; padding-top:8px }
-  .featured-score strong { font-size:30px }
   html .hof-grid,html .hof-collapse .hof-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
   html .hof-card .hof-name { white-space:normal; overflow-wrap:anywhere }
   html .rules-card h4 { font-size:18px }
@@ -405,3 +393,17 @@ html .bracket-empty::before {
 }
 html .bracket-empty strong { color:var(--gold); font-size:clamp(22px,2.4vw,36px); text-wrap:balance }
 html .bracket-empty span { font-size:16px }
+
+/* Align the crest with the space before the stadium wordmark. */
+.home-crest {
+  display:none;
+  position:absolute;
+  left:1%;
+  width:9%;
+  height:auto;
+  clip-path:circle(42% at 49.6% 51.4%);
+}
+body:has(#panel-home.active) .home-crest { display:block }
+@media(max-width:640px) {
+  .home-crest { left:1.8%; width:17% }
+}

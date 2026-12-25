@@ -1575,10 +1575,11 @@
     }
   }
 </style>
-<link rel="stylesheet" href="royal-broadcast.css?v=20261224d" />
+<link rel="stylesheet" href="royal-broadcast.css?v=20261224e" />
 </head>
 <body>
   <div class="site-header">
+    <img class="home-crest" src="logo.png" alt="Poky भकुण्डो FPL crest" width="728" height="728" />
     <button type="button" id="navToggle" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainTabs">
       <span></span><span></span><span></span>
     </button>
@@ -3495,17 +3496,6 @@ function renderWinnerHistory(rows, kind) {
   const monthly = kind === 'mom';
   const title = monthly ? 'Manager of the Month' : 'Manager of the Week';
   const period = row => monthly ? escapeHTML(row.label) : `GW ${row.gw}`;
-  const latest = rows.at(-1);
-  const feature = latest?.winners?.length ? `
-    <article class="featured-winner">
-      <span class="home-hero-trophy" aria-hidden="true"></span>
-      <div class="featured-copy">
-        <div class="featured-period">${period(latest)}${latest.provisional ? ' · Provisional' : ''}${latest.shared ? ' · Shared' : ''}</div>
-        <strong class="home-hero-name">${homeWinnerNamesHTML(latest.winners, 'manager')}</strong>
-        <em>${homeWinnerNamesHTML(latest.winners, 'team_name')}</em>
-      </div>
-      <div class="featured-score"><strong>${latest.points ?? '—'}</strong> PTS</div>
-    </article>` : '';
   const body = rows.map(row => `
     <tr>
       <td>${period(row)}
@@ -3519,7 +3509,6 @@ function renderWinnerHistory(rows, kind) {
   document.getElementById(kind + 'Content').innerHTML = `
     <h2 class="section-title">${title}</h2>
     <p class="contest-rule"><button type="button" class="contest-rules-link">View contest rules →</button></p>
-    ${feature}
     <table class="table table-dark table-hover align-middle contest-table">
       <thead><tr><th>${monthly ? 'Month' : 'Gameweek'}</th><th>Winner</th><th>Points</th></tr></thead>
       <tbody>${body || '<tr><td colspan="3" class="empty">Awaiting results</td></tr>'}</tbody>
