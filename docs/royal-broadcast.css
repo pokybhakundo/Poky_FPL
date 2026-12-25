@@ -405,14 +405,13 @@ html .bracket-empty span { font-size:16px }
 
 /* Align the crest with the space before the stadium wordmark. */
 .home-crest {
-  display:none;
+  display:block;
   position:absolute;
   left:1%;
   width:9%;
   height:auto;
   clip-path:circle(42% at 49.6% 51.4%);
 }
-body:has(#panel-home.active) .home-crest { display:block }
 @media(max-width:640px) {
   .home-crest { left:1.8%; width:17% }
 }
