@@ -342,7 +342,16 @@ html .contest-grid .contest-card { padding:0; overflow:hidden; min-width:0 }
 html .contest-grid .contest-table { border-radius:0; box-shadow:none }
 html .contest-grid .contest-table :is(td,th) { padding:11px 6px; overflow-wrap:anywhere; font-size:13px }
 html .contest-grid .contest-table th { background:var(--accent); border:0 }
-html .champ-cluster-heading { font-weight:800; border-left:4px solid var(--accent); padding-left:12px }
+html .champ-cluster-heading {
+  display:flex; align-items:center; justify-content:center; gap:3vw;
+  margin:0 auto 18px; text-align:center; font:800 clamp(20px,2.4vw,32px)/1.1 var(--body-font);
+  border-left:0; padding-left:0;
+}
+html .champ-cluster-heading::before,html .champ-cluster-heading::after {
+  content:""; height:3px; flex:1; border-radius:2px; max-width:140px;
+  background:linear-gradient(90deg,transparent,var(--accent) 80%);
+}
+html .champ-cluster-heading::after { transform:rotate(180deg) }
 html .champ-group-note { margin:12px }
 html .rules-card,html .contest-grid .contest-card { border:0; box-shadow:var(--panel-shadow); overflow:hidden }
 html .rules-card .card-body { padding:0 20px 20px }
