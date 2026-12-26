@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:15:29.803961+00:00",
+  "generated_at": "2026-12-26T16:20:26.914956+00:00",
   "form": {
     "gws": [
       12,
@@ -362,21 +362,6 @@
       ]
     },
     {
-      "entry_id": 2310055,
-      "team_name": "NetSix&Chill FC",
-      "manager": "Sabin Shrestha",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 14
-        }
-      ]
-    },
-    {
       "entry_id": 75325,
       "team_name": "CuledBarca",
       "manager": "Kaushal Raj Ghimire",
@@ -392,6 +377,21 @@
         {
           "name": "bboost",
           "gw": 17
+        }
+      ]
+    },
+    {
+      "entry_id": 2310055,
+      "team_name": "NetSix&Chill FC",
+      "manager": "Sabin Shrestha",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 14
         }
       ]
     },
@@ -738,29 +738,6 @@
       ]
     },
     {
-      "entry_id": 165293,
-      "team_name": "Power",
-      "manager": "Arjun Prasai",
-      "chips": [
-        {
-          "name": "freehit",
-          "gw": 4
-        },
-        {
-          "name": "wildcard",
-          "gw": 7
-        },
-        {
-          "name": "bboost",
-          "gw": 13
-        },
-        {
-          "name": "3xc",
-          "gw": 16
-        }
-      ]
-    },
-    {
       "entry_id": 2659214,
       "team_name": "Yoro Wizard Harry",
       "manager": "Aayush Jha",
@@ -803,6 +780,29 @@
       ]
     },
     {
+      "entry_id": 165293,
+      "team_name": "Power",
+      "manager": "Arjun Prasai",
+      "chips": [
+        {
+          "name": "freehit",
+          "gw": 4
+        },
+        {
+          "name": "wildcard",
+          "gw": 7
+        },
+        {
+          "name": "bboost",
+          "gw": 13
+        },
+        {
+          "name": "3xc",
+          "gw": 16
+        }
+      ]
+    },
+    {
       "entry_id": 1966921,
       "team_name": "FalamBottleKagaj",
       "manager": "Rijan Bajagain",
@@ -837,25 +837,6 @@
       ]
     },
     {
-      "entry_id": 1955412,
-      "team_name": "MAGA",
-      "manager": "MESSI GOAT",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 9
-        },
-        {
-          "name": "freehit",
-          "gw": 14
-        }
-      ]
-    },
-    {
       "entry_id": 558137,
       "team_name": "Morethrillesschill11",
       "manager": "Rajiv Bhandari",
@@ -875,6 +856,25 @@
         {
           "name": "bboost",
           "gw": 17
+        }
+      ]
+    },
+    {
+      "entry_id": 1955412,
+      "team_name": "MAGA",
+      "manager": "MESSI GOAT",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "wildcard",
+          "gw": 9
+        },
+        {
+          "name": "freehit",
+          "gw": 14
         }
       ]
     },
@@ -975,30 +975,6 @@
       ]
     },
     {
-      "entry_id": 2310055,
-      "team_name": "NetSix&Chill FC",
-      "manager": "Sabin Shrestha",
-      "starters": [
-        "Raya",
-        "De Cuyper",
-        "Ajer",
-        "Calafiori",
-        "Manzambi",
-        "Wirtz",
-        "Gro\u00df",
-        "Tavernier",
-        "Thiago",
-        "Isak",
-        "Haaland"
-      ],
-      "bench": [
-        "Austin",
-        "Hill",
-        "Barnes",
-        "van Ewijk"
-      ]
-    },
-    {
       "entry_id": 75325,
       "team_name": "CuledBarca",
       "manager": "Kaushal Raj Ghimire",
@@ -1020,6 +996,30 @@
         "Jo\u00e3o Pedro",
         "Van Hecke",
         "Calvert-Lewin"
+      ]
+    },
+    {
+      "entry_id": 2310055,
+      "team_name": "NetSix&Chill FC",
+      "manager": "Sabin Shrestha",
+      "starters": [
+        "Raya",
+        "De Cuyper",
+        "Ajer",
+        "Calafiori",
+        "Manzambi",
+        "Wirtz",
+        "Gro\u00df",
+        "Tavernier",
+        "Thiago",
+        "Isak",
+        "Haaland"
+      ],
+      "bench": [
+        "Austin",
+        "Hill",
+        "Barnes",
+        "van Ewijk"
       ]
     },
     {
@@ -1455,30 +1455,6 @@
       ]
     },
     {
-      "entry_id": 165293,
-      "team_name": "Power",
-      "manager": "Arjun Prasai",
-      "starters": [
-        "Verbruggen",
-        "Jacquet",
-        "De Cuyper",
-        "Hall",
-        "Rogers",
-        "Gro\u00df",
-        "Szoboszlai",
-        "Mbeumo",
-        "Haaland",
-        "N.Jackson",
-        "Isak"
-      ],
-      "bench": [
-        "Kinsky",
-        "Coyle",
-        "Rudoni",
-        "Thomas"
-      ]
-    },
-    {
       "entry_id": 2659214,
       "team_name": "Yoro Wizard Harry",
       "manager": "Aayush Jha",
@@ -1524,6 +1500,30 @@
         "Gabriel",
         "\u00d8degaard",
         "Wirtz"
+      ]
+    },
+    {
+      "entry_id": 165293,
+      "team_name": "Power",
+      "manager": "Arjun Prasai",
+      "starters": [
+        "Verbruggen",
+        "Jacquet",
+        "De Cuyper",
+        "Hall",
+        "Rogers",
+        "Gro\u00df",
+        "Szoboszlai",
+        "Mbeumo",
+        "Haaland",
+        "N.Jackson",
+        "Isak"
+      ],
+      "bench": [
+        "Kinsky",
+        "Coyle",
+        "Rudoni",
+        "Thomas"
       ]
     },
     {
@@ -1623,30 +1623,6 @@
       ]
     },
     {
-      "entry_id": 1955412,
-      "team_name": "MAGA",
-      "manager": "MESSI GOAT",
-      "starters": [
-        "Suzuki",
-        "Calafiori",
-        "Konsa",
-        "Silva",
-        "Gibbs-White",
-        "Manzambi",
-        "Gro\u00df",
-        "Tavernier",
-        "Enzo",
-        "Isak",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Kinsky",
-        "Evanilson",
-        "Lewis",
-        "Van Hecke"
-      ]
-    },
-    {
       "entry_id": 558137,
       "team_name": "Morethrillesschill11",
       "manager": "Rajiv Bhandari",
@@ -1668,6 +1644,30 @@
         "Van de Ven",
         "Kayode",
         "Rayan"
+      ]
+    },
+    {
+      "entry_id": 1955412,
+      "team_name": "MAGA",
+      "manager": "MESSI GOAT",
+      "starters": [
+        "Suzuki",
+        "Calafiori",
+        "Konsa",
+        "Silva",
+        "Gibbs-White",
+        "Manzambi",
+        "Gro\u00df",
+        "Tavernier",
+        "Enzo",
+        "Isak",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Kinsky",
+        "Evanilson",
+        "Lewis",
+        "Van Hecke"
       ]
     },
     {
@@ -1754,9 +1754,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 2310055,
-        "team_name": "NetSix&Chill FC",
-        "manager": "Sabin Shrestha",
+        "entry_id": 75325,
+        "team_name": "CuledBarca",
+        "manager": "Kaushal Raj Ghimire",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1764,9 +1764,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 75325,
-        "team_name": "CuledBarca",
-        "manager": "Kaushal Raj Ghimire",
+        "entry_id": 2310055,
+        "team_name": "NetSix&Chill FC",
+        "manager": "Sabin Shrestha",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1954,16 +1954,6 @@
         "contribution": 0
       },
       {
-        "entry_id": 165293,
-        "team_name": "Power",
-        "manager": "Arjun Prasai",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 2659214,
         "team_name": "Yoro Wizard Harry",
         "manager": "Aayush Jha",
@@ -1977,6 +1967,16 @@
         "entry_id": 2546180,
         "team_name": "Pharaoh's Team",
         "manager": "Don theGod",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 165293,
+        "team_name": "Power",
+        "manager": "Arjun Prasai",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -2024,21 +2024,21 @@
         "contribution": 0
       },
       {
-        "entry_id": 1955412,
-        "team_name": "MAGA",
-        "manager": "MESSI GOAT",
-        "element_id": 379,
-        "player_name": "Isak",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 558137,
         "team_name": "Morethrillesschill11",
         "manager": "Rajiv Bhandari",
         "element_id": 154,
         "player_name": "Palmer",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 1955412,
+        "team_name": "MAGA",
+        "manager": "MESSI GOAT",
+        "element_id": 379,
+        "player_name": "Isak",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
@@ -2101,12 +2101,12 @@
         "points": 0
       },
       {
-        "player_name": "Isak",
+        "player_name": "Palmer",
         "count": 1,
         "points": 0
       },
       {
-        "player_name": "Palmer",
+        "player_name": "Isak",
         "count": 1,
         "points": 0
       }
