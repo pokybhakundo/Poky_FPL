@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-26T21:20:23.691161+00:00",
+  "generated_at": "2026-12-26T21:25:21.836297+00:00",
   "next_deadline": "2026-12-29T18:00:00Z",
   "current_gw": 17,
   "current_gw_finalized": false,
@@ -235,14 +235,14 @@
     },
     {
       "gw": 17,
-      "points": 72,
+      "points": 75,
       "shared": false,
       "provisional": true,
       "winners": [
         {
-          "entry_id": 2546180,
-          "team_name": "Pharaoh's Team",
-          "manager": "Don theGod"
+          "entry_id": 75325,
+          "team_name": "CuledBarca",
+          "manager": "Kaushal Raj Ghimire"
         }
       ]
     }
@@ -327,7 +327,7 @@
     {
       "month": "December",
       "label": "December",
-      "points": 360,
+      "points": 362,
       "shared": false,
       "provisional": true,
       "gameweeks": [
