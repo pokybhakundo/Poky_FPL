@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:00:45.618269+00:00",
+  "generated_at": "2026-12-26T15:05:22.366916+00:00",
   "form": {
     "gws": [
       12,
@@ -571,29 +571,6 @@
       ]
     },
     {
-      "entry_id": 969893,
-      "team_name": "Team Utthan",
-      "manager": "Anit Yadav",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "bboost",
-          "gw": 4
-        },
-        {
-          "name": "freehit",
-          "gw": 15
-        },
-        {
-          "name": "3xc",
-          "gw": 16
-        }
-      ]
-    },
-    {
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
@@ -624,6 +601,29 @@
         {
           "name": "freehit",
           "gw": 17
+        }
+      ]
+    },
+    {
+      "entry_id": 969893,
+      "team_name": "Team Utthan",
+      "manager": "Anit Yadav",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "bboost",
+          "gw": 4
+        },
+        {
+          "name": "freehit",
+          "gw": 15
+        },
+        {
+          "name": "3xc",
+          "gw": 16
         }
       ]
     },
@@ -1239,30 +1239,6 @@
       ]
     },
     {
-      "entry_id": 969893,
-      "team_name": "Team Utthan",
-      "manager": "Anit Yadav",
-      "starters": [
-        "Verbruggen",
-        "De Cuyper",
-        "Jacquet",
-        "Konsa",
-        "Calafiori",
-        "Wirtz",
-        "Gro\u00df",
-        "Palmer",
-        "Rogers",
-        "Haaland",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Kinsky",
-        "Evanilson",
-        "Silva",
-        "Tavernier"
-      ]
-    },
-    {
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
@@ -1308,6 +1284,30 @@
         "Ajer",
         "Lewis-Potter",
         "van Ewijk"
+      ]
+    },
+    {
+      "entry_id": 969893,
+      "team_name": "Team Utthan",
+      "manager": "Anit Yadav",
+      "starters": [
+        "Verbruggen",
+        "De Cuyper",
+        "Jacquet",
+        "Konsa",
+        "Calafiori",
+        "Wirtz",
+        "Gro\u00df",
+        "Palmer",
+        "Rogers",
+        "Haaland",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Kinsky",
+        "Evanilson",
+        "Silva",
+        "Tavernier"
       ]
     },
     {
@@ -1809,9 +1809,9 @@
         "manager": "Mohan S Madai",
         "element_id": 106,
         "player_name": "Thiago",
-        "points": 0,
+        "points": 1,
         "multiplier": 2,
-        "contribution": 0
+        "contribution": 2
       },
       {
         "entry_id": 36783,
@@ -1864,16 +1864,6 @@
         "contribution": 0
       },
       {
-        "entry_id": 969893,
-        "team_name": "Team Utthan",
-        "manager": "Anit Yadav",
-        "element_id": 40,
-        "player_name": "Rogers",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 254926,
         "team_name": "Vrum Vrummmmmm",
         "manager": "Mahesh Acharya",
@@ -1889,6 +1879,16 @@
         "manager": "Saujan Acharya",
         "element_id": 411,
         "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 969893,
+        "team_name": "Team Utthan",
+        "manager": "Anit Yadav",
+        "element_id": 40,
+        "player_name": "Rogers",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
@@ -1999,9 +1999,9 @@
         "manager": "Rijan Bajagain",
         "element_id": 106,
         "player_name": "Thiago",
-        "points": 0,
+        "points": 1,
         "multiplier": 2,
-        "contribution": 0
+        "contribution": 2
       },
       {
         "entry_id": 5917809,
@@ -2078,7 +2078,7 @@
       {
         "player_name": "Thiago",
         "count": 2,
-        "points": 0
+        "points": 1
       },
       {
         "player_name": "B.Fernandes",
@@ -5001,7 +5001,7 @@
         "entry_id": 464574,
         "team_name": "The Carrick Masters",
         "manager": "Mohan S Madai",
-        "total": 157,
+        "total": 159,
         "gws": {
           "1": {
             "points": 4,
@@ -5084,7 +5084,7 @@
             "is_tc": false
           },
           "17": {
-            "points": 0,
+            "points": 2,
             "player_name": "Thiago",
             "is_tc": false
           }
@@ -5094,7 +5094,7 @@
         "entry_id": 1966921,
         "team_name": "FalamBottleKagaj",
         "manager": "Rijan Bajagain",
-        "total": 157,
+        "total": 159,
         "gws": {
           "1": {
             "points": 4,
@@ -5177,7 +5177,7 @@
             "is_tc": false
           },
           "17": {
-            "points": 0,
+            "points": 2,
             "player_name": "Thiago",
             "is_tc": false
           }
