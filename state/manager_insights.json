@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:30:37.705026+00:00",
+  "generated_at": "2026-12-26T12:35:22.947865+00:00",
   "form": {
     "gws": [
       12,
@@ -761,25 +761,21 @@
       ]
     },
     {
-      "entry_id": 1966921,
-      "team_name": "FalamBottleKagaj",
-      "manager": "Rijan Bajagain",
+      "entry_id": 2546180,
+      "team_name": "Pharaoh's Team",
+      "manager": "Don theGod",
       "chips": [
         {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
+          "name": "3xc",
           "gw": 3
         },
         {
-          "name": "freehit",
-          "gw": 5
+          "name": "wildcard",
+          "gw": 7
         },
         {
-          "name": "3xc",
-          "gw": 7
+          "name": "bboost",
+          "gw": 17
         }
       ]
     },
@@ -807,21 +803,25 @@
       ]
     },
     {
-      "entry_id": 2546180,
-      "team_name": "Pharaoh's Team",
-      "manager": "Don theGod",
+      "entry_id": 1966921,
+      "team_name": "FalamBottleKagaj",
+      "manager": "Rijan Bajagain",
       "chips": [
         {
-          "name": "3xc",
-          "gw": 3
+          "name": "bboost",
+          "gw": 1
         },
         {
           "name": "wildcard",
-          "gw": 7
+          "gw": 3
         },
         {
-          "name": "bboost",
-          "gw": 17
+          "name": "freehit",
+          "gw": 5
+        },
+        {
+          "name": "3xc",
+          "gw": 7
         }
       ]
     },
@@ -1479,51 +1479,27 @@
       ]
     },
     {
-      "entry_id": 5917809,
-      "team_name": "Sanjeev's Team",
-      "manager": "Sanjeev Niroula",
+      "entry_id": 2546180,
+      "team_name": "Pharaoh's Team",
+      "manager": "Don theGod",
       "starters": [
-        "Raya",
-        "Calafiori",
-        "Mitchell",
-        "Davis",
-        "Palmer",
-        "B.Fernandes",
-        "Gro\u00df",
-        "Slater",
-        "Jo\u00e3o Pedro",
-        "Haaland",
-        "Delap"
-      ],
-      "bench": [
-        "Palmer",
-        "Gomez",
-        "Gu\u00e9hi",
-        "van Ewijk"
-      ]
-    },
-    {
-      "entry_id": 1966921,
-      "team_name": "FalamBottleKagaj",
-      "manager": "Rijan Bajagain",
-      "starters": [
-        "Trafford",
-        "Gabriel",
+        "Petrovi\u0107",
         "Vuskovic",
-        "De Cuyper",
+        "Calafiori",
+        "Jacquet",
+        "Egan",
         "Gro\u00df",
-        "Rogers",
-        "Barnes",
-        "Szoboszlai",
+        "McGinn",
         "Tavernier",
-        "Barry",
-        "Thiago"
+        "Haaland",
+        "N.Jackson",
+        "Calvert-Lewin"
       ],
       "bench": [
-        "Dubravka",
-        "Haaland",
-        "Silva",
-        "Muharemovi\u0107"
+        "Kinsky",
+        "Gabriel",
+        "\u00d8degaard",
+        "Wirtz"
       ]
     },
     {
@@ -1551,51 +1527,51 @@
       ]
     },
     {
-      "entry_id": 2546180,
-      "team_name": "Pharaoh's Team",
-      "manager": "Don theGod",
+      "entry_id": 1966921,
+      "team_name": "FalamBottleKagaj",
+      "manager": "Rijan Bajagain",
       "starters": [
-        "Petrovi\u0107",
+        "Trafford",
+        "Gabriel",
         "Vuskovic",
-        "Calafiori",
-        "Jacquet",
-        "Egan",
+        "De Cuyper",
         "Gro\u00df",
-        "McGinn",
+        "Rogers",
+        "Barnes",
+        "Szoboszlai",
         "Tavernier",
-        "Haaland",
-        "N.Jackson",
-        "Calvert-Lewin"
+        "Barry",
+        "Thiago"
       ],
       "bench": [
-        "Kinsky",
-        "Gabriel",
-        "\u00d8degaard",
-        "Wirtz"
+        "Dubravka",
+        "Haaland",
+        "Silva",
+        "Muharemovi\u0107"
       ]
     },
     {
-      "entry_id": 2017811,
-      "team_name": "HeavyMetal Areola",
-      "manager": "Aayush Palikhel",
+      "entry_id": 5917809,
+      "team_name": "Sanjeev's Team",
+      "manager": "Sanjeev Niroula",
       "starters": [
-        "Roefs",
-        "De Cuyper",
-        "Gabriel",
-        "Hill",
+        "Raya",
         "Calafiori",
-        "Rice",
-        "Wirtz",
-        "Neto",
+        "Mitchell",
+        "Davis",
+        "Palmer",
+        "B.Fernandes",
         "Gro\u00df",
-        "Evanilson",
-        "Haaland"
+        "Slater",
+        "Jo\u00e3o Pedro",
+        "Haaland",
+        "Delap"
       ],
       "bench": [
         "Palmer",
-        "Kostoulas",
-        "Tavernier",
-        "Justin"
+        "Gomez",
+        "Gu\u00e9hi",
+        "van Ewijk"
       ]
     },
     {
@@ -1620,6 +1596,30 @@
         "\u00d8degaard",
         "Maguire",
         "Calafiori"
+      ]
+    },
+    {
+      "entry_id": 2017811,
+      "team_name": "HeavyMetal Areola",
+      "manager": "Aayush Palikhel",
+      "starters": [
+        "Roefs",
+        "De Cuyper",
+        "Gabriel",
+        "Hill",
+        "Calafiori",
+        "Rice",
+        "Wirtz",
+        "Neto",
+        "Gro\u00df",
+        "Evanilson",
+        "Haaland"
+      ],
+      "bench": [
+        "Palmer",
+        "Kostoulas",
+        "Tavernier",
+        "Justin"
       ]
     },
     {
@@ -1964,9 +1964,19 @@
         "contribution": 0
       },
       {
-        "entry_id": 5917809,
-        "team_name": "Sanjeev's Team",
-        "manager": "Sanjeev Niroula",
+        "entry_id": 2546180,
+        "team_name": "Pharaoh's Team",
+        "manager": "Don theGod",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 2659214,
+        "team_name": "Yoro Wizard Harry",
+        "manager": "Aayush Jha",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1984,31 +1994,11 @@
         "contribution": 0
       },
       {
-        "entry_id": 2659214,
-        "team_name": "Yoro Wizard Harry",
-        "manager": "Aayush Jha",
+        "entry_id": 5917809,
+        "team_name": "Sanjeev's Team",
+        "manager": "Sanjeev Niroula",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
-        "entry_id": 2546180,
-        "team_name": "Pharaoh's Team",
-        "manager": "Don theGod",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
-        "entry_id": 2017811,
-        "team_name": "HeavyMetal Areola",
-        "manager": "Aayush Palikhel",
-        "element_id": 79,
-        "player_name": "Evanilson",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
@@ -2019,6 +2009,16 @@
         "manager": "Abhishek Jaiswal",
         "element_id": 40,
         "player_name": "Rogers",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 2017811,
+        "team_name": "HeavyMetal Areola",
+        "manager": "Aayush Palikhel",
+        "element_id": 79,
+        "player_name": "Evanilson",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
