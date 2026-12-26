@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-26T11:40:27.687744+00:00",
+  "generated_at": "2026-12-26T11:45:25.900265+00:00",
   "next_deadline": "2026-12-29T18:00:00Z",
   "current_gw": 17,
   "current_gw_finalized": false,
@@ -235,16 +235,10 @@
     },
     {
       "gw": 17,
-      "points": 114,
+      "points": 0,
       "shared": false,
       "provisional": true,
-      "winners": [
-        {
-          "entry_id": 1595343,
-          "team_name": "Janta Tanna Chahncha",
-          "manager": "Ankit Bhaukajee"
-        }
-      ]
+      "winners": []
     }
   ],
   "manager_of_the_month": [
@@ -327,7 +321,7 @@
     {
       "month": "December",
       "label": "December",
-      "points": 394,
+      "points": 303,
       "shared": false,
       "provisional": true,
       "gameweeks": [
