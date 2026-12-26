@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:15:39.925641+00:00",
+  "generated_at": "2026-12-26T18:20:28.894476+00:00",
   "form": {
     "gws": [
       12,
@@ -738,6 +738,29 @@
       ]
     },
     {
+      "entry_id": 165293,
+      "team_name": "Power",
+      "manager": "Arjun Prasai",
+      "chips": [
+        {
+          "name": "freehit",
+          "gw": 4
+        },
+        {
+          "name": "wildcard",
+          "gw": 7
+        },
+        {
+          "name": "bboost",
+          "gw": 13
+        },
+        {
+          "name": "3xc",
+          "gw": 16
+        }
+      ]
+    },
+    {
       "entry_id": 2659214,
       "team_name": "Yoro Wizard Harry",
       "manager": "Aayush Jha",
@@ -776,29 +799,6 @@
         {
           "name": "bboost",
           "gw": 17
-        }
-      ]
-    },
-    {
-      "entry_id": 165293,
-      "team_name": "Power",
-      "manager": "Arjun Prasai",
-      "chips": [
-        {
-          "name": "freehit",
-          "gw": 4
-        },
-        {
-          "name": "wildcard",
-          "gw": 7
-        },
-        {
-          "name": "bboost",
-          "gw": 13
-        },
-        {
-          "name": "3xc",
-          "gw": 16
         }
       ]
     },
@@ -1455,6 +1455,30 @@
       ]
     },
     {
+      "entry_id": 165293,
+      "team_name": "Power",
+      "manager": "Arjun Prasai",
+      "starters": [
+        "Verbruggen",
+        "Jacquet",
+        "De Cuyper",
+        "Hall",
+        "Rogers",
+        "Gro\u00df",
+        "Szoboszlai",
+        "Mbeumo",
+        "Haaland",
+        "N.Jackson",
+        "Isak"
+      ],
+      "bench": [
+        "Kinsky",
+        "Coyle",
+        "Rudoni",
+        "Thomas"
+      ]
+    },
+    {
       "entry_id": 2659214,
       "team_name": "Yoro Wizard Harry",
       "manager": "Aayush Jha",
@@ -1500,30 +1524,6 @@
         "Gabriel",
         "\u00d8degaard",
         "Wirtz"
-      ]
-    },
-    {
-      "entry_id": 165293,
-      "team_name": "Power",
-      "manager": "Arjun Prasai",
-      "starters": [
-        "Verbruggen",
-        "Jacquet",
-        "De Cuyper",
-        "Hall",
-        "Rogers",
-        "Gro\u00df",
-        "Szoboszlai",
-        "Mbeumo",
-        "Haaland",
-        "N.Jackson",
-        "Isak"
-      ],
-      "bench": [
-        "Kinsky",
-        "Coyle",
-        "Rudoni",
-        "Thomas"
       ]
     },
     {
@@ -1954,6 +1954,16 @@
         "contribution": 0
       },
       {
+        "entry_id": 165293,
+        "team_name": "Power",
+        "manager": "Arjun Prasai",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
         "entry_id": 2659214,
         "team_name": "Yoro Wizard Harry",
         "manager": "Aayush Jha",
@@ -1967,16 +1977,6 @@
         "entry_id": 2546180,
         "team_name": "Pharaoh's Team",
         "manager": "Don theGod",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
-        "entry_id": 165293,
-        "team_name": "Power",
-        "manager": "Arjun Prasai",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
