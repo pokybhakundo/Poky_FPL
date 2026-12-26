@@ -127,7 +127,7 @@ html .nav-pills .nav-link.active {
 :root {
   --navy: #101C2E;
   --gold: #E5BC73;
-  --stadium: url(stadium-sprite.png);
+  --stadium: url(stadium-sprite.webp);
   --edge: clamp(12px,2.2vw,36px);
 }
 html body { padding: 0; height: auto; min-height: 100dvh; overflow: auto; }
