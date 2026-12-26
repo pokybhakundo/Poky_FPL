@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:55:22.467747+00:00",
+  "generated_at": "2026-12-26T19:00:34.240445+00:00",
   "form": {
     "gws": [
       12,
@@ -1779,9 +1779,9 @@
         "manager": "Ankit Bhaukajee",
         "element_id": 366,
         "player_name": "Wirtz",
-        "points": 0,
+        "points": 1,
         "multiplier": 2,
-        "contribution": 0
+        "contribution": 2
       },
       {
         "entry_id": 3309536,
@@ -2093,7 +2093,7 @@
       {
         "player_name": "Wirtz",
         "count": 1,
-        "points": 0
+        "points": 1
       },
       {
         "player_name": "Evanilson",
@@ -3045,6 +3045,99 @@
         }
       },
       {
+        "entry_id": 1595343,
+        "team_name": "Janta Tanna Chahncha",
+        "manager": "Ankit Bhaukajee",
+        "total": 227,
+        "gws": {
+          "1": {
+            "points": 4,
+            "player_name": "Brobbey",
+            "is_tc": false
+          },
+          "14": {
+            "points": 4,
+            "player_name": "Barnes",
+            "is_tc": false
+          },
+          "2": {
+            "points": 26,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "3": {
+            "points": 18,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "4": {
+            "points": 18,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "5": {
+            "points": 12,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "6": {
+            "points": 4,
+            "player_name": "Saka",
+            "is_tc": false
+          },
+          "7": {
+            "points": 26,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "8": {
+            "points": 16,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "9": {
+            "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "10": {
+            "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "11": {
+            "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "12": {
+            "points": 20,
+            "player_name": "Tavernier",
+            "is_tc": false
+          },
+          "13": {
+            "points": 20,
+            "player_name": "Wirtz",
+            "is_tc": false
+          },
+          "15": {
+            "points": 6,
+            "player_name": "Wirtz",
+            "is_tc": false
+          },
+          "16": {
+            "points": 39,
+            "player_name": "Haaland",
+            "is_tc": true
+          },
+          "17": {
+            "points": 2,
+            "player_name": "Wirtz",
+            "is_tc": false
+          }
+        }
+      },
+      {
         "entry_id": 1548786,
         "team_name": "ThunderYeti",
         "manager": "Samir Gyawali",
@@ -3133,99 +3226,6 @@
           "17": {
             "points": 0,
             "player_name": "Haaland",
-            "is_tc": false
-          }
-        }
-      },
-      {
-        "entry_id": 1595343,
-        "team_name": "Janta Tanna Chahncha",
-        "manager": "Ankit Bhaukajee",
-        "total": 225,
-        "gws": {
-          "1": {
-            "points": 4,
-            "player_name": "Brobbey",
-            "is_tc": false
-          },
-          "14": {
-            "points": 4,
-            "player_name": "Barnes",
-            "is_tc": false
-          },
-          "2": {
-            "points": 26,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "3": {
-            "points": 18,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "4": {
-            "points": 18,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "5": {
-            "points": 12,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "6": {
-            "points": 4,
-            "player_name": "Saka",
-            "is_tc": false
-          },
-          "7": {
-            "points": 26,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "8": {
-            "points": 16,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "9": {
-            "points": 4,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "10": {
-            "points": 4,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "11": {
-            "points": 4,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "12": {
-            "points": 20,
-            "player_name": "Tavernier",
-            "is_tc": false
-          },
-          "13": {
-            "points": 20,
-            "player_name": "Wirtz",
-            "is_tc": false
-          },
-          "15": {
-            "points": 6,
-            "player_name": "Wirtz",
-            "is_tc": false
-          },
-          "16": {
-            "points": 39,
-            "player_name": "Haaland",
-            "is_tc": true
-          },
-          "17": {
-            "points": 0,
-            "player_name": "Wirtz",
             "is_tc": false
           }
         }
