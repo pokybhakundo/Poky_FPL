@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-26T13:15:28.865573+00:00",
+  "generated_at": "2026-12-26T13:20:23.687956+00:00",
   "next_deadline": "2026-12-29T18:00:00Z",
   "current_gw": 17,
   "current_gw_finalized": false,
@@ -327,8 +327,8 @@
     {
       "month": "December",
       "label": "December",
-      "points": 310,
-      "shared": true,
+      "points": 311,
+      "shared": false,
       "provisional": true,
       "gameweeks": [
         13,
@@ -338,11 +338,6 @@
         17
       ],
       "winners": [
-        {
-          "entry_id": 33334,
-          "team_name": "Not too Xabi",
-          "manager": "Swapnil Tiwari"
-        },
         {
           "entry_id": 500535,
           "team_name": "Jhol Momo",
