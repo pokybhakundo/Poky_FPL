@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:55:24.777536+00:00",
+  "generated_at": "2026-12-26T13:00:50.309825+00:00",
   "form": {
     "gws": [
       12,
@@ -1551,30 +1551,6 @@
       ]
     },
     {
-      "entry_id": 1966921,
-      "team_name": "FalamBottleKagaj",
-      "manager": "Rijan Bajagain",
-      "starters": [
-        "Trafford",
-        "Gabriel",
-        "Vuskovic",
-        "De Cuyper",
-        "Gro\u00df",
-        "Rogers",
-        "Barnes",
-        "Szoboszlai",
-        "Tavernier",
-        "Barry",
-        "Thiago"
-      ],
-      "bench": [
-        "Dubravka",
-        "Haaland",
-        "Silva",
-        "Muharemovi\u0107"
-      ]
-    },
-    {
       "entry_id": 5917809,
       "team_name": "Sanjeev's Team",
       "manager": "Sanjeev Niroula",
@@ -1596,6 +1572,30 @@
         "Gomez",
         "Gu\u00e9hi",
         "van Ewijk"
+      ]
+    },
+    {
+      "entry_id": 1966921,
+      "team_name": "FalamBottleKagaj",
+      "manager": "Rijan Bajagain",
+      "starters": [
+        "Trafford",
+        "Gabriel",
+        "Vuskovic",
+        "De Cuyper",
+        "Gro\u00df",
+        "Rogers",
+        "Barnes",
+        "Szoboszlai",
+        "Tavernier",
+        "Barry",
+        "Thiago"
+      ],
+      "bench": [
+        "Dubravka",
+        "Haaland",
+        "Silva",
+        "Muharemovi\u0107"
       ]
     },
     {
@@ -1994,21 +1994,21 @@
         "contribution": 0
       },
       {
-        "entry_id": 1966921,
-        "team_name": "FalamBottleKagaj",
-        "manager": "Rijan Bajagain",
-        "element_id": 106,
-        "player_name": "Thiago",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 5917809,
         "team_name": "Sanjeev's Team",
         "manager": "Sanjeev Niroula",
         "element_id": 411,
         "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 1966921,
+        "team_name": "FalamBottleKagaj",
+        "manager": "Rijan Bajagain",
+        "element_id": 106,
+        "player_name": "Thiago",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
