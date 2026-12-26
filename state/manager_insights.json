@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:25:27.677207+00:00",
+  "generated_at": "2026-12-26T15:30:42.112181+00:00",
   "form": {
     "gws": [
       12,
@@ -738,25 +738,6 @@
       ]
     },
     {
-      "entry_id": 2546180,
-      "team_name": "Pharaoh's Team",
-      "manager": "Don theGod",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 7
-        },
-        {
-          "name": "bboost",
-          "gw": 17
-        }
-      ]
-    },
-    {
       "entry_id": 165293,
       "team_name": "Power",
       "manager": "Arjun Prasai",
@@ -776,6 +757,25 @@
         {
           "name": "3xc",
           "gw": 16
+        }
+      ]
+    },
+    {
+      "entry_id": 2546180,
+      "team_name": "Pharaoh's Team",
+      "manager": "Don theGod",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 7
+        },
+        {
+          "name": "bboost",
+          "gw": 17
         }
       ]
     },
@@ -1455,30 +1455,6 @@
       ]
     },
     {
-      "entry_id": 2546180,
-      "team_name": "Pharaoh's Team",
-      "manager": "Don theGod",
-      "starters": [
-        "Petrovi\u0107",
-        "Vuskovic",
-        "Calafiori",
-        "Jacquet",
-        "Egan",
-        "Gro\u00df",
-        "McGinn",
-        "Tavernier",
-        "Haaland",
-        "N.Jackson",
-        "Calvert-Lewin"
-      ],
-      "bench": [
-        "Kinsky",
-        "Gabriel",
-        "\u00d8degaard",
-        "Wirtz"
-      ]
-    },
-    {
       "entry_id": 165293,
       "team_name": "Power",
       "manager": "Arjun Prasai",
@@ -1500,6 +1476,30 @@
         "Coyle",
         "Rudoni",
         "Thomas"
+      ]
+    },
+    {
+      "entry_id": 2546180,
+      "team_name": "Pharaoh's Team",
+      "manager": "Don theGod",
+      "starters": [
+        "Petrovi\u0107",
+        "Vuskovic",
+        "Calafiori",
+        "Jacquet",
+        "Egan",
+        "Gro\u00df",
+        "McGinn",
+        "Tavernier",
+        "Haaland",
+        "N.Jackson",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Kinsky",
+        "Gabriel",
+        "\u00d8degaard",
+        "Wirtz"
       ]
     },
     {
@@ -1954,9 +1954,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 2546180,
-        "team_name": "Pharaoh's Team",
-        "manager": "Don theGod",
+        "entry_id": 165293,
+        "team_name": "Power",
+        "manager": "Arjun Prasai",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1964,9 +1964,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 165293,
-        "team_name": "Power",
-        "manager": "Arjun Prasai",
+        "entry_id": 2546180,
+        "team_name": "Pharaoh's Team",
+        "manager": "Don theGod",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
