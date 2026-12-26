@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:45:26.250357+00:00",
+  "generated_at": "2026-12-26T18:50:24.806846+00:00",
   "form": {
     "gws": [
       12,
@@ -396,6 +396,21 @@
       ]
     },
     {
+      "entry_id": 3309536,
+      "team_name": "Everest Eleven",
+      "manager": "Anil Ghimire",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "wildcard",
+          "gw": 9
+        }
+      ]
+    },
+    {
       "entry_id": 1595343,
       "team_name": "Janta Tanna Chahncha",
       "manager": "Ankit Bhaukajee",
@@ -411,21 +426,6 @@
         {
           "name": "bboost",
           "gw": 17
-        }
-      ]
-    },
-    {
-      "entry_id": 3309536,
-      "team_name": "Everest Eleven",
-      "manager": "Anil Ghimire",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 9
         }
       ]
     },
@@ -548,6 +548,21 @@
       ]
     },
     {
+      "entry_id": 4048482,
+      "team_name": "Bhaire FC",
+      "manager": "Saujan Acharya",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 16
+        },
+        {
+          "name": "freehit",
+          "gw": 17
+        }
+      ]
+    },
+    {
       "entry_id": 4122498,
       "team_name": "The Dawgsss",
       "manager": "Rosham Sharma",
@@ -567,21 +582,6 @@
         {
           "name": "3xc",
           "gw": 14
-        }
-      ]
-    },
-    {
-      "entry_id": 4048482,
-      "team_name": "Bhaire FC",
-      "manager": "Saujan Acharya",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 16
-        },
-        {
-          "name": "freehit",
-          "gw": 17
         }
       ]
     },
@@ -761,6 +761,25 @@
       ]
     },
     {
+      "entry_id": 2546180,
+      "team_name": "Pharaoh's Team",
+      "manager": "Don theGod",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 7
+        },
+        {
+          "name": "bboost",
+          "gw": 17
+        }
+      ]
+    },
+    {
       "entry_id": 2659214,
       "team_name": "Yoro Wizard Harry",
       "manager": "Aayush Jha",
@@ -776,25 +795,6 @@
         {
           "name": "freehit",
           "gw": 14
-        },
-        {
-          "name": "bboost",
-          "gw": 17
-        }
-      ]
-    },
-    {
-      "entry_id": 2546180,
-      "team_name": "Pharaoh's Team",
-      "manager": "Don theGod",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 7
         },
         {
           "name": "bboost",
@@ -1023,30 +1023,6 @@
       ]
     },
     {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
-      "starters": [
-        "Raya",
-        "Silva",
-        "De Cuyper",
-        "Vuskovic",
-        "Muharemovi\u0107",
-        "Barnes",
-        "Gro\u00df",
-        "Wirtz",
-        "Tavernier",
-        "Haaland",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Kinsky",
-        "White",
-        "Evanilson",
-        "M.Sangar\u00e9"
-      ]
-    },
-    {
       "entry_id": 3309536,
       "team_name": "Everest Eleven",
       "manager": "Anil Ghimire",
@@ -1068,6 +1044,30 @@
         "Alysson",
         "Van Hecke",
         "Hume"
+      ]
+    },
+    {
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "starters": [
+        "Raya",
+        "Silva",
+        "De Cuyper",
+        "Vuskovic",
+        "Muharemovi\u0107",
+        "Barnes",
+        "Gro\u00df",
+        "Wirtz",
+        "Tavernier",
+        "Haaland",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Kinsky",
+        "White",
+        "Evanilson",
+        "M.Sangar\u00e9"
       ]
     },
     {
@@ -1215,30 +1215,6 @@
       ]
     },
     {
-      "entry_id": 4122498,
-      "team_name": "The Dawgsss",
-      "manager": "Rosham Sharma",
-      "starters": [
-        "Raya",
-        "Hill",
-        "Gabriel",
-        "De Cuyper",
-        "Tavernier",
-        "Gro\u00df",
-        "Rogers",
-        "Wirtz",
-        "Barry",
-        "Haaland",
-        "Calvert-Lewin"
-      ],
-      "bench": [
-        "Zetterer",
-        "Muharemovi\u0107",
-        "Davis",
-        "Slater"
-      ]
-    },
-    {
       "entry_id": 4048482,
       "team_name": "Bhaire FC",
       "manager": "Saujan Acharya",
@@ -1260,6 +1236,30 @@
         "Ajer",
         "Lewis-Potter",
         "van Ewijk"
+      ]
+    },
+    {
+      "entry_id": 4122498,
+      "team_name": "The Dawgsss",
+      "manager": "Rosham Sharma",
+      "starters": [
+        "Raya",
+        "Hill",
+        "Gabriel",
+        "De Cuyper",
+        "Tavernier",
+        "Gro\u00df",
+        "Rogers",
+        "Wirtz",
+        "Barry",
+        "Haaland",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Zetterer",
+        "Muharemovi\u0107",
+        "Davis",
+        "Slater"
       ]
     },
     {
@@ -1479,30 +1479,6 @@
       ]
     },
     {
-      "entry_id": 2659214,
-      "team_name": "Yoro Wizard Harry",
-      "manager": "Aayush Jha",
-      "starters": [
-        "Verbruggen",
-        "De Cuyper",
-        "Hall",
-        "Van Hecke",
-        "Calafiori",
-        "Rogers",
-        "Gro\u00df",
-        "Wirtz",
-        "Tavernier",
-        "N.Jackson",
-        "Haaland"
-      ],
-      "bench": [
-        "Dubravka",
-        "Calvert-Lewin",
-        "Konsa",
-        "Belloumi"
-      ]
-    },
-    {
       "entry_id": 2546180,
       "team_name": "Pharaoh's Team",
       "manager": "Don theGod",
@@ -1524,6 +1500,30 @@
         "Gabriel",
         "\u00d8degaard",
         "Wirtz"
+      ]
+    },
+    {
+      "entry_id": 2659214,
+      "team_name": "Yoro Wizard Harry",
+      "manager": "Aayush Jha",
+      "starters": [
+        "Verbruggen",
+        "De Cuyper",
+        "Hall",
+        "Van Hecke",
+        "Calafiori",
+        "Rogers",
+        "Gro\u00df",
+        "Wirtz",
+        "Tavernier",
+        "N.Jackson",
+        "Haaland"
+      ],
+      "bench": [
+        "Dubravka",
+        "Calvert-Lewin",
+        "Konsa",
+        "Belloumi"
       ]
     },
     {
@@ -1774,21 +1774,21 @@
         "contribution": 0
       },
       {
-        "entry_id": 1595343,
-        "team_name": "Janta Tanna Chahncha",
-        "manager": "Ankit Bhaukajee",
-        "element_id": 366,
-        "player_name": "Wirtz",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 3309536,
         "team_name": "Everest Eleven",
         "manager": "Anil Ghimire",
         "element_id": 411,
         "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 1595343,
+        "team_name": "Janta Tanna Chahncha",
+        "manager": "Ankit Bhaukajee",
+        "element_id": 366,
+        "player_name": "Wirtz",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
@@ -1854,9 +1854,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 4122498,
-        "team_name": "The Dawgsss",
-        "manager": "Rosham Sharma",
+        "entry_id": 4048482,
+        "team_name": "Bhaire FC",
+        "manager": "Saujan Acharya",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1864,9 +1864,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 4048482,
-        "team_name": "Bhaire FC",
-        "manager": "Saujan Acharya",
+        "entry_id": 4122498,
+        "team_name": "The Dawgsss",
+        "manager": "Rosham Sharma",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1964,9 +1964,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 2659214,
-        "team_name": "Yoro Wizard Harry",
-        "manager": "Aayush Jha",
+        "entry_id": 2546180,
+        "team_name": "Pharaoh's Team",
+        "manager": "Don theGod",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1974,9 +1974,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 2546180,
-        "team_name": "Pharaoh's Team",
-        "manager": "Don theGod",
+        "entry_id": 2659214,
+        "team_name": "Yoro Wizard Harry",
+        "manager": "Aayush Jha",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -2039,9 +2039,9 @@
         "manager": "MESSI GOAT",
         "element_id": 379,
         "player_name": "Isak",
-        "points": 1,
+        "points": 2,
         "multiplier": 2,
-        "contribution": 2
+        "contribution": 4
       },
       {
         "entry_id": 3479050,
@@ -2108,7 +2108,7 @@
       {
         "player_name": "Isak",
         "count": 1,
-        "points": 1
+        "points": 2
       }
     ]
   },
@@ -5187,7 +5187,7 @@
         "entry_id": 1955412,
         "team_name": "MAGA",
         "manager": "MESSI GOAT",
-        "total": 84,
+        "total": 86,
         "gws": {
           "1": {
             "points": 4,
@@ -5270,7 +5270,7 @@
             "is_tc": false
           },
           "17": {
-            "points": 2,
+            "points": 4,
             "player_name": "Isak",
             "is_tc": false
           }
