@@ -1575,7 +1575,7 @@
     }
   }
 </style>
-<link rel="stylesheet" href="royal-broadcast.css?v=20261224g" />
+<link rel="stylesheet" href="royal-broadcast.css?v=20261226a" />
 </head>
 <body>
   <div class="site-header">
@@ -3436,7 +3436,6 @@ function renderHome(data) {
           <div class="home-hero-label">
             <span class="home-icon-chip home-icon-chip--gold">${awardIcon('trophy')}</span>
             <span class="home-hero-label-text">Manager of the Week</span>
-            <span class="home-hero-pill">${mow ? `GW ${mow.gw}` : '—'}</span>
             ${mow?.shared ? '<span class="home-hero-pill home-hero-pill--shared">Shared</span>' : ''}
             ${mowBadge}
           </div>
@@ -3444,7 +3443,7 @@ function renderHome(data) {
           <div class="home-hero-team">${mowWinners.length ? homeWinnerNamesHTML(mowWinners, 'team_name') : 'Winner locks in once the gameweek finalizes'}</div>
         </div>
         <div class="home-hero-stat">
-          <span class="home-hero-stat-label">Gameweek Points</span>
+          <span class="home-hero-pill">${mow ? `GW ${mow.gw}` : '—'}</span>
           <strong class="home-hero-stat-value">${mow?.points == null ? '—' : mow.points}<span class="pts-suffix">PTS</span></strong>
         </div>
       </div>

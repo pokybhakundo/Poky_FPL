@@ -191,9 +191,9 @@ html .updated-at { order:10; text-align:center; margin:0; padding:4px; backgroun
 }
 .home-hero-main { border-inline:3px solid var(--gold); padding:0 2vw; margin:2vw 0 }
 .home-hero-label,.home-sub-head,.home-hero-stat-label {
-  text-transform:uppercase; font-size:2.14vw; font-weight:800; flex-wrap:wrap;
+  text-transform:uppercase; font-size:clamp(14px,2.14vw,22px); font-weight:800; flex-wrap:wrap;
 }
-.home-icon-chip svg { width:4vw; height:4vw; color:var(--gold); vertical-align:middle }
+.home-icon-chip svg { width:clamp(16px,4vw,26px); height:clamp(16px,4vw,26px); color:var(--gold); vertical-align:middle }
 .home-hero-pill,.home-sub-pill { font-size:.78em; padding:.4em .8em; font-style:italic }
 .home-hero-pill { color:var(--navy); background:var(--gold) }
 .home-hero-pill--live,.home-sub-pill--live { color:var(--gold); background:transparent; padding:0 }
@@ -203,19 +203,19 @@ html .updated-at { order:10; text-align:center; margin:0; padding:4px; backgroun
   color:var(--navy); background:linear-gradient(115deg,var(--gold),#ffdb8c,var(--gold));
   clip-path:polygon(4% 0,100% 0,96% 100%,0 100%);
 }
-.home-hero-team,.home-sub-team { font-size:2.5vw; font-weight:500; font-style:italic; overflow-wrap:anywhere }
-.home-hero-stat-label { font-size:1.65vw; display:block }
-.home-hero-stat-value { font-size:7.3vw; font-weight:800; font-style:italic }
+.home-hero-team,.home-sub-team { font-size:clamp(14px,2.5vw,20px); font-weight:500; font-style:italic; overflow-wrap:anywhere }
+.home-hero-stat-label { font-size:clamp(12px,1.65vw,17px); display:block }
+.home-hero-stat-value { font-size:clamp(32px,7.3vw,64px); font-weight:800; font-style:italic }
 .pts-suffix { font-size:.32em; margin-left:.2em }
 .home-sub-row { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2vw; margin-top:1.8vw }
 .home-sub-card { padding:1vw 2vw 2vw }
-.home-sub-head { font-size:1.85vw; padding-bottom:.6vw; border-bottom:1px solid #ffffff30 }
+.home-sub-head { font-size:clamp(14px,1.85vw,20px); padding-bottom:.6vw; border-bottom:1px solid #ffffff30 }
 .home-sub-label { margin-right:auto }
 .home-sub-body { margin-top:1.3vw }
 .home-sub-body > div { flex:1; min-width:0 }
-.home-sub-name { font-size:3vw; margin-bottom:.5vw }
-.home-sub-team { font-size:1.8vw }
-.home-sub-points { width:31%; font-size:4.3vw; border-left:3px solid var(--gold); font-weight:800 }
+.home-sub-name { font-size:clamp(18px,3vw,28px); margin-bottom:.5vw }
+.home-sub-team { font-size:clamp(13px,1.8vw,16px) }
+.home-sub-points { width:31%; font-size:clamp(22px,4.3vw,38px); border-left:3px solid var(--gold); font-weight:800 }
 .home-sub-points span { display:block; font-size:.4em; font-style:italic }
 .supporters { aspect-ratio:1312/130; background:var(--stadium) center 90.94% / 100% auto no-repeat }
 @media(max-width:760px) {
