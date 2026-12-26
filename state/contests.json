@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-26T12:45:28.359710+00:00",
+  "generated_at": "2026-12-26T12:50:23.385416+00:00",
   "next_deadline": "2026-12-29T18:00:00Z",
   "current_gw": 17,
   "current_gw_finalized": false,
@@ -235,34 +235,14 @@
     },
     {
       "gw": 17,
-      "points": 3,
-      "shared": true,
+      "points": 10,
+      "shared": false,
       "provisional": true,
       "winners": [
-        {
-          "entry_id": 1575639,
-          "team_name": "SpecialOne",
-          "manager": "Ganesh Sapkota"
-        },
         {
           "entry_id": 1955412,
           "team_name": "MAGA",
           "manager": "MESSI GOAT"
-        },
-        {
-          "entry_id": 2546180,
-          "team_name": "Pharaoh's Team",
-          "manager": "Don theGod"
-        },
-        {
-          "entry_id": 2798038,
-          "team_name": "CookedRice",
-          "manager": "Abhishek Jaiswal"
-        },
-        {
-          "entry_id": 3479050,
-          "team_name": "chelsea FC",
-          "manager": "Prasis Timilsena"
         }
       ]
     }
@@ -347,7 +327,7 @@
     {
       "month": "December",
       "label": "December",
-      "points": 305,
+      "points": 308,
       "shared": false,
       "provisional": true,
       "gameweeks": [
