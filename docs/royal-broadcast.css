@@ -130,7 +130,7 @@ html .nav-pills .nav-link.active {
   --stadium: url(stadium-sprite.png);
   --edge: clamp(12px,2.2vw,36px);
 }
-html body { padding: 0; }
+html body { padding: 0; height: auto; min-height: 100dvh; overflow: auto; }
 html .site-header {
   padding: 0; margin: 0; aspect-ratio: 1312/157;
   background: var(--navy) var(--stadium) top / 100% auto no-repeat;
@@ -145,7 +145,7 @@ html #mainTabs .nav-link.active, html #mainTabs .nav-link:hover {
   html #mainTabs { padding:8px var(--edge); justify-content:space-between }
   html #mainTabs .nav-link { font-size:clamp(14px,1.28vw,20px); padding:12px 10px }
 }
-html .panel { padding:18px var(--edge) }
+html .panel { padding:18px var(--edge); overflow:visible; flex:none; min-height:0 }
 html #panel-home { padding:0; scrollbar-gutter:auto }
 #homeContent { padding:0; text-align:center; line-height:1.15; font-family:var(--home-font) }
 html .updated-at { order:10; text-align:center; margin:0; padding:4px; background:var(--bg) }

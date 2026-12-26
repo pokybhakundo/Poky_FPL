@@ -1575,7 +1575,7 @@
     }
   }
 </style>
-<link rel="stylesheet" href="royal-broadcast.css?v=20261226b" />
+<link rel="stylesheet" href="royal-broadcast.css?v=20261226c" />
 </head>
 <body>
   <div class="site-header">
@@ -3705,6 +3705,7 @@ function showPanel(panel) {
     el.classList.toggle('active', selected);
     el.hidden = !selected;
   });
+  window.scrollTo(0, 0);
   if (panel === 'knockout') {
     renderBracket(bracketContainer, bracketData[currentLeague]);
   }
