@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:35:20.102348+00:00",
+  "generated_at": "2026-12-26T16:40:34.863313+00:00",
   "form": {
     "gws": [
       12,
@@ -689,21 +689,6 @@
       ]
     },
     {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 14
-        },
-        {
-          "name": "3xc",
-          "gw": 16
-        }
-      ]
-    },
-    {
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
@@ -715,6 +700,21 @@
         {
           "name": "freehit",
           "gw": 17
+        }
+      ]
+    },
+    {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 14
+        },
+        {
+          "name": "3xc",
+          "gw": 16
         }
       ]
     },
@@ -1383,30 +1383,6 @@
       ]
     },
     {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "starters": [
-        "Verbruggen",
-        "De Cuyper",
-        "Hill",
-        "Gabriel",
-        "Wirtz",
-        "Gro\u00df",
-        "Gibbs-White",
-        "O.Dango",
-        "Haaland",
-        "Barry",
-        "Calvert-Lewin"
-      ],
-      "bench": [
-        "Trafford",
-        "Hall",
-        "Rudoni",
-        "Thomas"
-      ]
-    },
-    {
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
@@ -1428,6 +1404,30 @@
         "Ahoka",
         "Thomas",
         "Diop"
+      ]
+    },
+    {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "starters": [
+        "Verbruggen",
+        "De Cuyper",
+        "Hill",
+        "Gabriel",
+        "Wirtz",
+        "Gro\u00df",
+        "Gibbs-White",
+        "O.Dango",
+        "Haaland",
+        "Barry",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Trafford",
+        "Hall",
+        "Rudoni",
+        "Thomas"
       ]
     },
     {
@@ -1924,9 +1924,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 3769764,
-        "team_name": "XabiBaby",
-        "manager": "Rikesh Puri",
+        "entry_id": 1913463,
+        "team_name": "nkzzz_21",
+        "manager": "Nischal Koirala",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1934,9 +1934,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 1913463,
-        "team_name": "nkzzz_21",
-        "manager": "Nischal Koirala",
+        "entry_id": 3769764,
+        "team_name": "XabiBaby",
+        "manager": "Rikesh Puri",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
