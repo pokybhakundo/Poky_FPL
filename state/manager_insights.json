@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:00:34.240445+00:00",
+  "generated_at": "2026-12-26T19:05:21.514451+00:00",
   "form": {
     "gws": [
       12,
@@ -666,6 +666,21 @@
       ]
     },
     {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 14
+        },
+        {
+          "name": "3xc",
+          "gw": 16
+        }
+      ]
+    },
+    {
       "entry_id": 1845615,
       "team_name": "Kylian Dictator",
       "manager": "Rakesh Itani",
@@ -685,21 +700,6 @@
         {
           "name": "freehit",
           "gw": 5
-        }
-      ]
-    },
-    {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 14
-        },
-        {
-          "name": "3xc",
-          "gw": 16
         }
       ]
     },
@@ -1359,30 +1359,6 @@
       ]
     },
     {
-      "entry_id": 1845615,
-      "team_name": "Kylian Dictator",
-      "manager": "Rakesh Itani",
-      "starters": [
-        "Horn\u00ed\u010dek",
-        "De Cuyper",
-        "Gvardiol",
-        "Muharemovi\u0107",
-        "Gro\u00df",
-        "Gomez",
-        "Gibbs-White",
-        "Tavernier",
-        "Haaland",
-        "Evanilson",
-        "Thiago"
-      ],
-      "bench": [
-        "Raya",
-        "O.Dango",
-        "Mykolenko",
-        "Mitchell"
-      ]
-    },
-    {
       "entry_id": 3769764,
       "team_name": "XabiBaby",
       "manager": "Rikesh Puri",
@@ -1404,6 +1380,30 @@
         "Hall",
         "Rudoni",
         "Thomas"
+      ]
+    },
+    {
+      "entry_id": 1845615,
+      "team_name": "Kylian Dictator",
+      "manager": "Rakesh Itani",
+      "starters": [
+        "Horn\u00ed\u010dek",
+        "De Cuyper",
+        "Gvardiol",
+        "Muharemovi\u0107",
+        "Gro\u00df",
+        "Gomez",
+        "Gibbs-White",
+        "Tavernier",
+        "Haaland",
+        "Evanilson",
+        "Thiago"
+      ],
+      "bench": [
+        "Raya",
+        "O.Dango",
+        "Mykolenko",
+        "Mitchell"
       ]
     },
     {
@@ -1914,9 +1914,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 1845615,
-        "team_name": "Kylian Dictator",
-        "manager": "Rakesh Itani",
+        "entry_id": 3769764,
+        "team_name": "XabiBaby",
+        "manager": "Rikesh Puri",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1924,9 +1924,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 3769764,
-        "team_name": "XabiBaby",
-        "manager": "Rikesh Puri",
+        "entry_id": 1845615,
+        "team_name": "Kylian Dictator",
+        "manager": "Rakesh Itani",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
