@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:00:33.556429+00:00",
+  "generated_at": "2026-12-27T14:05:27.300014+00:00",
   "form": {
     "gws": [
       12,
@@ -1899,9 +1899,9 @@
         "manager": "Anit Yadav",
         "element_id": 40,
         "player_name": "Rogers",
-        "points": 0,
+        "points": 1,
         "multiplier": 2,
-        "contribution": 0
+        "contribution": 2
       },
       {
         "entry_id": 254926,
@@ -1909,9 +1909,9 @@
         "manager": "Mahesh Acharya",
         "element_id": 165,
         "player_name": "Jo\u00e3o Pedro",
-        "points": 0,
+        "points": 1,
         "multiplier": 2,
-        "contribution": 0
+        "contribution": 2
       },
       {
         "entry_id": 2253554,
@@ -1919,9 +1919,9 @@
         "manager": "Subigya Shah",
         "element_id": 40,
         "player_name": "Rogers",
-        "points": 0,
+        "points": 1,
         "multiplier": 2,
-        "contribution": 0
+        "contribution": 2
       },
       {
         "entry_id": 3769764,
@@ -1979,9 +1979,9 @@
         "manager": "Rajesh Baduwal",
         "element_id": 165,
         "player_name": "Jo\u00e3o Pedro",
-        "points": 0,
+        "points": 1,
         "multiplier": 2,
-        "contribution": 0
+        "contribution": 2
       },
       {
         "entry_id": 2798038,
@@ -1989,9 +1989,9 @@
         "manager": "Abhishek Jaiswal",
         "element_id": 40,
         "player_name": "Rogers",
-        "points": 0,
+        "points": 1,
         "multiplier": 2,
-        "contribution": 0
+        "contribution": 2
       },
       {
         "entry_id": 1966921,
@@ -2029,9 +2029,9 @@
         "manager": "Rajiv Bhandari",
         "element_id": 154,
         "player_name": "Palmer",
-        "points": 0,
+        "points": 1,
         "multiplier": 2,
-        "contribution": 0
+        "contribution": 2
       },
       {
         "entry_id": 3479050,
@@ -2073,7 +2073,7 @@
       {
         "player_name": "Rogers",
         "count": 3,
-        "points": 0
+        "points": 1
       },
       {
         "player_name": "Thiago",
@@ -2088,7 +2088,7 @@
       {
         "player_name": "Jo\u00e3o Pedro",
         "count": 2,
-        "points": 0
+        "points": 1
       },
       {
         "player_name": "Wirtz",
@@ -2103,7 +2103,7 @@
       {
         "player_name": "Palmer",
         "count": 1,
-        "points": 0
+        "points": 1
       },
       {
         "player_name": "Isak",
@@ -3699,7 +3699,7 @@
         "entry_id": 254926,
         "team_name": "Vrum Vrummmmmm",
         "manager": "Mahesh Acharya",
-        "total": 228,
+        "total": 230,
         "gws": {
           "1": {
             "points": 4,
@@ -3782,7 +3782,7 @@
             "is_tc": false
           },
           "17": {
-            "points": 0,
+            "points": 2,
             "player_name": "Jo\u00e3o Pedro",
             "is_tc": false
           }
@@ -3885,7 +3885,7 @@
         "entry_id": 558137,
         "team_name": "Morethrillesschill11",
         "manager": "Rajiv Bhandari",
-        "total": 218,
+        "total": 220,
         "gws": {
           "1": {
             "points": 4,
@@ -3968,7 +3968,7 @@
             "is_tc": false
           },
           "17": {
-            "points": 0,
+            "points": 2,
             "player_name": "Palmer",
             "is_tc": false
           }
@@ -4071,7 +4071,7 @@
         "entry_id": 2253554,
         "team_name": "Soraaa",
         "manager": "Subigya Shah",
-        "total": 215,
+        "total": 217,
         "gws": {
           "1": {
             "points": 4,
@@ -4154,7 +4154,7 @@
             "is_tc": false
           },
           "17": {
-            "points": 0,
+            "points": 2,
             "player_name": "Rogers",
             "is_tc": false
           }
@@ -4350,7 +4350,7 @@
         "entry_id": 969893,
         "team_name": "Team Utthan",
         "manager": "Anit Yadav",
-        "total": 201,
+        "total": 203,
         "gws": {
           "1": {
             "points": 4,
@@ -4433,7 +4433,7 @@
             "is_tc": true
           },
           "17": {
-            "points": 0,
+            "points": 2,
             "player_name": "Rogers",
             "is_tc": false
           }
@@ -4629,7 +4629,7 @@
         "entry_id": 395170,
         "team_name": "Idaho Potatoes XI",
         "manager": "Rajesh Baduwal",
-        "total": 186,
+        "total": 188,
         "gws": {
           "1": {
             "points": 4,
@@ -4712,7 +4712,7 @@
             "is_tc": false
           },
           "17": {
-            "points": 0,
+            "points": 2,
             "player_name": "Jo\u00e3o Pedro",
             "is_tc": false
           }
@@ -4722,7 +4722,7 @@
         "entry_id": 2798038,
         "team_name": "CookedRice",
         "manager": "Abhishek Jaiswal",
-        "total": 184,
+        "total": 186,
         "gws": {
           "1": {
             "points": 4,
@@ -4805,7 +4805,7 @@
             "is_tc": false
           },
           "17": {
-            "points": 0,
+            "points": 2,
             "player_name": "Rogers",
             "is_tc": false
           }
