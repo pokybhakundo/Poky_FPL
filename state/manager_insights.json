@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:40:23.924326+00:00",
+  "generated_at": "2026-12-27T19:45:25.244019+00:00",
   "form": {
     "gws": [
       12,
@@ -849,23 +849,23 @@
       ]
     },
     {
-      "entry_id": 2017811,
-      "team_name": "HeavyMetal Areola",
-      "manager": "Aayush Palikhel",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        }
-      ]
-    },
-    {
       "entry_id": 3479050,
       "team_name": "chelsea FC",
       "manager": "Prasis Timilsena",
       "chips": [
         {
           "name": "wildcard",
+          "gw": 3
+        }
+      ]
+    },
+    {
+      "entry_id": 2017811,
+      "team_name": "HeavyMetal Areola",
+      "manager": "Aayush Palikhel",
+      "chips": [
+        {
+          "name": "3xc",
           "gw": 3
         }
       ]
@@ -1623,30 +1623,6 @@
       ]
     },
     {
-      "entry_id": 2017811,
-      "team_name": "HeavyMetal Areola",
-      "manager": "Aayush Palikhel",
-      "starters": [
-        "Roefs",
-        "De Cuyper",
-        "Gabriel",
-        "Hill",
-        "Calafiori",
-        "Rice",
-        "Wirtz",
-        "Neto",
-        "Gro\u00df",
-        "Evanilson",
-        "Haaland"
-      ],
-      "bench": [
-        "Palmer",
-        "Kostoulas",
-        "Tavernier",
-        "Justin"
-      ]
-    },
-    {
       "entry_id": 3479050,
       "team_name": "chelsea FC",
       "manager": "Prasis Timilsena",
@@ -1668,6 +1644,30 @@
         "Tavernier",
         "van Ewijk",
         "Ajayi"
+      ]
+    },
+    {
+      "entry_id": 2017811,
+      "team_name": "HeavyMetal Areola",
+      "manager": "Aayush Palikhel",
+      "starters": [
+        "Roefs",
+        "De Cuyper",
+        "Gabriel",
+        "Hill",
+        "Calafiori",
+        "Rice",
+        "Wirtz",
+        "Neto",
+        "Gro\u00df",
+        "Evanilson",
+        "Haaland"
+      ],
+      "bench": [
+        "Palmer",
+        "Kostoulas",
+        "Tavernier",
+        "Justin"
       ]
     },
     {
@@ -2024,16 +2024,6 @@
         "contribution": 4
       },
       {
-        "entry_id": 2017811,
-        "team_name": "HeavyMetal Areola",
-        "manager": "Aayush Palikhel",
-        "element_id": 79,
-        "player_name": "Evanilson",
-        "points": 1,
-        "multiplier": 2,
-        "contribution": 2
-      },
-      {
         "entry_id": 3479050,
         "team_name": "chelsea FC",
         "manager": "Prasis Timilsena",
@@ -2042,6 +2032,16 @@
         "points": 12,
         "multiplier": 2,
         "contribution": 24
+      },
+      {
+        "entry_id": 2017811,
+        "team_name": "HeavyMetal Areola",
+        "manager": "Aayush Palikhel",
+        "element_id": 79,
+        "player_name": "Evanilson",
+        "points": 1,
+        "multiplier": 2,
+        "contribution": 2
       },
       {
         "entry_id": 2435657,
