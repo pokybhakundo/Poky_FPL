@@ -1,77 +1,116 @@
 {
-  "generated_at": "2026-12-28T12:30:42.839157+00:00",
+  "generated_at": "2026-12-28T12:35:51.547727+00:00",
   "form": {
     "gws": [
-      12,
       13,
       14,
       15,
-      16
+      16,
+      17
     ],
     "table": [
+      {
+        "entry_id": 75325,
+        "team_name": "CuledBarca",
+        "manager": "Kaushal Raj Ghimire",
+        "total": 376,
+        "gws": {
+          "13": 52,
+          "14": 55,
+          "15": 61,
+          "16": 101,
+          "17": 107
+        }
+      },
       {
         "entry_id": 33334,
         "team_name": "Not too Xabi",
         "manager": "Swapnil Tiwari",
-        "total": 351,
+        "total": 374,
         "gws": {
-          "12": 49,
           "13": 56,
           "14": 76,
           "15": 85,
-          "16": 85
+          "16": 85,
+          "17": 72
         }
       },
       {
         "entry_id": 1575639,
         "team_name": "SpecialOne",
         "manager": "Ganesh Sapkota",
-        "total": 338,
+        "total": 347,
         "gws": {
-          "12": 56,
           "13": 43,
           "14": 62,
           "15": 78,
-          "16": 99
-        }
-      },
-      {
-        "entry_id": 75325,
-        "team_name": "CuledBarca",
-        "manager": "Kaushal Raj Ghimire",
-        "total": 336,
-        "gws": {
-          "12": 67,
-          "13": 52,
-          "14": 55,
-          "15": 61,
-          "16": 101
+          "16": 99,
+          "17": 65
         }
       },
       {
         "entry_id": 1548786,
         "team_name": "ThunderYeti",
         "manager": "Samir Gyawali",
-        "total": 332,
+        "total": 347,
         "gws": {
-          "12": 54,
           "13": 60,
           "14": 50,
           "15": 74,
-          "16": 94
+          "16": 94,
+          "17": 69
+        }
+      },
+      {
+        "entry_id": 254926,
+        "team_name": "Vrum Vrummmmmm",
+        "manager": "Mahesh Acharya",
+        "total": 338,
+        "gws": {
+          "13": 52,
+          "14": 68,
+          "15": 51,
+          "16": 86,
+          "17": 81
+        }
+      },
+      {
+        "entry_id": 36783,
+        "team_name": "Kids to Unc's FC",
+        "manager": "Bishal Neupane",
+        "total": 328,
+        "gws": {
+          "13": 46,
+          "14": 51,
+          "15": 66,
+          "16": 88,
+          "17": 77
+        }
+      },
+      {
+        "entry_id": 228817,
+        "team_name": "4toothee1",
+        "manager": "shakti karki",
+        "total": 328,
+        "gws": {
+          "13": 39,
+          "14": 61,
+          "15": 65,
+          "16": 86,
+          "17": 77
         }
       },
       {
         "entry_id": 1595343,
         "team_name": "Janta Tanna Chahncha",
         "manager": "Ankit Bhaukajee",
-        "total": 331,
+        "total": 324,
         "gws": {
-          "12": 72,
           "13": 47,
           "14": 30,
           "15": 68,
-          "16": 114
+          "16": 114,
+          "17": 65
         }
       },
       {
@@ -80,177 +119,127 @@
         "manager": "Biraj Shakya",
         "total": 323,
         "gws": {
-          "12": 62,
           "13": 37,
           "14": 48,
           "15": 73,
-          "16": 103
-        }
-      },
-      {
-        "entry_id": 228817,
-        "team_name": "4toothee1",
-        "manager": "shakti karki",
-        "total": 312,
-        "gws": {
-          "12": 61,
-          "13": 39,
-          "14": 61,
-          "15": 65,
-          "16": 86
-        }
-      },
-      {
-        "entry_id": 464574,
-        "team_name": "The Carrick Masters",
-        "manager": "Mohan S Madai",
-        "total": 310,
-        "gws": {
-          "12": 43,
-          "13": 50,
-          "14": 65,
-          "15": 64,
-          "16": 88
-        }
-      },
-      {
-        "entry_id": 254926,
-        "team_name": "Vrum Vrummmmmm",
-        "manager": "Mahesh Acharya",
-        "total": 309,
-        "gws": {
-          "12": 52,
-          "13": 52,
-          "14": 68,
-          "15": 51,
-          "16": 86
+          "16": 103,
+          "17": 62
         }
       },
       {
         "entry_id": 2310055,
         "team_name": "NetSix&Chill FC",
         "manager": "Sabin Shrestha",
-        "total": 304,
+        "total": 316,
         "gws": {
-          "12": 49,
           "13": 31,
           "14": 65,
           "15": 68,
-          "16": 91
+          "16": 91,
+          "17": 61
         }
       },
       {
-        "entry_id": 36783,
-        "team_name": "Kids to Unc's FC",
-        "manager": "Bishal Neupane",
-        "total": 303,
+        "entry_id": 464574,
+        "team_name": "The Carrick Masters",
+        "manager": "Mohan S Madai",
+        "total": 315,
         "gws": {
-          "12": 52,
-          "13": 46,
-          "14": 51,
-          "15": 66,
-          "16": 88
-        }
-      },
-      {
-        "entry_id": 3309536,
-        "team_name": "Everest Eleven",
-        "manager": "Anil Ghimire",
-        "total": 297,
-        "gws": {
-          "12": 62,
-          "13": 46,
-          "14": 36,
-          "15": 66,
-          "16": 87
-        }
-      },
-      {
-        "entry_id": 4122498,
-        "team_name": "The Dawgsss",
-        "manager": "Rosham Sharma",
-        "total": 296,
-        "gws": {
-          "12": 53,
-          "13": 48,
-          "14": 61,
-          "15": 61,
-          "16": 73
-        }
-      },
-      {
-        "entry_id": 969893,
-        "team_name": "Team Utthan",
-        "manager": "Anit Yadav",
-        "total": 294,
-        "gws": {
-          "12": 52,
-          "13": 63,
-          "14": 37,
-          "15": 45,
-          "16": 97
-        }
-      },
-      {
-        "entry_id": 2253554,
-        "team_name": "Soraaa",
-        "manager": "Subigya Shah",
-        "total": 293,
-        "gws": {
-          "12": 47,
-          "13": 56,
-          "14": 58,
-          "15": 54,
-          "16": 78
-        }
-      },
-      {
-        "entry_id": 1664566,
-        "team_name": "BIR FC",
-        "manager": "Karna Karki",
-        "total": 284,
-        "gws": {
-          "12": 59,
-          "13": 51,
-          "14": 47,
-          "15": 47,
-          "16": 80
-        }
-      },
-      {
-        "entry_id": 1843084,
-        "team_name": "Gura's Invincibles",
-        "manager": "Prashant Guragai",
-        "total": 271,
-        "gws": {
-          "12": 50,
-          "13": 39,
-          "14": 35,
-          "15": 70,
-          "16": 77
+          "13": 50,
+          "14": 65,
+          "15": 64,
+          "16": 88,
+          "17": 48
         }
       },
       {
         "entry_id": 500535,
         "team_name": "Jhol Momo",
         "manager": "Akash Shrestha",
-        "total": 243,
+        "total": 315,
         "gws": {
           "14": 88,
           "15": 64,
-          "16": 91
+          "16": 91,
+          "17": 72
         }
       },
       {
-        "entry_id": 1913463,
-        "team_name": "nkzzz_21",
-        "manager": "Nischal Koirala",
-        "total": 219,
+        "entry_id": 1843084,
+        "team_name": "Gura's Invincibles",
+        "manager": "Prashant Guragai",
+        "total": 311,
         "gws": {
-          "12": 43,
-          "13": 35,
-          "14": 50,
-          "16": 91
+          "13": 39,
+          "14": 35,
+          "15": 70,
+          "16": 77,
+          "17": 90
+        }
+      },
+      {
+        "entry_id": 2253554,
+        "team_name": "Soraaa",
+        "manager": "Subigya Shah",
+        "total": 305,
+        "gws": {
+          "13": 56,
+          "14": 58,
+          "15": 54,
+          "16": 78,
+          "17": 59
+        }
+      },
+      {
+        "entry_id": 969893,
+        "team_name": "Team Utthan",
+        "manager": "Anit Yadav",
+        "total": 303,
+        "gws": {
+          "13": 63,
+          "14": 37,
+          "15": 45,
+          "16": 97,
+          "17": 61
+        }
+      },
+      {
+        "entry_id": 4122498,
+        "team_name": "The Dawgsss",
+        "manager": "Rosham Sharma",
+        "total": 300,
+        "gws": {
+          "13": 48,
+          "14": 61,
+          "15": 61,
+          "16": 73,
+          "17": 57
+        }
+      },
+      {
+        "entry_id": 1664566,
+        "team_name": "BIR FC",
+        "manager": "Karna Karki",
+        "total": 298,
+        "gws": {
+          "13": 51,
+          "14": 47,
+          "15": 47,
+          "16": 80,
+          "17": 73
+        }
+      },
+      {
+        "entry_id": 3309536,
+        "team_name": "Everest Eleven",
+        "manager": "Anil Ghimire",
+        "total": 296,
+        "gws": {
+          "13": 46,
+          "14": 36,
+          "15": 66,
+          "16": 87,
+          "17": 61
         }
       },
       {
@@ -265,32 +254,43 @@
         }
       },
       {
-        "entry_id": 3769764,
-        "team_name": "XabiBaby",
-        "manager": "Rikesh Puri",
-        "total": 116,
+        "entry_id": 1913463,
+        "team_name": "nkzzz_21",
+        "manager": "Nischal Koirala",
+        "total": 176,
         "gws": {
-          "12": 45,
-          "13": 38,
-          "14": 33
+          "13": 35,
+          "14": 50,
+          "16": 91
         }
       },
       {
         "entry_id": 395170,
         "team_name": "Idaho Potatoes XI",
         "manager": "Rajesh Baduwal",
-        "total": 70,
+        "total": 155,
         "gws": {
-          "15": 70
+          "15": 70,
+          "17": 85
         }
       },
       {
-        "entry_id": 2017811,
-        "team_name": "HeavyMetal Areola",
-        "manager": "Aayush Palikhel",
-        "total": 57,
+        "entry_id": 4048482,
+        "team_name": "Bhaire FC",
+        "manager": "Saujan Acharya",
+        "total": 73,
         "gws": {
-          "12": 57
+          "17": 73
+        }
+      },
+      {
+        "entry_id": 3769764,
+        "team_name": "XabiBaby",
+        "manager": "Rikesh Puri",
+        "total": 71,
+        "gws": {
+          "13": 38,
+          "14": 33
         }
       }
     ]
