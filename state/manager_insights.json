@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:10:42.050449+00:00",
+  "generated_at": "2026-12-28T10:15:41.457311+00:00",
   "form": {
     "gws": [
       12,
@@ -651,6 +651,25 @@
       ]
     },
     {
+      "entry_id": 395170,
+      "team_name": "Idaho Potatoes XI",
+      "manager": "Rajesh Baduwal",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 13
+        }
+      ]
+    },
+    {
       "entry_id": 2253554,
       "team_name": "Soraaa",
       "manager": "Subigya Shah",
@@ -677,25 +696,6 @@
         {
           "name": "freehit",
           "gw": 17
-        }
-      ]
-    },
-    {
-      "entry_id": 395170,
-      "team_name": "Idaho Potatoes XI",
-      "manager": "Rajesh Baduwal",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 13
         }
       ]
     },
@@ -1335,6 +1335,30 @@
       ]
     },
     {
+      "entry_id": 395170,
+      "team_name": "Idaho Potatoes XI",
+      "manager": "Rajesh Baduwal",
+      "starters": [
+        "Verbruggen",
+        "Hall",
+        "De Cuyper",
+        "Muharemovi\u0107",
+        "Manzambi",
+        "Tavernier",
+        "Gro\u00df",
+        "Rogers",
+        "Haaland",
+        "Jo\u00e3o Pedro",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Tzolakis",
+        "Cunha",
+        "Konsa",
+        "Van Hecke"
+      ]
+    },
+    {
       "entry_id": 2253554,
       "team_name": "Soraaa",
       "manager": "Subigya Shah",
@@ -1380,30 +1404,6 @@
         "Ahoka",
         "Thomas",
         "Diop"
-      ]
-    },
-    {
-      "entry_id": 395170,
-      "team_name": "Idaho Potatoes XI",
-      "manager": "Rajesh Baduwal",
-      "starters": [
-        "Verbruggen",
-        "Hall",
-        "De Cuyper",
-        "Muharemovi\u0107",
-        "Manzambi",
-        "Tavernier",
-        "Gro\u00df",
-        "Rogers",
-        "Haaland",
-        "Jo\u00e3o Pedro",
-        "Calvert-Lewin"
-      ],
-      "bench": [
-        "Tzolakis",
-        "Cunha",
-        "Konsa",
-        "Van Hecke"
       ]
     },
     {
@@ -1551,30 +1551,6 @@
       ]
     },
     {
-      "entry_id": 558137,
-      "team_name": "Morethrillesschill11",
-      "manager": "Rajiv Bhandari",
-      "starters": [
-        "Kinsky",
-        "Hume",
-        "N.Williams",
-        "De Cuyper",
-        "Van de Ven",
-        "Wirtz",
-        "Palmer",
-        "Kudus",
-        "Haaland",
-        "N.Jackson",
-        "Jo\u00e3o Pedro"
-      ],
-      "bench": [
-        "Leno",
-        "Amad",
-        "Kayode",
-        "Rayan"
-      ]
-    },
-    {
       "entry_id": 2798038,
       "team_name": "CookedRice",
       "manager": "Abhishek Jaiswal",
@@ -1596,6 +1572,30 @@
         "Gakpo",
         "Maguire",
         "Calafiori"
+      ]
+    },
+    {
+      "entry_id": 558137,
+      "team_name": "Morethrillesschill11",
+      "manager": "Rajiv Bhandari",
+      "starters": [
+        "Kinsky",
+        "Hume",
+        "N.Williams",
+        "De Cuyper",
+        "Van de Ven",
+        "Wirtz",
+        "Palmer",
+        "Kudus",
+        "Haaland",
+        "N.Jackson",
+        "Jo\u00e3o Pedro"
+      ],
+      "bench": [
+        "Leno",
+        "Amad",
+        "Kayode",
+        "Rayan"
       ]
     },
     {
@@ -1904,6 +1904,16 @@
         "contribution": 10
       },
       {
+        "entry_id": 395170,
+        "team_name": "Idaho Potatoes XI",
+        "manager": "Rajesh Baduwal",
+        "element_id": 165,
+        "player_name": "Jo\u00e3o Pedro",
+        "points": 17,
+        "multiplier": 2,
+        "contribution": 34
+      },
+      {
         "entry_id": 2253554,
         "team_name": "Soraaa",
         "manager": "Subigya Shah",
@@ -1922,16 +1932,6 @@
         "points": 12,
         "multiplier": 2,
         "contribution": 24
-      },
-      {
-        "entry_id": 395170,
-        "team_name": "Idaho Potatoes XI",
-        "manager": "Rajesh Baduwal",
-        "element_id": 165,
-        "player_name": "Jo\u00e3o Pedro",
-        "points": 17,
-        "multiplier": 2,
-        "contribution": 34
       },
       {
         "entry_id": 1845615,
@@ -1994,16 +1994,6 @@
         "contribution": 24
       },
       {
-        "entry_id": 558137,
-        "team_name": "Morethrillesschill11",
-        "manager": "Rajiv Bhandari",
-        "element_id": 154,
-        "player_name": "Palmer",
-        "points": 6,
-        "multiplier": 2,
-        "contribution": 12
-      },
-      {
         "entry_id": 2798038,
         "team_name": "CookedRice",
         "manager": "Abhishek Jaiswal",
@@ -2012,6 +2002,16 @@
         "points": 5,
         "multiplier": 2,
         "contribution": 10
+      },
+      {
+        "entry_id": 558137,
+        "team_name": "Morethrillesschill11",
+        "manager": "Rajiv Bhandari",
+        "element_id": 154,
+        "player_name": "Palmer",
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 1966921,

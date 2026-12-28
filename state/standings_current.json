@@ -1,6 +1,6 @@
 {
   "gw": 17,
-  "generated_at": "2026-12-28T10:10:42.437682+00:00",
+  "generated_at": "2026-12-28T10:15:41.835224+00:00",
   "classic": [
     {
       "rank": 1,
@@ -143,11 +143,19 @@
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
-      "gw_points": 60,
-      "total_points": 1016
+      "gw_points": 61,
+      "total_points": 1017
     },
     {
       "rank": 19,
+      "entry_id": 395170,
+      "team_name": "Idaho Potatoes XI",
+      "manager": "Rajesh Baduwal",
+      "gw_points": 85,
+      "total_points": 1016
+    },
+    {
+      "rank": 20,
       "entry_id": 2253554,
       "team_name": "Soraaa",
       "manager": "Subigya Shah",
@@ -155,20 +163,12 @@
       "total_points": 1013
     },
     {
-      "rank": 20,
+      "rank": 21,
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
       "gw_points": 60,
       "total_points": 1009
-    },
-    {
-      "rank": 21,
-      "entry_id": 395170,
-      "team_name": "Idaho Potatoes XI",
-      "manager": "Rajesh Baduwal",
-      "gw_points": 76,
-      "total_points": 1007
     },
     {
       "rank": 22,
@@ -220,19 +220,19 @@
     },
     {
       "rank": 28,
+      "entry_id": 2798038,
+      "team_name": "CookedRice",
+      "manager": "Abhishek Jaiswal",
+      "gw_points": 70,
+      "total_points": 965
+    },
+    {
+      "rank": 29,
       "entry_id": 558137,
       "team_name": "Morethrillesschill11",
       "manager": "Rajiv Bhandari",
       "gw_points": 94,
       "total_points": 961
-    },
-    {
-      "rank": 29,
-      "entry_id": 2798038,
-      "team_name": "CookedRice",
-      "manager": "Abhishek Jaiswal",
-      "gw_points": 64,
-      "total_points": 959
     },
     {
       "rank": 30,
@@ -263,16 +263,16 @@
       "entry_id": 2435657,
       "team_name": "HawaHawai",
       "manager": "Rajendra Shrestha",
-      "gw_points": 67,
-      "total_points": 906
+      "gw_points": 73,
+      "total_points": 912
     },
     {
       "rank": 34,
       "entry_id": 1955412,
       "team_name": "MAGA",
       "manager": "MESSI GOAT",
-      "gw_points": 40,
-      "total_points": 902
+      "gw_points": 49,
+      "total_points": 911
     }
   ],
   "h2h": [
