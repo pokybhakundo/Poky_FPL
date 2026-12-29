@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:05:36.712819+00:00",
+  "generated_at": "2026-12-29T21:10:30.681085+00:00",
   "form": {
     "gws": [
       13,
@@ -839,29 +839,6 @@
       ]
     },
     {
-      "entry_id": 1966921,
-      "team_name": "FalamBottleKagaj",
-      "manager": "Rijan Bajagain",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 5
-        },
-        {
-          "name": "3xc",
-          "gw": 7
-        }
-      ]
-    },
-    {
       "entry_id": 558137,
       "team_name": "Morethrillesschill11",
       "manager": "Rajiv Bhandari",
@@ -881,6 +858,29 @@
         {
           "name": "bboost",
           "gw": 17
+        }
+      ]
+    },
+    {
+      "entry_id": 1966921,
+      "team_name": "FalamBottleKagaj",
+      "manager": "Rijan Bajagain",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 5
+        },
+        {
+          "name": "3xc",
+          "gw": 7
         }
       ]
     },
@@ -1615,30 +1615,6 @@
       ]
     },
     {
-      "entry_id": 1966921,
-      "team_name": "FalamBottleKagaj",
-      "manager": "Rijan Bajagain",
-      "starters": [
-        "Trafford",
-        "Gabriel",
-        "Silva",
-        "Muharemovi\u0107",
-        "De Cuyper",
-        "Rogers",
-        "Szoboszlai",
-        "Maddison",
-        "Barnes",
-        "Haaland",
-        "Thiago"
-      ],
-      "bench": [
-        "Dubravka",
-        "Barry",
-        "Gro\u00df",
-        "Vuskovic"
-      ]
-    },
-    {
       "entry_id": 558137,
       "team_name": "Morethrillesschill11",
       "manager": "Rajiv Bhandari",
@@ -1660,6 +1636,30 @@
         "Kudus",
         "Hume",
         "Van de Ven"
+      ]
+    },
+    {
+      "entry_id": 1966921,
+      "team_name": "FalamBottleKagaj",
+      "manager": "Rijan Bajagain",
+      "starters": [
+        "Trafford",
+        "Gabriel",
+        "Silva",
+        "Muharemovi\u0107",
+        "De Cuyper",
+        "Rogers",
+        "Szoboszlai",
+        "Maddison",
+        "Barnes",
+        "Haaland",
+        "Thiago"
+      ],
+      "bench": [
+        "Dubravka",
+        "Barry",
+        "Gro\u00df",
+        "Vuskovic"
       ]
     },
     {
@@ -2044,16 +2044,6 @@
         "contribution": 0
       },
       {
-        "entry_id": 1966921,
-        "team_name": "FalamBottleKagaj",
-        "manager": "Rijan Bajagain",
-        "element_id": 106,
-        "player_name": "Thiago",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 558137,
         "team_name": "Morethrillesschill11",
         "manager": "Rajiv Bhandari",
@@ -2062,6 +2052,16 @@
         "points": 1,
         "multiplier": 2,
         "contribution": 2
+      },
+      {
+        "entry_id": 1966921,
+        "team_name": "FalamBottleKagaj",
+        "manager": "Rijan Bajagain",
+        "element_id": 106,
+        "player_name": "Thiago",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
       },
       {
         "entry_id": 3479050,
