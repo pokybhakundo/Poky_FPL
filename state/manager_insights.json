@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:05:32.510814+00:00",
+  "generated_at": "2026-12-29T20:10:25.842699+00:00",
   "form": {
     "gws": [
       13,
@@ -480,6 +480,29 @@
       ]
     },
     {
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 4
+        },
+        {
+          "name": "freehit",
+          "gw": 9
+        }
+      ]
+    },
+    {
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
@@ -522,29 +545,6 @@
         {
           "name": "wildcard",
           "gw": 6
-        }
-      ]
-    },
-    {
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 4
-        },
-        {
-          "name": "freehit",
-          "gw": 9
         }
       ]
     },
@@ -862,6 +862,17 @@
       ]
     },
     {
+      "entry_id": 3479050,
+      "team_name": "chelsea FC",
+      "manager": "Prasis Timilsena",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 3
+        }
+      ]
+    },
+    {
       "entry_id": 1966921,
       "team_name": "FalamBottleKagaj",
       "manager": "Rijan Bajagain",
@@ -881,17 +892,6 @@
         {
           "name": "3xc",
           "gw": 7
-        }
-      ]
-    },
-    {
-      "entry_id": 3479050,
-      "team_name": "chelsea FC",
-      "manager": "Prasis Timilsena",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
         }
       ]
     },
@@ -1159,6 +1159,30 @@
       ]
     },
     {
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
+      "starters": [
+        "Kinsky",
+        "De Cuyper",
+        "Ajer",
+        "Hall",
+        "Rogers",
+        "\u00d8degaard",
+        "O.Dango",
+        "Wirtz",
+        "Manzambi",
+        "Haaland",
+        "Jo\u00e3o Pedro"
+      ],
+      "bench": [
+        "Leno",
+        "Kostoulas",
+        "Calafiori",
+        "Vuskovic"
+      ]
+    },
+    {
       "entry_id": 254926,
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
@@ -1204,30 +1228,6 @@
         "Evanilson",
         "Van Hecke",
         "Thomas"
-      ]
-    },
-    {
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
-      "starters": [
-        "Kinsky",
-        "De Cuyper",
-        "Ajer",
-        "Hall",
-        "Rogers",
-        "\u00d8degaard",
-        "O.Dango",
-        "Wirtz",
-        "Manzambi",
-        "Haaland",
-        "Jo\u00e3o Pedro"
-      ],
-      "bench": [
-        "Leno",
-        "Kostoulas",
-        "Calafiori",
-        "Vuskovic"
       ]
     },
     {
@@ -1567,30 +1567,6 @@
       ]
     },
     {
-      "entry_id": 2798038,
-      "team_name": "CookedRice",
-      "manager": "Abhishek Jaiswal",
-      "starters": [
-        "Verbruggen",
-        "Calafiori",
-        "De Cuyper",
-        "Egan",
-        "Wirtz",
-        "Rogers",
-        "Manzambi",
-        "\u00d8degaard",
-        "Calvert-Lewin",
-        "Haaland",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Kinsky",
-        "Gakpo",
-        "Maguire",
-        "Bogle"
-      ]
-    },
-    {
       "entry_id": 5917809,
       "team_name": "Sanjeev's Team",
       "manager": "Sanjeev Niroula",
@@ -1612,6 +1588,30 @@
         "Gomez",
         "Gu\u00e9hi",
         "van Ewijk"
+      ]
+    },
+    {
+      "entry_id": 2798038,
+      "team_name": "CookedRice",
+      "manager": "Abhishek Jaiswal",
+      "starters": [
+        "Verbruggen",
+        "Calafiori",
+        "De Cuyper",
+        "Egan",
+        "Wirtz",
+        "Rogers",
+        "Manzambi",
+        "\u00d8degaard",
+        "Calvert-Lewin",
+        "Haaland",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Kinsky",
+        "Gakpo",
+        "Maguire",
+        "Bogle"
       ]
     },
     {
@@ -1639,30 +1639,6 @@
       ]
     },
     {
-      "entry_id": 1966921,
-      "team_name": "FalamBottleKagaj",
-      "manager": "Rijan Bajagain",
-      "starters": [
-        "Trafford",
-        "Gabriel",
-        "Silva",
-        "Muharemovi\u0107",
-        "De Cuyper",
-        "Rogers",
-        "Szoboszlai",
-        "Maddison",
-        "Barnes",
-        "Haaland",
-        "Thiago"
-      ],
-      "bench": [
-        "Dubravka",
-        "Barry",
-        "Gro\u00df",
-        "Vuskovic"
-      ]
-    },
-    {
       "entry_id": 3479050,
       "team_name": "chelsea FC",
       "manager": "Prasis Timilsena",
@@ -1684,6 +1660,30 @@
         "Tavernier",
         "van Ewijk",
         "Ajayi"
+      ]
+    },
+    {
+      "entry_id": 1966921,
+      "team_name": "FalamBottleKagaj",
+      "manager": "Rijan Bajagain",
+      "starters": [
+        "Trafford",
+        "Gabriel",
+        "Silva",
+        "Muharemovi\u0107",
+        "De Cuyper",
+        "Rogers",
+        "Szoboszlai",
+        "Maddison",
+        "Barnes",
+        "Haaland",
+        "Thiago"
+      ],
+      "bench": [
+        "Dubravka",
+        "Barry",
+        "Gro\u00df",
+        "Vuskovic"
       ]
     },
     {
@@ -1854,6 +1854,16 @@
         "contribution": 0
       },
       {
+        "entry_id": 1843084,
+        "team_name": "Gura's Invincibles",
+        "manager": "Prashant Guragai",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
         "entry_id": 254926,
         "team_name": "Vrum Vrummmmmm",
         "manager": "Mahesh Acharya",
@@ -1867,16 +1877,6 @@
         "entry_id": 464574,
         "team_name": "40 Points & Prayers",
         "manager": "Mohan S Madai",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
-        "entry_id": 1843084,
-        "team_name": "Gura's Invincibles",
-        "manager": "Prashant Guragai",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -2024,21 +2024,21 @@
         "contribution": 0
       },
       {
-        "entry_id": 2798038,
-        "team_name": "CookedRice",
-        "manager": "Abhishek Jaiswal",
-        "element_id": 15,
-        "player_name": "\u00d8degaard",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 5917809,
         "team_name": "Sanjeev's Team",
         "manager": "Sanjeev Niroula",
         "element_id": 411,
         "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 2798038,
+        "team_name": "CookedRice",
+        "manager": "Abhishek Jaiswal",
+        "element_id": 15,
+        "player_name": "\u00d8degaard",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
@@ -2054,21 +2054,21 @@
         "contribution": 0
       },
       {
-        "entry_id": 1966921,
-        "team_name": "FalamBottleKagaj",
-        "manager": "Rijan Bajagain",
-        "element_id": 106,
-        "player_name": "Thiago",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 3479050,
         "team_name": "chelsea FC",
         "manager": "Prasis Timilsena",
         "element_id": 411,
         "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 1966921,
+        "team_name": "FalamBottleKagaj",
+        "manager": "Rijan Bajagain",
+        "element_id": 106,
+        "player_name": "Thiago",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
