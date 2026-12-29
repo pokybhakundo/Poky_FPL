@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:50:27.972145+00:00",
+  "generated_at": "2026-12-29T19:55:32.975360+00:00",
   "form": {
     "gws": [
       13,
@@ -385,25 +385,6 @@
       ]
     },
     {
-      "entry_id": 2310055,
-      "team_name": "NetSix&Chill FC",
-      "manager": "Sabin Shrestha",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 14
-        },
-        {
-          "name": "wildcard",
-          "gw": 18
-        }
-      ]
-    },
-    {
       "entry_id": 3309536,
       "team_name": "Everest Eleven",
       "manager": "Anil Ghimire",
@@ -418,6 +399,25 @@
         },
         {
           "name": "freehit",
+          "gw": 18
+        }
+      ]
+    },
+    {
+      "entry_id": 2310055,
+      "team_name": "NetSix&Chill FC",
+      "manager": "Sabin Shrestha",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 14
+        },
+        {
+          "name": "wildcard",
           "gw": 18
         }
       ]
@@ -480,25 +480,25 @@
       ]
     },
     {
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
+      "entry_id": 254926,
+      "team_name": "Vrum Vrummmmmm",
+      "manager": "Mahesh Acharya",
       "chips": [
         {
           "name": "bboost",
           "gw": 1
         },
         {
-          "name": "3xc",
+          "name": "wildcard",
           "gw": 3
         },
         {
-          "name": "wildcard",
-          "gw": 4
+          "name": "freehit",
+          "gw": 14
         },
         {
-          "name": "freehit",
-          "gw": 9
+          "name": "3xc",
+          "gw": 18
         }
       ]
     },
@@ -526,24 +526,47 @@
       ]
     },
     {
-      "entry_id": 254926,
-      "team_name": "Vrum Vrummmmmm",
-      "manager": "Mahesh Acharya",
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
       "chips": [
         {
           "name": "bboost",
           "gw": 1
         },
         {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 4
+        },
+        {
+          "name": "freehit",
+          "gw": 9
+        }
+      ]
+    },
+    {
+      "entry_id": 500535,
+      "team_name": "Jhol Momo",
+      "manager": "Akash Shrestha",
+      "chips": [
+        {
           "name": "wildcard",
           "gw": 3
         },
         {
-          "name": "freehit",
+          "name": "3xc",
           "gw": 14
         },
         {
-          "name": "3xc",
+          "name": "bboost",
+          "gw": 17
+        },
+        {
+          "name": "freehit",
           "gw": 18
         }
       ]
@@ -568,29 +591,6 @@
         {
           "name": "wildcard",
           "gw": 6
-        }
-      ]
-    },
-    {
-      "entry_id": 500535,
-      "team_name": "Jhol Momo",
-      "manager": "Akash Shrestha",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "3xc",
-          "gw": 14
-        },
-        {
-          "name": "bboost",
-          "gw": 17
-        },
-        {
-          "name": "freehit",
-          "gw": 18
         }
       ]
     },
@@ -641,21 +641,6 @@
       ]
     },
     {
-      "entry_id": 4048482,
-      "team_name": "Bhaire FC",
-      "manager": "Saujan Acharya",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 16
-        },
-        {
-          "name": "freehit",
-          "gw": 17
-        }
-      ]
-    },
-    {
       "entry_id": 2253554,
       "team_name": "Soraaa",
       "manager": "Subigya Shah",
@@ -667,6 +652,21 @@
         {
           "name": "3xc",
           "gw": 4
+        }
+      ]
+    },
+    {
+      "entry_id": 4048482,
+      "team_name": "Bhaire FC",
+      "manager": "Saujan Acharya",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 16
+        },
+        {
+          "name": "freehit",
+          "gw": 17
         }
       ]
     },
@@ -717,6 +717,25 @@
       ]
     },
     {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 14
+        },
+        {
+          "name": "3xc",
+          "gw": 16
+        },
+        {
+          "name": "freehit",
+          "gw": 18
+        }
+      ]
+    },
+    {
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
@@ -751,25 +770,6 @@
         {
           "name": "freehit",
           "gw": 5
-        }
-      ]
-    },
-    {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 14
-        },
-        {
-          "name": "3xc",
-          "gw": 16
-        },
-        {
-          "name": "freehit",
-          "gw": 18
         }
       ]
     },
@@ -1039,30 +1039,6 @@
       ]
     },
     {
-      "entry_id": 2310055,
-      "team_name": "NetSix&Chill FC",
-      "manager": "Sabin Shrestha",
-      "starters": [
-        "Raya",
-        "De Cuyper",
-        "Ajer",
-        "Hill",
-        "Barnes",
-        "\u00d8degaard",
-        "Gro\u00df",
-        "Rogers",
-        "Thiago",
-        "Havertz",
-        "Haaland"
-      ],
-      "bench": [
-        "Verbruggen",
-        "Ajayi",
-        "Manzambi",
-        "Jacquet"
-      ]
-    },
-    {
       "entry_id": 3309536,
       "team_name": "Everest Eleven",
       "manager": "Anil Ghimire",
@@ -1084,6 +1060,30 @@
         "Hughes",
         "van Ewijk",
         "Diop"
+      ]
+    },
+    {
+      "entry_id": 2310055,
+      "team_name": "NetSix&Chill FC",
+      "manager": "Sabin Shrestha",
+      "starters": [
+        "Raya",
+        "De Cuyper",
+        "Ajer",
+        "Hill",
+        "Barnes",
+        "\u00d8degaard",
+        "Gro\u00df",
+        "Rogers",
+        "Thiago",
+        "Havertz",
+        "Haaland"
+      ],
+      "bench": [
+        "Verbruggen",
+        "Ajayi",
+        "Manzambi",
+        "Jacquet"
       ]
     },
     {
@@ -1159,27 +1159,27 @@
       ]
     },
     {
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
+      "entry_id": 254926,
+      "team_name": "Vrum Vrummmmmm",
+      "manager": "Mahesh Acharya",
       "starters": [
-        "Kinsky",
-        "De Cuyper",
-        "Ajer",
-        "Hall",
+        "Verbruggen",
+        "Vuskovic",
+        "Hill",
+        "Muharemovi\u0107",
+        "B.Fernandes",
         "Rogers",
-        "\u00d8degaard",
-        "O.Dango",
-        "Wirtz",
-        "Manzambi",
-        "Haaland",
-        "Jo\u00e3o Pedro"
+        "Tavernier",
+        "Lewis-Potter",
+        "Jo\u00e3o Pedro",
+        "Calvert-Lewin",
+        "Haaland"
       ],
       "bench": [
-        "Leno",
-        "Kostoulas",
+        "Forster",
+        "Gro\u00df",
         "Calafiori",
-        "Vuskovic"
+        "Davis"
       ]
     },
     {
@@ -1207,51 +1207,27 @@
       ]
     },
     {
-      "entry_id": 254926,
-      "team_name": "Vrum Vrummmmmm",
-      "manager": "Mahesh Acharya",
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
       "starters": [
-        "Verbruggen",
-        "Vuskovic",
-        "Hill",
-        "Muharemovi\u0107",
-        "B.Fernandes",
-        "Rogers",
-        "Tavernier",
-        "Lewis-Potter",
-        "Jo\u00e3o Pedro",
-        "Calvert-Lewin",
-        "Haaland"
-      ],
-      "bench": [
-        "Forster",
-        "Gro\u00df",
-        "Calafiori",
-        "Davis"
-      ]
-    },
-    {
-      "entry_id": 464574,
-      "team_name": "40 Points & Prayers",
-      "manager": "Mohan S Madai",
-      "starters": [
-        "Verbruggen",
-        "Silva",
-        "Elvedi",
+        "Kinsky",
         "De Cuyper",
-        "Wirtz",
-        "Gro\u00df",
+        "Ajer",
+        "Hall",
         "Rogers",
-        "Tavernier",
-        "Barnes",
-        "Thiago",
-        "Haaland"
+        "\u00d8degaard",
+        "O.Dango",
+        "Wirtz",
+        "Manzambi",
+        "Haaland",
+        "Jo\u00e3o Pedro"
       ],
       "bench": [
-        "Palmer",
-        "Evanilson",
-        "Van Hecke",
-        "Thomas"
+        "Leno",
+        "Kostoulas",
+        "Calafiori",
+        "Vuskovic"
       ]
     },
     {
@@ -1275,6 +1251,30 @@
         "Balcombe",
         "Anthony",
         "Egan",
+        "Thomas"
+      ]
+    },
+    {
+      "entry_id": 464574,
+      "team_name": "40 Points & Prayers",
+      "manager": "Mohan S Madai",
+      "starters": [
+        "Verbruggen",
+        "Silva",
+        "Elvedi",
+        "De Cuyper",
+        "Wirtz",
+        "Gro\u00df",
+        "Rogers",
+        "Tavernier",
+        "Barnes",
+        "Thiago",
+        "Haaland"
+      ],
+      "bench": [
+        "Palmer",
+        "Evanilson",
+        "Van Hecke",
         "Thomas"
       ]
     },
@@ -1327,30 +1327,6 @@
       ]
     },
     {
-      "entry_id": 4048482,
-      "team_name": "Bhaire FC",
-      "manager": "Saujan Acharya",
-      "starters": [
-        "Verbruggen",
-        "Hall",
-        "De Cuyper",
-        "Ajer",
-        "Wirtz",
-        "Gro\u00df",
-        "Ndiaye",
-        "Barnes",
-        "Evanilson",
-        "N.Jackson",
-        "Haaland"
-      ],
-      "bench": [
-        "Sels",
-        "Calafiori",
-        "Belloumi",
-        "Van Hecke"
-      ]
-    },
-    {
       "entry_id": 2253554,
       "team_name": "Soraaa",
       "manager": "Subigya Shah",
@@ -1372,6 +1348,30 @@
         "Belloumi",
         "Justin",
         "Ajayi"
+      ]
+    },
+    {
+      "entry_id": 4048482,
+      "team_name": "Bhaire FC",
+      "manager": "Saujan Acharya",
+      "starters": [
+        "Verbruggen",
+        "Hall",
+        "De Cuyper",
+        "Ajer",
+        "Wirtz",
+        "Gro\u00df",
+        "Ndiaye",
+        "Barnes",
+        "Evanilson",
+        "N.Jackson",
+        "Haaland"
+      ],
+      "bench": [
+        "Sels",
+        "Calafiori",
+        "Belloumi",
+        "Van Hecke"
       ]
     },
     {
@@ -1423,6 +1423,30 @@
       ]
     },
     {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "starters": [
+        "Trafford",
+        "De Cuyper",
+        "Muharemovi\u0107",
+        "Maguire",
+        "B.Fernandes",
+        "Barnes",
+        "Rashford",
+        "Rogers",
+        "Haaland",
+        "Thiago",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Verbruggen",
+        "Ahoka",
+        "O'Nien",
+        "Thomas"
+      ]
+    },
+    {
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
@@ -1468,30 +1492,6 @@
         "O.Dango",
         "Mykolenko",
         "Mitchell"
-      ]
-    },
-    {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "starters": [
-        "Trafford",
-        "De Cuyper",
-        "Muharemovi\u0107",
-        "Maguire",
-        "B.Fernandes",
-        "Barnes",
-        "Rashford",
-        "Rogers",
-        "Haaland",
-        "Thiago",
-        "Calvert-Lewin"
-      ],
-      "bench": [
-        "Verbruggen",
-        "Ahoka",
-        "O'Nien",
-        "Thomas"
       ]
     },
     {
@@ -1804,9 +1804,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 2310055,
-        "team_name": "NetSix&Chill FC",
-        "manager": "Sabin Shrestha",
+        "entry_id": 3309536,
+        "team_name": "Everest Eleven",
+        "manager": "Anil Ghimire",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1814,9 +1814,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 3309536,
-        "team_name": "Everest Eleven",
-        "manager": "Anil Ghimire",
+        "entry_id": 2310055,
+        "team_name": "NetSix&Chill FC",
+        "manager": "Sabin Shrestha",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1854,13 +1854,13 @@
         "contribution": 0
       },
       {
-        "entry_id": 1843084,
-        "team_name": "Gura's Invincibles",
-        "manager": "Prashant Guragai",
-        "element_id": 411,
-        "player_name": "Haaland",
+        "entry_id": 254926,
+        "team_name": "Vrum Vrummmmmm",
+        "manager": "Mahesh Acharya",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
         "points": 0,
-        "multiplier": 2,
+        "multiplier": 3,
         "contribution": 0
       },
       {
@@ -1874,19 +1874,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 254926,
-        "team_name": "Vrum Vrummmmmm",
-        "manager": "Mahesh Acharya",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 0,
-        "multiplier": 3,
-        "contribution": 0
-      },
-      {
-        "entry_id": 464574,
-        "team_name": "40 Points & Prayers",
-        "manager": "Mohan S Madai",
+        "entry_id": 1843084,
+        "team_name": "Gura's Invincibles",
+        "manager": "Prashant Guragai",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1899,6 +1889,16 @@
         "manager": "Akash Shrestha",
         "element_id": 426,
         "player_name": "B.Fernandes",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 464574,
+        "team_name": "40 Points & Prayers",
+        "manager": "Mohan S Madai",
+        "element_id": 411,
+        "player_name": "Haaland",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
@@ -1924,21 +1924,21 @@
         "contribution": 0
       },
       {
-        "entry_id": 4048482,
-        "team_name": "Bhaire FC",
-        "manager": "Saujan Acharya",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 2253554,
         "team_name": "Soraaa",
         "manager": "Subigya Shah",
         "element_id": 40,
         "player_name": "Rogers",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 4048482,
+        "team_name": "Bhaire FC",
+        "manager": "Saujan Acharya",
+        "element_id": 411,
+        "player_name": "Haaland",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
@@ -1964,6 +1964,16 @@
         "contribution": 0
       },
       {
+        "entry_id": 3769764,
+        "team_name": "XabiBaby",
+        "manager": "Rikesh Puri",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
         "entry_id": 1913463,
         "team_name": "nkzzz_21",
         "manager": "Nischal Koirala",
@@ -1979,16 +1989,6 @@
         "manager": "Rakesh Itani",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
-        "entry_id": 3769764,
-        "team_name": "XabiBaby",
-        "manager": "Rikesh Puri",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
         "points": 0,
         "multiplier": 2,
         "contribution": 0

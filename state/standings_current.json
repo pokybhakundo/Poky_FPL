@@ -1,6 +1,6 @@
 {
   "gw": 18,
-  "generated_at": "2026-12-29T19:50:28.378514+00:00",
+  "generated_at": "2026-12-29T19:55:33.258281+00:00",
   "classic": [
     {
       "rank": 1,
@@ -15,8 +15,8 @@
       "entry_id": 1966033,
       "team_name": "Or3gonian",
       "manager": "Biraj Shakya",
-      "gw_points": 8,
-      "total_points": 1157
+      "gw_points": 11,
+      "total_points": 1160
     },
     {
       "rank": 3,
@@ -31,24 +31,24 @@
       "entry_id": 1575639,
       "team_name": "SpecialOne",
       "manager": "Ganesh Sapkota",
-      "gw_points": 8,
-      "total_points": 1097
+      "gw_points": 11,
+      "total_points": 1100
     },
     {
       "rank": 5,
+      "entry_id": 3309536,
+      "team_name": "Everest Eleven",
+      "manager": "Anil Ghimire",
+      "gw_points": 9,
+      "total_points": 1075
+    },
+    {
+      "rank": 6,
       "entry_id": 2310055,
       "team_name": "NetSix&Chill FC",
       "manager": "Sabin Shrestha",
       "gw_points": 2,
       "total_points": 1074
-    },
-    {
-      "rank": 6,
-      "entry_id": 3309536,
-      "team_name": "Everest Eleven",
-      "manager": "Anil Ghimire",
-      "gw_points": 6,
-      "total_points": 1072
     },
     {
       "rank": 7,
@@ -63,19 +63,35 @@
       "entry_id": 1595343,
       "team_name": "Janta Tanna Chahncha",
       "manager": "Ankit Bhaukajee",
-      "gw_points": 8,
-      "total_points": 1061
+      "gw_points": 11,
+      "total_points": 1064
     },
     {
       "rank": 9,
       "entry_id": 228817,
       "team_name": "4toothee1",
       "manager": "shakti karki",
-      "gw_points": 10,
-      "total_points": 1060
+      "gw_points": 13,
+      "total_points": 1063
     },
     {
       "rank": 10,
+      "entry_id": 254926,
+      "team_name": "Vrum Vrummmmmm",
+      "manager": "Mahesh Acharya",
+      "gw_points": 11,
+      "total_points": 1054
+    },
+    {
+      "rank": 11,
+      "entry_id": 36783,
+      "team_name": "Kids to Unc's FC",
+      "manager": "Bishal Neupane",
+      "gw_points": 3,
+      "total_points": 1053
+    },
+    {
+      "rank": 12,
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -83,23 +99,15 @@
       "total_points": 1053
     },
     {
-      "rank": 11,
-      "entry_id": 36783,
-      "team_name": "Kids to Unc's FC",
-      "manager": "Bishal Neupane",
-      "gw_points": 1,
-      "total_points": 1051
-    },
-    {
-      "rank": 12,
-      "entry_id": 254926,
-      "team_name": "Vrum Vrummmmmm",
-      "manager": "Mahesh Acharya",
-      "gw_points": 8,
-      "total_points": 1051
-    },
-    {
       "rank": 13,
+      "entry_id": 500535,
+      "team_name": "Jhol Momo",
+      "manager": "Akash Shrestha",
+      "gw_points": 9,
+      "total_points": 1049
+    },
+    {
+      "rank": 14,
       "entry_id": 464574,
       "team_name": "40 Points & Prayers",
       "manager": "Mohan S Madai",
@@ -107,44 +115,36 @@
       "total_points": 1048
     },
     {
-      "rank": 14,
-      "entry_id": 500535,
-      "team_name": "Jhol Momo",
-      "manager": "Akash Shrestha",
-      "gw_points": 6,
-      "total_points": 1046
-    },
-    {
       "rank": 15,
       "entry_id": 4122498,
       "team_name": "The Dawgsss",
       "manager": "Rosham Sharma",
-      "gw_points": 7,
-      "total_points": 1035
+      "gw_points": 10,
+      "total_points": 1038
     },
     {
       "rank": 16,
       "entry_id": 1664566,
       "team_name": "Yo pali yestai bhayo",
       "manager": "Karna Karki",
-      "gw_points": 6,
-      "total_points": 1033
+      "gw_points": 9,
+      "total_points": 1036
     },
     {
       "rank": 17,
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "gw_points": 11,
+      "total_points": 1024
+    },
+    {
+      "rank": 18,
       "entry_id": 4048482,
       "team_name": "Bhaire FC",
       "manager": "Saujan Acharya",
       "gw_points": 3,
       "total_points": 1022
-    },
-    {
-      "rank": 18,
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "gw_points": 8,
-      "total_points": 1021
     },
     {
       "rank": 19,
@@ -164,6 +164,14 @@
     },
     {
       "rank": 21,
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "gw_points": 13,
+      "total_points": 1014
+    },
+    {
+      "rank": 22,
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
@@ -171,7 +179,7 @@
       "total_points": 1012
     },
     {
-      "rank": 22,
+      "rank": 23,
       "entry_id": 1845615,
       "team_name": "Kylian Dictator",
       "manager": "Rakesh Itani",
@@ -179,20 +187,12 @@
       "total_points": 1009
     },
     {
-      "rank": 23,
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "gw_points": 8,
-      "total_points": 1009
-    },
-    {
       "rank": 24,
       "entry_id": 2546180,
       "team_name": "Pharaoh's Team",
       "manager": "Don theGod",
-      "gw_points": 7,
-      "total_points": 991
+      "gw_points": 10,
+      "total_points": 994
     },
     {
       "rank": 25,
@@ -203,20 +203,20 @@
       "total_points": 989
     },
     {
-      "rank": 26,
+      "rank": 25,
       "entry_id": 2659214,
       "team_name": "Yoro Wizard Harry",
       "manager": "Aayush Jha",
-      "gw_points": 9,
-      "total_points": 986
+      "gw_points": 12,
+      "total_points": 989
     },
     {
       "rank": 27,
       "entry_id": 2798038,
       "team_name": "CookedRice",
       "manager": "Abhishek Jaiswal",
-      "gw_points": 8,
-      "total_points": 973
+      "gw_points": 11,
+      "total_points": 976
     },
     {
       "rank": 28,
@@ -239,16 +239,16 @@
       "entry_id": 1966921,
       "team_name": "FalamBottleKagaj",
       "manager": "Rijan Bajagain",
-      "gw_points": 3,
-      "total_points": 956
+      "gw_points": 5,
+      "total_points": 958
     },
     {
       "rank": 31,
       "entry_id": 3479050,
       "team_name": "chelsea FC",
       "manager": "Prasis Timilsena",
-      "gw_points": 3,
-      "total_points": 947
+      "gw_points": 4,
+      "total_points": 948
     },
     {
       "rank": 32,
@@ -263,8 +263,8 @@
       "entry_id": 2435657,
       "team_name": "HawaHawai",
       "manager": "Rajendra Shrestha",
-      "gw_points": 12,
-      "total_points": 924
+      "gw_points": 16,
+      "total_points": 928
     },
     {
       "rank": 34,
