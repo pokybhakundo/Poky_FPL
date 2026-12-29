@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-29T19:35:20.895739+00:00",
+  "generated_at": "2026-12-29T19:40:27.445192+00:00",
   "next_deadline": "2027-01-01T18:30:00Z",
   "current_gw": 18,
   "current_gw_finalized": false,
@@ -249,7 +249,7 @@
     },
     {
       "gw": 18,
-      "points": 8,
+      "points": 12,
       "shared": false,
       "provisional": true,
       "winners": [
@@ -341,8 +341,8 @@
     {
       "month": "December",
       "label": "December",
-      "points": 378,
-      "shared": true,
+      "points": 381,
+      "shared": false,
       "provisional": true,
       "gameweeks": [
         13,
@@ -354,14 +354,9 @@
       ],
       "winners": [
         {
-          "entry_id": 33334,
-          "team_name": "Not too Xabi",
-          "manager": "Swapnil Tiwari"
-        },
-        {
-          "entry_id": 75325,
-          "team_name": "CuledBarca",
-          "manager": "Kaushal Raj Ghimire"
+          "entry_id": 500535,
+          "team_name": "Jhol Momo",
+          "manager": "Akash Shrestha"
         }
       ]
     }
