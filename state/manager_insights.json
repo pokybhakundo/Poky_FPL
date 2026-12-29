@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:15:31.869835+00:00",
+  "generated_at": "2026-12-29T21:20:28.213749+00:00",
   "form": {
     "gws": [
       13,
@@ -740,6 +740,21 @@
       ]
     },
     {
+      "entry_id": 1913463,
+      "team_name": "nkzzz_21",
+      "manager": "Nischal Koirala",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 9
+        },
+        {
+          "name": "freehit",
+          "gw": 17
+        }
+      ]
+    },
+    {
       "entry_id": 3769764,
       "team_name": "XabiBaby",
       "manager": "Rikesh Puri",
@@ -755,21 +770,6 @@
         {
           "name": "freehit",
           "gw": 18
-        }
-      ]
-    },
-    {
-      "entry_id": 1913463,
-      "team_name": "nkzzz_21",
-      "manager": "Nischal Koirala",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 9
-        },
-        {
-          "name": "freehit",
-          "gw": 17
         }
       ]
     },
@@ -1447,30 +1447,6 @@
       ]
     },
     {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "starters": [
-        "Trafford",
-        "De Cuyper",
-        "Muharemovi\u0107",
-        "Maguire",
-        "B.Fernandes",
-        "Barnes",
-        "Rashford",
-        "Rogers",
-        "Haaland",
-        "Thiago",
-        "Calvert-Lewin"
-      ],
-      "bench": [
-        "Verbruggen",
-        "Ahoka",
-        "O'Nien",
-        "Thomas"
-      ]
-    },
-    {
       "entry_id": 1913463,
       "team_name": "nkzzz_21",
       "manager": "Nischal Koirala",
@@ -1492,6 +1468,30 @@
         "Van Hecke",
         "Barry",
         "Diop"
+      ]
+    },
+    {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "starters": [
+        "Trafford",
+        "De Cuyper",
+        "Muharemovi\u0107",
+        "Maguire",
+        "B.Fernandes",
+        "Barnes",
+        "Rashford",
+        "Rogers",
+        "Haaland",
+        "Thiago",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Verbruggen",
+        "Ahoka",
+        "O'Nien",
+        "Thomas"
       ]
     },
     {
@@ -1974,16 +1974,6 @@
         "contribution": 2
       },
       {
-        "entry_id": 3769764,
-        "team_name": "XabiBaby",
-        "manager": "Rikesh Puri",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 1913463,
         "team_name": "nkzzz_21",
         "manager": "Nischal Koirala",
@@ -1992,6 +1982,16 @@
         "points": 1,
         "multiplier": 2,
         "contribution": 2
+      },
+      {
+        "entry_id": 3769764,
+        "team_name": "XabiBaby",
+        "manager": "Rikesh Puri",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
       },
       {
         "entry_id": 165293,
