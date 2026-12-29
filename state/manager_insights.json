@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:10:25.842699+00:00",
+  "generated_at": "2026-12-29T20:15:26.272538+00:00",
   "form": {
     "gws": [
       13,
@@ -480,6 +480,29 @@
       ]
     },
     {
+      "entry_id": 464574,
+      "team_name": "40 Points & Prayers",
+      "manager": "Mohan S Madai",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 5
+        },
+        {
+          "name": "wildcard",
+          "gw": 6
+        }
+      ]
+    },
+    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -522,29 +545,6 @@
         {
           "name": "3xc",
           "gw": 18
-        }
-      ]
-    },
-    {
-      "entry_id": 464574,
-      "team_name": "40 Points & Prayers",
-      "manager": "Mohan S Madai",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 5
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
         }
       ]
     },
@@ -1159,6 +1159,30 @@
       ]
     },
     {
+      "entry_id": 464574,
+      "team_name": "40 Points & Prayers",
+      "manager": "Mohan S Madai",
+      "starters": [
+        "Verbruggen",
+        "Silva",
+        "Elvedi",
+        "De Cuyper",
+        "Wirtz",
+        "Gro\u00df",
+        "Rogers",
+        "Tavernier",
+        "Barnes",
+        "Thiago",
+        "Haaland"
+      ],
+      "bench": [
+        "Palmer",
+        "Evanilson",
+        "Van Hecke",
+        "Thomas"
+      ]
+    },
+    {
       "entry_id": 1843084,
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
@@ -1204,30 +1228,6 @@
         "Gro\u00df",
         "Calafiori",
         "Davis"
-      ]
-    },
-    {
-      "entry_id": 464574,
-      "team_name": "40 Points & Prayers",
-      "manager": "Mohan S Madai",
-      "starters": [
-        "Verbruggen",
-        "Silva",
-        "Elvedi",
-        "De Cuyper",
-        "Wirtz",
-        "Gro\u00df",
-        "Rogers",
-        "Tavernier",
-        "Barnes",
-        "Thiago",
-        "Haaland"
-      ],
-      "bench": [
-        "Palmer",
-        "Evanilson",
-        "Van Hecke",
-        "Thomas"
       ]
     },
     {
@@ -1854,6 +1854,16 @@
         "contribution": 0
       },
       {
+        "entry_id": 464574,
+        "team_name": "40 Points & Prayers",
+        "manager": "Mohan S Madai",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
         "entry_id": 1843084,
         "team_name": "Gura's Invincibles",
         "manager": "Prashant Guragai",
@@ -1871,16 +1881,6 @@
         "player_name": "B.Fernandes",
         "points": 0,
         "multiplier": 3,
-        "contribution": 0
-      },
-      {
-        "entry_id": 464574,
-        "team_name": "40 Points & Prayers",
-        "manager": "Mohan S Madai",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 2,
         "contribution": 0
       },
       {
