@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2026-12-29T18:40:25.907574+00:00",
+  "generated_at": "2026-12-29T18:45:24.734284+00:00",
   "next_deadline": "2027-01-01T18:30:00Z",
   "current_gw": 18,
   "current_gw_finalized": false,
@@ -249,16 +249,10 @@
     },
     {
       "gw": 18,
-      "points": 107,
+      "points": 0,
       "shared": false,
       "provisional": true,
-      "winners": [
-        {
-          "entry_id": 75325,
-          "team_name": "CuledBarca",
-          "manager": "Kaushal Raj Ghimire"
-        }
-      ]
+      "winners": []
     }
   ],
   "manager_of_the_month": [
@@ -341,7 +335,7 @@
     {
       "month": "December",
       "label": "December",
-      "points": 483,
+      "points": 376,
       "shared": false,
       "provisional": true,
       "gameweeks": [
