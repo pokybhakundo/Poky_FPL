@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:40:24.656435+00:00",
+  "generated_at": "2026-12-30T21:45:28.054376+00:00",
   "form": {
     "gws": [
       13,
@@ -698,21 +698,6 @@
       ]
     },
     {
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 2
-        },
-        {
-          "name": "3xc",
-          "gw": 4
-        }
-      ]
-    },
-    {
       "entry_id": 4048482,
       "team_name": "Bhaire FC",
       "manager": "Saujan Acharya",
@@ -724,6 +709,21 @@
         {
           "name": "freehit",
           "gw": 17
+        }
+      ]
+    },
+    {
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 2
+        },
+        {
+          "name": "3xc",
+          "gw": 4
         }
       ]
     },
@@ -1399,30 +1399,6 @@
       ]
     },
     {
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "starters": [
-        "Verbruggen",
-        "Calafiori",
-        "Kayode",
-        "De Cuyper",
-        "Rogers",
-        "Gro\u00df",
-        "Wirtz",
-        "B.Fernandes",
-        "Haaland",
-        "Calvert-Lewin",
-        "Barry"
-      ],
-      "bench": [
-        "Kelleher",
-        "Belloumi",
-        "Justin",
-        "Ajayi"
-      ]
-    },
-    {
       "entry_id": 4048482,
       "team_name": "Bhaire FC",
       "manager": "Saujan Acharya",
@@ -1444,6 +1420,30 @@
         "Calafiori",
         "Belloumi",
         "Van Hecke"
+      ]
+    },
+    {
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "starters": [
+        "Verbruggen",
+        "Calafiori",
+        "Kayode",
+        "De Cuyper",
+        "Rogers",
+        "Gro\u00df",
+        "Wirtz",
+        "B.Fernandes",
+        "Haaland",
+        "Calvert-Lewin",
+        "Barry"
+      ],
+      "bench": [
+        "Kelleher",
+        "Belloumi",
+        "Justin",
+        "Ajayi"
       ]
     },
     {
@@ -1954,16 +1954,6 @@
         "contribution": 4
       },
       {
-        "entry_id": 2253554,
-        "team_name": "Soraaa",
-        "manager": "Subigya Shah",
-        "element_id": 40,
-        "player_name": "Rogers",
-        "points": 7,
-        "multiplier": 2,
-        "contribution": 14
-      },
-      {
         "entry_id": 4048482,
         "team_name": "Bhaire FC",
         "manager": "Saujan Acharya",
@@ -1972,6 +1962,16 @@
         "points": 2,
         "multiplier": 2,
         "contribution": 4
+      },
+      {
+        "entry_id": 2253554,
+        "team_name": "Soraaa",
+        "manager": "Subigya Shah",
+        "element_id": 40,
+        "player_name": "Rogers",
+        "points": 7,
+        "multiplier": 2,
+        "contribution": 14
       },
       {
         "entry_id": 969893,
@@ -2099,9 +2099,9 @@
         "manager": "MESSI GOAT",
         "element_id": 379,
         "player_name": "Isak",
-        "points": 1,
+        "points": 2,
         "multiplier": 2,
-        "contribution": 2
+        "contribution": 4
       }
     ],
     "summary": [
@@ -2138,7 +2138,7 @@
       {
         "player_name": "Isak",
         "count": 1,
-        "points": 1
+        "points": 2
       }
     ]
   },
@@ -5382,7 +5382,7 @@
         "entry_id": 1955412,
         "team_name": "MAGA",
         "manager": "MESSI GOAT",
-        "total": 88,
+        "total": 90,
         "gws": {
           "1": {
             "points": 4,
@@ -5470,7 +5470,7 @@
             "is_tc": false
           },
           "18": {
-            "points": 2,
+            "points": 4,
             "player_name": "Isak",
             "is_tc": false
           }
