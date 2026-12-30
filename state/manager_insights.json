@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:00:55.399841+00:00",
+  "generated_at": "2026-12-30T20:05:21.877961+00:00",
   "form": {
     "gws": [
       13,
@@ -618,6 +618,21 @@
       ]
     },
     {
+      "entry_id": 4048482,
+      "team_name": "Bhaire FC",
+      "manager": "Saujan Acharya",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 16
+        },
+        {
+          "name": "freehit",
+          "gw": 17
+        }
+      ]
+    },
+    {
       "entry_id": 3769764,
       "team_name": "XabiBaby",
       "manager": "Rikesh Puri",
@@ -633,21 +648,6 @@
         {
           "name": "freehit",
           "gw": 18
-        }
-      ]
-    },
-    {
-      "entry_id": 4048482,
-      "team_name": "Bhaire FC",
-      "manager": "Saujan Acharya",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 16
-        },
-        {
-          "name": "freehit",
-          "gw": 17
         }
       ]
     },
@@ -1303,30 +1303,6 @@
       ]
     },
     {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "starters": [
-        "Trafford",
-        "De Cuyper",
-        "Muharemovi\u0107",
-        "Maguire",
-        "B.Fernandes",
-        "Barnes",
-        "Rashford",
-        "Rogers",
-        "Haaland",
-        "Thiago",
-        "Calvert-Lewin"
-      ],
-      "bench": [
-        "Verbruggen",
-        "Ahoka",
-        "O'Nien",
-        "Thomas"
-      ]
-    },
-    {
       "entry_id": 4048482,
       "team_name": "Bhaire FC",
       "manager": "Saujan Acharya",
@@ -1348,6 +1324,30 @@
         "Calafiori",
         "Belloumi",
         "Van Hecke"
+      ]
+    },
+    {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "starters": [
+        "Trafford",
+        "De Cuyper",
+        "Muharemovi\u0107",
+        "Maguire",
+        "B.Fernandes",
+        "Barnes",
+        "Rashford",
+        "Rogers",
+        "Haaland",
+        "Thiago",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Verbruggen",
+        "Ahoka",
+        "O'Nien",
+        "Thomas"
       ]
     },
     {
@@ -1914,16 +1914,6 @@
         "contribution": 4
       },
       {
-        "entry_id": 3769764,
-        "team_name": "XabiBaby",
-        "manager": "Rikesh Puri",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": -1,
-        "multiplier": 2,
-        "contribution": -2
-      },
-      {
         "entry_id": 4048482,
         "team_name": "Bhaire FC",
         "manager": "Saujan Acharya",
@@ -1932,6 +1922,16 @@
         "points": 2,
         "multiplier": 2,
         "contribution": 4
+      },
+      {
+        "entry_id": 3769764,
+        "team_name": "XabiBaby",
+        "manager": "Rikesh Puri",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": -1,
+        "multiplier": 2,
+        "contribution": -2
       },
       {
         "entry_id": 4122498,
@@ -2029,9 +2029,9 @@
         "manager": "Rijan Bajagain",
         "element_id": 106,
         "player_name": "Thiago",
-        "points": 5,
+        "points": 4,
         "multiplier": 2,
-        "contribution": 10
+        "contribution": 8
       },
       {
         "entry_id": 2798038,
@@ -2123,7 +2123,7 @@
       {
         "player_name": "Thiago",
         "count": 1,
-        "points": 5
+        "points": 4
       },
       {
         "player_name": "\u00d8degaard",
@@ -5186,7 +5186,7 @@
         "entry_id": 1966921,
         "team_name": "FalamBottleKagaj",
         "manager": "Rijan Bajagain",
-        "total": 171,
+        "total": 169,
         "gws": {
           "1": {
             "points": 4,
@@ -5274,7 +5274,7 @@
             "is_tc": false
           },
           "18": {
-            "points": 10,
+            "points": 8,
             "player_name": "Thiago",
             "is_tc": false
           }
