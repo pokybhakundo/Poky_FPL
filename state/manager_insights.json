@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:10:27.337244+00:00",
+  "generated_at": "2026-12-30T20:15:32.815859+00:00",
   "form": {
     "gws": [
       13,
@@ -404,25 +404,6 @@
       ]
     },
     {
-      "entry_id": 3309536,
-      "team_name": "Everest Eleven",
-      "manager": "Anil Ghimire",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 9
-        },
-        {
-          "name": "freehit",
-          "gw": 18
-        }
-      ]
-    },
-    {
       "entry_id": 1548786,
       "team_name": "ThunderYeti",
       "manager": "Samir Gyawali",
@@ -438,6 +419,25 @@
         {
           "name": "wildcard",
           "gw": 6
+        }
+      ]
+    },
+    {
+      "entry_id": 3309536,
+      "team_name": "Everest Eleven",
+      "manager": "Anil Ghimire",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "wildcard",
+          "gw": 9
+        },
+        {
+          "name": "freehit",
+          "gw": 18
         }
       ]
     },
@@ -572,29 +572,6 @@
       ]
     },
     {
-      "entry_id": 254926,
-      "team_name": "Vrum Vrummmmmm",
-      "manager": "Mahesh Acharya",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 14
-        },
-        {
-          "name": "3xc",
-          "gw": 18
-        }
-      ]
-    },
-    {
       "entry_id": 1664566,
       "team_name": "Yo pali yestai bhayo",
       "manager": "Karna Karki",
@@ -614,6 +591,29 @@
         {
           "name": "bboost",
           "gw": 17
+        }
+      ]
+    },
+    {
+      "entry_id": 254926,
+      "team_name": "Vrum Vrummmmmm",
+      "manager": "Mahesh Acharya",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 14
+        },
+        {
+          "name": "3xc",
+          "gw": 18
         }
       ]
     },
@@ -1063,30 +1063,6 @@
       ]
     },
     {
-      "entry_id": 3309536,
-      "team_name": "Everest Eleven",
-      "manager": "Anil Ghimire",
-      "starters": [
-        "Lammens",
-        "Hall",
-        "Muharemovi\u0107",
-        "Gabriel",
-        "O.Dango",
-        "Barnes",
-        "Rogers",
-        "B.Fernandes",
-        "Haaland",
-        "Calvert-Lewin",
-        "Thiago"
-      ],
-      "bench": [
-        "Steele",
-        "Hughes",
-        "van Ewijk",
-        "Diop"
-      ]
-    },
-    {
       "entry_id": 1548786,
       "team_name": "ThunderYeti",
       "manager": "Samir Gyawali",
@@ -1108,6 +1084,30 @@
         "Tavernier",
         "Jacquet",
         "Thomas"
+      ]
+    },
+    {
+      "entry_id": 3309536,
+      "team_name": "Everest Eleven",
+      "manager": "Anil Ghimire",
+      "starters": [
+        "Lammens",
+        "Hall",
+        "Muharemovi\u0107",
+        "Gabriel",
+        "O.Dango",
+        "Barnes",
+        "Rogers",
+        "B.Fernandes",
+        "Haaland",
+        "Calvert-Lewin",
+        "Thiago"
+      ],
+      "bench": [
+        "Steele",
+        "Hughes",
+        "van Ewijk",
+        "Diop"
       ]
     },
     {
@@ -1255,30 +1255,6 @@
       ]
     },
     {
-      "entry_id": 254926,
-      "team_name": "Vrum Vrummmmmm",
-      "manager": "Mahesh Acharya",
-      "starters": [
-        "Verbruggen",
-        "Vuskovic",
-        "Hill",
-        "Muharemovi\u0107",
-        "B.Fernandes",
-        "Rogers",
-        "Tavernier",
-        "Lewis-Potter",
-        "Jo\u00e3o Pedro",
-        "Calvert-Lewin",
-        "Haaland"
-      ],
-      "bench": [
-        "Forster",
-        "Gro\u00df",
-        "Calafiori",
-        "Davis"
-      ]
-    },
-    {
       "entry_id": 1664566,
       "team_name": "Yo pali yestai bhayo",
       "manager": "Karna Karki",
@@ -1300,6 +1276,30 @@
         "Tavernier",
         "Muharemovi\u0107",
         "Gro\u00df"
+      ]
+    },
+    {
+      "entry_id": 254926,
+      "team_name": "Vrum Vrummmmmm",
+      "manager": "Mahesh Acharya",
+      "starters": [
+        "Verbruggen",
+        "Vuskovic",
+        "Hill",
+        "Muharemovi\u0107",
+        "B.Fernandes",
+        "Rogers",
+        "Tavernier",
+        "Lewis-Potter",
+        "Jo\u00e3o Pedro",
+        "Calvert-Lewin",
+        "Haaland"
+      ],
+      "bench": [
+        "Forster",
+        "Gro\u00df",
+        "Calafiori",
+        "Davis"
       ]
     },
     {
@@ -1591,30 +1591,6 @@
       ]
     },
     {
-      "entry_id": 2798038,
-      "team_name": "CookedRice",
-      "manager": "Abhishek Jaiswal",
-      "starters": [
-        "Verbruggen",
-        "Calafiori",
-        "De Cuyper",
-        "Egan",
-        "Wirtz",
-        "Rogers",
-        "Manzambi",
-        "\u00d8degaard",
-        "Calvert-Lewin",
-        "Haaland",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Kinsky",
-        "Gakpo",
-        "Maguire",
-        "Bogle"
-      ]
-    },
-    {
       "entry_id": 558137,
       "team_name": "Morethrillesschill11",
       "manager": "Rajiv Bhandari",
@@ -1660,6 +1636,30 @@
         "Gomez",
         "Gu\u00e9hi",
         "van Ewijk"
+      ]
+    },
+    {
+      "entry_id": 2798038,
+      "team_name": "CookedRice",
+      "manager": "Abhishek Jaiswal",
+      "starters": [
+        "Verbruggen",
+        "Calafiori",
+        "De Cuyper",
+        "Egan",
+        "Wirtz",
+        "Rogers",
+        "Manzambi",
+        "\u00d8degaard",
+        "Calvert-Lewin",
+        "Haaland",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Kinsky",
+        "Gakpo",
+        "Maguire",
+        "Bogle"
       ]
     },
     {
@@ -1814,9 +1814,9 @@
         "contribution": 4
       },
       {
-        "entry_id": 3309536,
-        "team_name": "Everest Eleven",
-        "manager": "Anil Ghimire",
+        "entry_id": 1548786,
+        "team_name": "ThunderYeti",
+        "manager": "Samir Gyawali",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 2,
@@ -1824,9 +1824,9 @@
         "contribution": 4
       },
       {
-        "entry_id": 1548786,
-        "team_name": "ThunderYeti",
-        "manager": "Samir Gyawali",
+        "entry_id": 3309536,
+        "team_name": "Everest Eleven",
+        "manager": "Anil Ghimire",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 2,
@@ -1894,16 +1894,6 @@
         "contribution": 4
       },
       {
-        "entry_id": 254926,
-        "team_name": "Vrum Vrummmmmm",
-        "manager": "Mahesh Acharya",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": -1,
-        "multiplier": 3,
-        "contribution": -3
-      },
-      {
         "entry_id": 1664566,
         "team_name": "Yo pali yestai bhayo",
         "manager": "Karna Karki",
@@ -1912,6 +1902,16 @@
         "points": 2,
         "multiplier": 2,
         "contribution": 4
+      },
+      {
+        "entry_id": 254926,
+        "team_name": "Vrum Vrummmmmm",
+        "manager": "Mahesh Acharya",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": -1,
+        "multiplier": 3,
+        "contribution": -3
       },
       {
         "entry_id": 4048482,
@@ -2034,16 +2034,6 @@
         "contribution": 8
       },
       {
-        "entry_id": 2798038,
-        "team_name": "CookedRice",
-        "manager": "Abhishek Jaiswal",
-        "element_id": 15,
-        "player_name": "\u00d8degaard",
-        "points": 3,
-        "multiplier": 2,
-        "contribution": 6
-      },
-      {
         "entry_id": 558137,
         "team_name": "Morethrillesschill11",
         "manager": "Rajiv Bhandari",
@@ -2062,6 +2052,16 @@
         "points": 2,
         "multiplier": 2,
         "contribution": 4
+      },
+      {
+        "entry_id": 2798038,
+        "team_name": "CookedRice",
+        "manager": "Abhishek Jaiswal",
+        "element_id": 15,
+        "player_name": "\u00d8degaard",
+        "points": 1,
+        "multiplier": 2,
+        "contribution": 2
       },
       {
         "entry_id": 3479050,
@@ -2128,7 +2128,7 @@
       {
         "player_name": "\u00d8degaard",
         "count": 1,
-        "points": 3
+        "points": 1
       },
       {
         "player_name": "Evanilson",
@@ -4794,7 +4794,7 @@
         "entry_id": 2798038,
         "team_name": "CookedRice",
         "manager": "Abhishek Jaiswal",
-        "total": 200,
+        "total": 196,
         "gws": {
           "1": {
             "points": 4,
@@ -4882,7 +4882,7 @@
             "is_tc": false
           },
           "18": {
-            "points": 6,
+            "points": 2,
             "player_name": "\u00d8degaard",
             "is_tc": false
           }
