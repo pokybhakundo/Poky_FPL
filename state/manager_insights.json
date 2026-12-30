@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:20:28.085749+00:00",
+  "generated_at": "2026-12-30T20:25:28.966903+00:00",
   "form": {
     "gws": [
       13,
@@ -465,25 +465,6 @@
       ]
     },
     {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 6
-        },
-        {
-          "name": "3xc",
-          "gw": 16
-        },
-        {
-          "name": "bboost",
-          "gw": 17
-        }
-      ]
-    },
-    {
       "entry_id": 36783,
       "team_name": "Kids to Unc's FC",
       "manager": "Bishal Neupane",
@@ -503,6 +484,25 @@
         {
           "name": "freehit",
           "gw": 18
+        }
+      ]
+    },
+    {
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 6
+        },
+        {
+          "name": "3xc",
+          "gw": 16
+        },
+        {
+          "name": "bboost",
+          "gw": 17
         }
       ]
     },
@@ -713,6 +713,21 @@
       ]
     },
     {
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 2
+        },
+        {
+          "name": "3xc",
+          "gw": 4
+        }
+      ]
+    },
+    {
       "entry_id": 969893,
       "team_name": "Team Utthan",
       "manager": "Anit Yadav",
@@ -732,21 +747,6 @@
         {
           "name": "3xc",
           "gw": 16
-        }
-      ]
-    },
-    {
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 2
-        },
-        {
-          "name": "3xc",
-          "gw": 4
         }
       ]
     },
@@ -1135,30 +1135,6 @@
       ]
     },
     {
-      "entry_id": 1595343,
-      "team_name": "Janta Tanna Chahncha",
-      "manager": "Ankit Bhaukajee",
-      "starters": [
-        "Raya",
-        "Silva",
-        "De Cuyper",
-        "White",
-        "Muharemovi\u0107",
-        "Barnes",
-        "Gro\u00df",
-        "Wirtz",
-        "Tavernier",
-        "Haaland",
-        "Calvert-Lewin"
-      ],
-      "bench": [
-        "Kinsky",
-        "Vuskovic",
-        "Evanilson",
-        "M.Sangar\u00e9"
-      ]
-    },
-    {
       "entry_id": 36783,
       "team_name": "Kids to Unc's FC",
       "manager": "Bishal Neupane",
@@ -1180,6 +1156,30 @@
         "Calvert-Lewin",
         "Ajer",
         "Egan"
+      ]
+    },
+    {
+      "entry_id": 1595343,
+      "team_name": "Janta Tanna Chahncha",
+      "manager": "Ankit Bhaukajee",
+      "starters": [
+        "Raya",
+        "Silva",
+        "De Cuyper",
+        "White",
+        "Muharemovi\u0107",
+        "Barnes",
+        "Gro\u00df",
+        "Wirtz",
+        "Tavernier",
+        "Haaland",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Kinsky",
+        "Vuskovic",
+        "Evanilson",
+        "M.Sangar\u00e9"
       ]
     },
     {
@@ -1423,30 +1423,6 @@
       ]
     },
     {
-      "entry_id": 969893,
-      "team_name": "Team Utthan",
-      "manager": "Anit Yadav",
-      "starters": [
-        "Verbruggen",
-        "De Cuyper",
-        "Calafiori",
-        "Silva",
-        "Gro\u00df",
-        "Palmer",
-        "Rogers",
-        "Wirtz",
-        "Haaland",
-        "Evanilson",
-        "Jo\u00e3o Pedro"
-      ],
-      "bench": [
-        "Kinsky",
-        "Konsa",
-        "Tavernier",
-        "Jacquet"
-      ]
-    },
-    {
       "entry_id": 2253554,
       "team_name": "Soraaa",
       "manager": "Subigya Shah",
@@ -1468,6 +1444,30 @@
         "Belloumi",
         "Justin",
         "Ajayi"
+      ]
+    },
+    {
+      "entry_id": 969893,
+      "team_name": "Team Utthan",
+      "manager": "Anit Yadav",
+      "starters": [
+        "Verbruggen",
+        "De Cuyper",
+        "Calafiori",
+        "Silva",
+        "Gro\u00df",
+        "Palmer",
+        "Rogers",
+        "Wirtz",
+        "Haaland",
+        "Evanilson",
+        "Jo\u00e3o Pedro"
+      ],
+      "bench": [
+        "Kinsky",
+        "Konsa",
+        "Tavernier",
+        "Jacquet"
       ]
     },
     {
@@ -1844,16 +1844,6 @@
         "contribution": 4
       },
       {
-        "entry_id": 1595343,
-        "team_name": "Janta Tanna Chahncha",
-        "manager": "Ankit Bhaukajee",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 2,
-        "multiplier": 2,
-        "contribution": 4
-      },
-      {
         "entry_id": 36783,
         "team_name": "Kids to Unc's FC",
         "manager": "Bishal Neupane",
@@ -1862,6 +1852,16 @@
         "points": -1,
         "multiplier": 2,
         "contribution": -2
+      },
+      {
+        "entry_id": 1595343,
+        "team_name": "Janta Tanna Chahncha",
+        "manager": "Ankit Bhaukajee",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 2,
+        "multiplier": 2,
+        "contribution": 4
       },
       {
         "entry_id": 228817,
@@ -1964,9 +1964,9 @@
         "contribution": 4
       },
       {
-        "entry_id": 969893,
-        "team_name": "Team Utthan",
-        "manager": "Anit Yadav",
+        "entry_id": 2253554,
+        "team_name": "Soraaa",
+        "manager": "Subigya Shah",
         "element_id": 40,
         "player_name": "Rogers",
         "points": 1,
@@ -1974,9 +1974,9 @@
         "contribution": 2
       },
       {
-        "entry_id": 2253554,
-        "team_name": "Soraaa",
-        "manager": "Subigya Shah",
+        "entry_id": 969893,
+        "team_name": "Team Utthan",
+        "manager": "Anit Yadav",
         "element_id": 40,
         "player_name": "Rogers",
         "points": 1,
@@ -2099,9 +2099,9 @@
         "manager": "MESSI GOAT",
         "element_id": 379,
         "player_name": "Isak",
-        "points": 0,
+        "points": 1,
         "multiplier": 2,
-        "contribution": 0
+        "contribution": 2
       }
     ],
     "summary": [
@@ -2138,7 +2138,7 @@
       {
         "player_name": "Isak",
         "count": 1,
-        "points": 0
+        "points": 1
       }
     ]
   },
@@ -5382,7 +5382,7 @@
         "entry_id": 1955412,
         "team_name": "MAGA",
         "manager": "MESSI GOAT",
-        "total": 86,
+        "total": 88,
         "gws": {
           "1": {
             "points": 4,
@@ -5470,7 +5470,7 @@
             "is_tc": false
           },
           "18": {
-            "points": 0,
+            "points": 2,
             "player_name": "Isak",
             "is_tc": false
           }
