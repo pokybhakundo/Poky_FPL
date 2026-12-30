@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:35:32.908527+00:00",
+  "generated_at": "2026-12-30T21:40:24.656435+00:00",
   "form": {
     "gws": [
       13,
@@ -698,21 +698,6 @@
       ]
     },
     {
-      "entry_id": 4048482,
-      "team_name": "Bhaire FC",
-      "manager": "Saujan Acharya",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 16
-        },
-        {
-          "name": "freehit",
-          "gw": 17
-        }
-      ]
-    },
-    {
       "entry_id": 2253554,
       "team_name": "Soraaa",
       "manager": "Subigya Shah",
@@ -728,25 +713,17 @@
       ]
     },
     {
-      "entry_id": 1845615,
-      "team_name": "Kylian Dictator",
-      "manager": "Rakesh Itani",
+      "entry_id": 4048482,
+      "team_name": "Bhaire FC",
+      "manager": "Saujan Acharya",
       "chips": [
         {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
           "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 4
+          "gw": 16
         },
         {
           "name": "freehit",
-          "gw": 5
+          "gw": 17
         }
       ]
     },
@@ -770,6 +747,29 @@
         {
           "name": "3xc",
           "gw": 16
+        }
+      ]
+    },
+    {
+      "entry_id": 1845615,
+      "team_name": "Kylian Dictator",
+      "manager": "Rakesh Itani",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 4
+        },
+        {
+          "name": "freehit",
+          "gw": 5
         }
       ]
     },
@@ -1399,30 +1399,6 @@
       ]
     },
     {
-      "entry_id": 4048482,
-      "team_name": "Bhaire FC",
-      "manager": "Saujan Acharya",
-      "starters": [
-        "Verbruggen",
-        "Hall",
-        "De Cuyper",
-        "Ajer",
-        "Wirtz",
-        "Gro\u00df",
-        "Ndiaye",
-        "Barnes",
-        "Evanilson",
-        "N.Jackson",
-        "Haaland"
-      ],
-      "bench": [
-        "Sels",
-        "Calafiori",
-        "Belloumi",
-        "Van Hecke"
-      ]
-    },
-    {
       "entry_id": 2253554,
       "team_name": "Soraaa",
       "manager": "Subigya Shah",
@@ -1447,27 +1423,27 @@
       ]
     },
     {
-      "entry_id": 1845615,
-      "team_name": "Kylian Dictator",
-      "manager": "Rakesh Itani",
+      "entry_id": 4048482,
+      "team_name": "Bhaire FC",
+      "manager": "Saujan Acharya",
       "starters": [
-        "Horn\u00ed\u010dek",
+        "Verbruggen",
+        "Hall",
         "De Cuyper",
-        "Gvardiol",
-        "Muharemovi\u0107",
+        "Ajer",
+        "Wirtz",
         "Gro\u00df",
-        "Gomez",
-        "Gibbs-White",
-        "Tavernier",
-        "Haaland",
+        "Ndiaye",
+        "Barnes",
         "Evanilson",
-        "Thiago"
+        "N.Jackson",
+        "Haaland"
       ],
       "bench": [
-        "Raya",
-        "O.Dango",
-        "Mykolenko",
-        "Mitchell"
+        "Sels",
+        "Calafiori",
+        "Belloumi",
+        "Van Hecke"
       ]
     },
     {
@@ -1492,6 +1468,30 @@
         "Konsa",
         "Tavernier",
         "Jacquet"
+      ]
+    },
+    {
+      "entry_id": 1845615,
+      "team_name": "Kylian Dictator",
+      "manager": "Rakesh Itani",
+      "starters": [
+        "Horn\u00ed\u010dek",
+        "De Cuyper",
+        "Gvardiol",
+        "Muharemovi\u0107",
+        "Gro\u00df",
+        "Gomez",
+        "Gibbs-White",
+        "Tavernier",
+        "Haaland",
+        "Evanilson",
+        "Thiago"
+      ],
+      "bench": [
+        "Raya",
+        "O.Dango",
+        "Mykolenko",
+        "Mitchell"
       ]
     },
     {
@@ -1954,16 +1954,6 @@
         "contribution": 4
       },
       {
-        "entry_id": 4048482,
-        "team_name": "Bhaire FC",
-        "manager": "Saujan Acharya",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 2,
-        "multiplier": 2,
-        "contribution": 4
-      },
-      {
         "entry_id": 2253554,
         "team_name": "Soraaa",
         "manager": "Subigya Shah",
@@ -1974,9 +1964,9 @@
         "contribution": 14
       },
       {
-        "entry_id": 1845615,
-        "team_name": "Kylian Dictator",
-        "manager": "Rakesh Itani",
+        "entry_id": 4048482,
+        "team_name": "Bhaire FC",
+        "manager": "Saujan Acharya",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 2,
@@ -1992,6 +1982,16 @@
         "points": 7,
         "multiplier": 2,
         "contribution": 14
+      },
+      {
+        "entry_id": 1845615,
+        "team_name": "Kylian Dictator",
+        "manager": "Rakesh Itani",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 2,
+        "multiplier": 2,
+        "contribution": 4
       },
       {
         "entry_id": 1966921,
