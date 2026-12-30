@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:05:33.496616+00:00",
+  "generated_at": "2026-12-30T21:10:26.329113+00:00",
   "form": {
     "gws": [
       13,
@@ -404,25 +404,6 @@
       ]
     },
     {
-      "entry_id": 2310055,
-      "team_name": "NetSix&Chill FC",
-      "manager": "Sabin Shrestha",
-      "chips": [
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "freehit",
-          "gw": 14
-        },
-        {
-          "name": "wildcard",
-          "gw": 18
-        }
-      ]
-    },
-    {
       "entry_id": 1548786,
       "team_name": "ThunderYeti",
       "manager": "Samir Gyawali",
@@ -438,6 +419,25 @@
         {
           "name": "wildcard",
           "gw": 6
+        }
+      ]
+    },
+    {
+      "entry_id": 2310055,
+      "team_name": "NetSix&Chill FC",
+      "manager": "Sabin Shrestha",
+      "chips": [
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "freehit",
+          "gw": 14
+        },
+        {
+          "name": "wildcard",
+          "gw": 18
         }
       ]
     },
@@ -488,25 +488,6 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 4
-        },
-        {
-          "name": "3xc",
-          "gw": 7
-        },
-        {
-          "name": "bboost",
-          "gw": 18
-        }
-      ]
-    },
-    {
       "entry_id": 1595343,
       "team_name": "Janta Tanna Chahncha",
       "manager": "Ankit Bhaukajee",
@@ -522,6 +503,25 @@
         {
           "name": "bboost",
           "gw": 17
+        }
+      ]
+    },
+    {
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 4
+        },
+        {
+          "name": "3xc",
+          "gw": 7
+        },
+        {
+          "name": "bboost",
+          "gw": 18
         }
       ]
     },
@@ -1063,30 +1063,6 @@
       ]
     },
     {
-      "entry_id": 2310055,
-      "team_name": "NetSix&Chill FC",
-      "manager": "Sabin Shrestha",
-      "starters": [
-        "Raya",
-        "De Cuyper",
-        "Ajer",
-        "Hill",
-        "Barnes",
-        "\u00d8degaard",
-        "Gro\u00df",
-        "Rogers",
-        "Thiago",
-        "Havertz",
-        "Haaland"
-      ],
-      "bench": [
-        "Verbruggen",
-        "Ajayi",
-        "Manzambi",
-        "Jacquet"
-      ]
-    },
-    {
       "entry_id": 1548786,
       "team_name": "ThunderYeti",
       "manager": "Samir Gyawali",
@@ -1108,6 +1084,30 @@
         "Tavernier",
         "Jacquet",
         "Thomas"
+      ]
+    },
+    {
+      "entry_id": 2310055,
+      "team_name": "NetSix&Chill FC",
+      "manager": "Sabin Shrestha",
+      "starters": [
+        "Raya",
+        "De Cuyper",
+        "Ajer",
+        "Hill",
+        "Barnes",
+        "\u00d8degaard",
+        "Gro\u00df",
+        "Rogers",
+        "Thiago",
+        "Havertz",
+        "Haaland"
+      ],
+      "bench": [
+        "Verbruggen",
+        "Ajayi",
+        "Manzambi",
+        "Jacquet"
       ]
     },
     {
@@ -1159,30 +1159,6 @@
       ]
     },
     {
-      "entry_id": 228817,
-      "team_name": "4toothee1",
-      "manager": "shakti karki",
-      "starters": [
-        "Kinsky",
-        "Jacquet",
-        "De Cuyper",
-        "Ajer",
-        "Lewis-Potter",
-        "Wirtz",
-        "B.Fernandes",
-        "Gro\u00df",
-        "Calvert-Lewin",
-        "Haaland",
-        "Jo\u00e3o Pedro"
-      ],
-      "bench": [
-        "Petrovi\u0107",
-        "Tavernier",
-        "Muharemovi\u0107",
-        "Egan"
-      ]
-    },
-    {
       "entry_id": 1595343,
       "team_name": "Janta Tanna Chahncha",
       "manager": "Ankit Bhaukajee",
@@ -1204,6 +1180,30 @@
         "Vuskovic",
         "Evanilson",
         "M.Sangar\u00e9"
+      ]
+    },
+    {
+      "entry_id": 228817,
+      "team_name": "4toothee1",
+      "manager": "shakti karki",
+      "starters": [
+        "Kinsky",
+        "Jacquet",
+        "De Cuyper",
+        "Ajer",
+        "Lewis-Potter",
+        "Wirtz",
+        "B.Fernandes",
+        "Gro\u00df",
+        "Calvert-Lewin",
+        "Haaland",
+        "Jo\u00e3o Pedro"
+      ],
+      "bench": [
+        "Petrovi\u0107",
+        "Tavernier",
+        "Muharemovi\u0107",
+        "Egan"
       ]
     },
     {
@@ -1814,9 +1814,9 @@
         "contribution": 4
       },
       {
-        "entry_id": 2310055,
-        "team_name": "NetSix&Chill FC",
-        "manager": "Sabin Shrestha",
+        "entry_id": 1548786,
+        "team_name": "ThunderYeti",
+        "manager": "Samir Gyawali",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 2,
@@ -1824,9 +1824,9 @@
         "contribution": 4
       },
       {
-        "entry_id": 1548786,
-        "team_name": "ThunderYeti",
-        "manager": "Samir Gyawali",
+        "entry_id": 2310055,
+        "team_name": "NetSix&Chill FC",
+        "manager": "Sabin Shrestha",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 2,
@@ -1854,16 +1854,6 @@
         "contribution": 4
       },
       {
-        "entry_id": 228817,
-        "team_name": "4toothee1",
-        "manager": "shakti karki",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 8,
-        "multiplier": 2,
-        "contribution": 16
-      },
-      {
         "entry_id": 1595343,
         "team_name": "Janta Tanna Chahncha",
         "manager": "Ankit Bhaukajee",
@@ -1872,6 +1862,16 @@
         "points": 2,
         "multiplier": 2,
         "contribution": 4
+      },
+      {
+        "entry_id": 228817,
+        "team_name": "4toothee1",
+        "manager": "shakti karki",
+        "element_id": 426,
+        "player_name": "B.Fernandes",
+        "points": 8,
+        "multiplier": 2,
+        "contribution": 16
       },
       {
         "entry_id": 500535,
