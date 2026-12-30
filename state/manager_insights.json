@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:35:25.787368+00:00",
+  "generated_at": "2026-12-30T20:40:28.665456+00:00",
   "form": {
     "gws": [
       13,
@@ -2039,9 +2039,9 @@
         "manager": "Abhishek Jaiswal",
         "element_id": 15,
         "player_name": "\u00d8degaard",
-        "points": 2,
+        "points": 1,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 2
       },
       {
         "entry_id": 558137,
@@ -2128,7 +2128,7 @@
       {
         "player_name": "\u00d8degaard",
         "count": 1,
-        "points": 2
+        "points": 1
       },
       {
         "player_name": "Evanilson",
@@ -4794,7 +4794,7 @@
         "entry_id": 2798038,
         "team_name": "CookedRice",
         "manager": "Abhishek Jaiswal",
-        "total": 198,
+        "total": 196,
         "gws": {
           "1": {
             "points": 4,
@@ -4882,7 +4882,7 @@
             "is_tc": false
           },
           "18": {
-            "points": 4,
+            "points": 2,
             "player_name": "\u00d8degaard",
             "is_tc": false
           }
