@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:25:42.424228+00:00",
+  "generated_at": "2026-12-30T21:30:35.044332+00:00",
   "form": {
     "gws": [
       13,
@@ -728,29 +728,6 @@
       ]
     },
     {
-      "entry_id": 969893,
-      "team_name": "Team Utthan",
-      "manager": "Anit Yadav",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "bboost",
-          "gw": 4
-        },
-        {
-          "name": "freehit",
-          "gw": 15
-        },
-        {
-          "name": "3xc",
-          "gw": 16
-        }
-      ]
-    },
-    {
       "entry_id": 1845615,
       "team_name": "Kylian Dictator",
       "manager": "Rakesh Itani",
@@ -770,6 +747,29 @@
         {
           "name": "freehit",
           "gw": 5
+        }
+      ]
+    },
+    {
+      "entry_id": 969893,
+      "team_name": "Team Utthan",
+      "manager": "Anit Yadav",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 3
+        },
+        {
+          "name": "bboost",
+          "gw": 4
+        },
+        {
+          "name": "freehit",
+          "gw": 15
+        },
+        {
+          "name": "3xc",
+          "gw": 16
         }
       ]
     },
@@ -1447,30 +1447,6 @@
       ]
     },
     {
-      "entry_id": 969893,
-      "team_name": "Team Utthan",
-      "manager": "Anit Yadav",
-      "starters": [
-        "Verbruggen",
-        "De Cuyper",
-        "Calafiori",
-        "Silva",
-        "Gro\u00df",
-        "Palmer",
-        "Rogers",
-        "Wirtz",
-        "Haaland",
-        "Evanilson",
-        "Jo\u00e3o Pedro"
-      ],
-      "bench": [
-        "Kinsky",
-        "Konsa",
-        "Tavernier",
-        "Jacquet"
-      ]
-    },
-    {
       "entry_id": 1845615,
       "team_name": "Kylian Dictator",
       "manager": "Rakesh Itani",
@@ -1492,6 +1468,30 @@
         "O.Dango",
         "Mykolenko",
         "Mitchell"
+      ]
+    },
+    {
+      "entry_id": 969893,
+      "team_name": "Team Utthan",
+      "manager": "Anit Yadav",
+      "starters": [
+        "Verbruggen",
+        "De Cuyper",
+        "Calafiori",
+        "Silva",
+        "Gro\u00df",
+        "Palmer",
+        "Rogers",
+        "Wirtz",
+        "Haaland",
+        "Evanilson",
+        "Jo\u00e3o Pedro"
+      ],
+      "bench": [
+        "Kinsky",
+        "Konsa",
+        "Tavernier",
+        "Jacquet"
       ]
     },
     {
@@ -1974,16 +1974,6 @@
         "contribution": 12
       },
       {
-        "entry_id": 969893,
-        "team_name": "Team Utthan",
-        "manager": "Anit Yadav",
-        "element_id": 40,
-        "player_name": "Rogers",
-        "points": 6,
-        "multiplier": 2,
-        "contribution": 12
-      },
-      {
         "entry_id": 1845615,
         "team_name": "Kylian Dictator",
         "manager": "Rakesh Itani",
@@ -1992,6 +1982,16 @@
         "points": 2,
         "multiplier": 2,
         "contribution": 4
+      },
+      {
+        "entry_id": 969893,
+        "team_name": "Team Utthan",
+        "manager": "Anit Yadav",
+        "element_id": 40,
+        "player_name": "Rogers",
+        "points": 6,
+        "multiplier": 2,
+        "contribution": 12
       },
       {
         "entry_id": 1966921,
