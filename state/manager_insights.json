@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:20:39.299471+00:00",
+  "generated_at": "2026-12-31T02:25:27.861269+00:00",
   "form": {
     "gws": [
       13,
@@ -862,17 +862,6 @@
       ]
     },
     {
-      "entry_id": 3479050,
-      "team_name": "chelsea FC",
-      "manager": "Prasis Timilsena",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
-        }
-      ]
-    },
-    {
       "entry_id": 558137,
       "team_name": "Morethrillesschill11",
       "manager": "Rajiv Bhandari",
@@ -892,6 +881,17 @@
         {
           "name": "bboost",
           "gw": 17
+        }
+      ]
+    },
+    {
+      "entry_id": 3479050,
+      "team_name": "chelsea FC",
+      "manager": "Prasis Timilsena",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 3
         }
       ]
     },
@@ -1615,30 +1615,6 @@
       ]
     },
     {
-      "entry_id": 3479050,
-      "team_name": "chelsea FC",
-      "manager": "Prasis Timilsena",
-      "starters": [
-        "Suzuki",
-        "De Cuyper",
-        "Jacquet",
-        "Justin",
-        "Rogers",
-        "Palmer",
-        "Gro\u00df",
-        "Wirtz",
-        "N.Jackson",
-        "Haaland",
-        "Jo\u00e3o Pedro"
-      ],
-      "bench": [
-        "Dubravka",
-        "Tavernier",
-        "van Ewijk",
-        "Ajayi"
-      ]
-    },
-    {
       "entry_id": 558137,
       "team_name": "Morethrillesschill11",
       "manager": "Rajiv Bhandari",
@@ -1660,6 +1636,30 @@
         "Kudus",
         "Hume",
         "Van de Ven"
+      ]
+    },
+    {
+      "entry_id": 3479050,
+      "team_name": "chelsea FC",
+      "manager": "Prasis Timilsena",
+      "starters": [
+        "Suzuki",
+        "De Cuyper",
+        "Jacquet",
+        "Justin",
+        "Rogers",
+        "Palmer",
+        "Gro\u00df",
+        "Wirtz",
+        "N.Jackson",
+        "Haaland",
+        "Jo\u00e3o Pedro"
+      ],
+      "bench": [
+        "Dubravka",
+        "Tavernier",
+        "van Ewijk",
+        "Ajayi"
       ]
     },
     {
@@ -1929,9 +1929,9 @@
         "manager": "Anit Yadav",
         "element_id": 40,
         "player_name": "Rogers",
-        "points": 17,
+        "points": 16,
         "multiplier": 2,
-        "contribution": 34
+        "contribution": 32
       },
       {
         "entry_id": 2253554,
@@ -1939,9 +1939,9 @@
         "manager": "Subigya Shah",
         "element_id": 40,
         "player_name": "Rogers",
-        "points": 17,
+        "points": 16,
         "multiplier": 2,
-        "contribution": 34
+        "contribution": 32
       },
       {
         "entry_id": 395170,
@@ -2044,9 +2044,9 @@
         "contribution": 4
       },
       {
-        "entry_id": 3479050,
-        "team_name": "chelsea FC",
-        "manager": "Prasis Timilsena",
+        "entry_id": 558137,
+        "team_name": "Morethrillesschill11",
+        "manager": "Rajiv Bhandari",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 2,
@@ -2054,9 +2054,9 @@
         "contribution": 4
       },
       {
-        "entry_id": 558137,
-        "team_name": "Morethrillesschill11",
-        "manager": "Rajiv Bhandari",
+        "entry_id": 3479050,
+        "team_name": "chelsea FC",
+        "manager": "Prasis Timilsena",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 2,
@@ -2118,7 +2118,7 @@
       {
         "player_name": "Rogers",
         "count": 2,
-        "points": 17
+        "points": 16
       },
       {
         "player_name": "Thiago",
@@ -2929,104 +2929,6 @@
         }
       },
       {
-        "entry_id": 2253554,
-        "team_name": "Soraaa",
-        "manager": "Subigya Shah",
-        "total": 259,
-        "gws": {
-          "1": {
-            "points": 4,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "14": {
-            "points": 4,
-            "player_name": "Wirtz",
-            "is_tc": false
-          },
-          "2": {
-            "points": 26,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "3": {
-            "points": 18,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "4": {
-            "points": 27,
-            "player_name": "Haaland",
-            "is_tc": true
-          },
-          "5": {
-            "points": 12,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "6": {
-            "points": 12,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "7": {
-            "points": 26,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "8": {
-            "points": 16,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "9": {
-            "points": 4,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "10": {
-            "points": 4,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "11": {
-            "points": 4,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "12": {
-            "points": 2,
-            "player_name": "Cunha",
-            "is_tc": false
-          },
-          "13": {
-            "points": 20,
-            "player_name": "Wirtz",
-            "is_tc": false
-          },
-          "15": {
-            "points": 6,
-            "player_name": "B.Fernandes",
-            "is_tc": false
-          },
-          "16": {
-            "points": 30,
-            "player_name": "B.Fernandes",
-            "is_tc": false
-          },
-          "17": {
-            "points": 10,
-            "player_name": "Rogers",
-            "is_tc": false
-          },
-          "18": {
-            "points": 34,
-            "player_name": "Rogers",
-            "is_tc": false
-          }
-        }
-      },
-      {
         "entry_id": 2435657,
         "team_name": "HawaHawai",
         "manager": "Rajendra Shrestha",
@@ -3120,6 +3022,104 @@
           "18": {
             "points": 20,
             "player_name": "B.Fernandes",
+            "is_tc": false
+          }
+        }
+      },
+      {
+        "entry_id": 2253554,
+        "team_name": "Soraaa",
+        "manager": "Subigya Shah",
+        "total": 257,
+        "gws": {
+          "1": {
+            "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "14": {
+            "points": 4,
+            "player_name": "Wirtz",
+            "is_tc": false
+          },
+          "2": {
+            "points": 26,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "3": {
+            "points": 18,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "4": {
+            "points": 27,
+            "player_name": "Haaland",
+            "is_tc": true
+          },
+          "5": {
+            "points": 12,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "6": {
+            "points": 12,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "7": {
+            "points": 26,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "8": {
+            "points": 16,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "9": {
+            "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "10": {
+            "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "11": {
+            "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "12": {
+            "points": 2,
+            "player_name": "Cunha",
+            "is_tc": false
+          },
+          "13": {
+            "points": 20,
+            "player_name": "Wirtz",
+            "is_tc": false
+          },
+          "15": {
+            "points": 6,
+            "player_name": "B.Fernandes",
+            "is_tc": false
+          },
+          "16": {
+            "points": 30,
+            "player_name": "B.Fernandes",
+            "is_tc": false
+          },
+          "17": {
+            "points": 10,
+            "player_name": "Rogers",
+            "is_tc": false
+          },
+          "18": {
+            "points": 32,
+            "player_name": "Rogers",
             "is_tc": false
           }
         }
@@ -4007,104 +4007,6 @@
         }
       },
       {
-        "entry_id": 969893,
-        "team_name": "Team Utthan",
-        "manager": "Anit Yadav",
-        "total": 245,
-        "gws": {
-          "1": {
-            "points": 4,
-            "player_name": "B.Fernandes",
-            "is_tc": false
-          },
-          "14": {
-            "points": 4,
-            "player_name": "Barnes",
-            "is_tc": false
-          },
-          "2": {
-            "points": 46,
-            "player_name": "B.Fernandes",
-            "is_tc": false
-          },
-          "3": {
-            "points": 18,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "4": {
-            "points": 10,
-            "player_name": "Palmer",
-            "is_tc": false
-          },
-          "5": {
-            "points": 12,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "6": {
-            "points": 4,
-            "player_name": "Gibbs-White",
-            "is_tc": false
-          },
-          "7": {
-            "points": 26,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "8": {
-            "points": 0,
-            "player_name": "Jo\u00e3o Pedro",
-            "is_tc": false
-          },
-          "9": {
-            "points": 4,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "10": {
-            "points": 4,
-            "player_name": "Palmer",
-            "is_tc": false
-          },
-          "11": {
-            "points": 4,
-            "player_name": "Palmer",
-            "is_tc": false
-          },
-          "12": {
-            "points": 4,
-            "player_name": "N.Jackson",
-            "is_tc": false
-          },
-          "13": {
-            "points": 16,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "15": {
-            "points": 6,
-            "player_name": "Barnes",
-            "is_tc": false
-          },
-          "16": {
-            "points": 39,
-            "player_name": "Haaland",
-            "is_tc": true
-          },
-          "17": {
-            "points": 10,
-            "player_name": "Rogers",
-            "is_tc": false
-          },
-          "18": {
-            "points": 34,
-            "player_name": "Rogers",
-            "is_tc": false
-          }
-        }
-      },
-      {
         "entry_id": 2310055,
         "team_name": "NetSix&Chill FC",
         "manager": "Sabin Shrestha",
@@ -4198,6 +4100,104 @@
           "18": {
             "points": 4,
             "player_name": "Haaland",
+            "is_tc": false
+          }
+        }
+      },
+      {
+        "entry_id": 969893,
+        "team_name": "Team Utthan",
+        "manager": "Anit Yadav",
+        "total": 243,
+        "gws": {
+          "1": {
+            "points": 4,
+            "player_name": "B.Fernandes",
+            "is_tc": false
+          },
+          "14": {
+            "points": 4,
+            "player_name": "Barnes",
+            "is_tc": false
+          },
+          "2": {
+            "points": 46,
+            "player_name": "B.Fernandes",
+            "is_tc": false
+          },
+          "3": {
+            "points": 18,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "4": {
+            "points": 10,
+            "player_name": "Palmer",
+            "is_tc": false
+          },
+          "5": {
+            "points": 12,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "6": {
+            "points": 4,
+            "player_name": "Gibbs-White",
+            "is_tc": false
+          },
+          "7": {
+            "points": 26,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "8": {
+            "points": 0,
+            "player_name": "Jo\u00e3o Pedro",
+            "is_tc": false
+          },
+          "9": {
+            "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "10": {
+            "points": 4,
+            "player_name": "Palmer",
+            "is_tc": false
+          },
+          "11": {
+            "points": 4,
+            "player_name": "Palmer",
+            "is_tc": false
+          },
+          "12": {
+            "points": 4,
+            "player_name": "N.Jackson",
+            "is_tc": false
+          },
+          "13": {
+            "points": 16,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "15": {
+            "points": 6,
+            "player_name": "Barnes",
+            "is_tc": false
+          },
+          "16": {
+            "points": 39,
+            "player_name": "Haaland",
+            "is_tc": true
+          },
+          "17": {
+            "points": 10,
+            "player_name": "Rogers",
+            "is_tc": false
+          },
+          "18": {
+            "points": 32,
+            "player_name": "Rogers",
             "is_tc": false
           }
         }
