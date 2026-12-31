@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:20:37.131546+00:00",
+  "generated_at": "2026-12-31T10:25:40.294021+00:00",
   "form": {
     "gws": [
       13,
@@ -614,6 +614,21 @@
       ]
     },
     {
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 2
+        },
+        {
+          "name": "3xc",
+          "gw": 4
+        }
+      ]
+    },
+    {
       "entry_id": 1664566,
       "team_name": "Yo pali yestai bhayo",
       "manager": "Karna Karki",
@@ -656,21 +671,6 @@
         {
           "name": "3xc",
           "gw": 16
-        }
-      ]
-    },
-    {
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 2
-        },
-        {
-          "name": "3xc",
-          "gw": 4
         }
       ]
     },
@@ -1303,6 +1303,30 @@
       ]
     },
     {
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "starters": [
+        "Verbruggen",
+        "Justin",
+        "De Cuyper",
+        "Kayode",
+        "B.Fernandes",
+        "Rogers",
+        "Wirtz",
+        "Gro\u00df",
+        "Calvert-Lewin",
+        "Barry",
+        "Haaland"
+      ],
+      "bench": [
+        "Kelleher",
+        "Belloumi",
+        "Calafiori",
+        "Ajayi"
+      ]
+    },
+    {
       "entry_id": 1664566,
       "team_name": "Yo pali yestai bhayo",
       "manager": "Karna Karki",
@@ -1348,30 +1372,6 @@
         "Calafiori",
         "Tavernier",
         "Jacquet"
-      ]
-    },
-    {
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "starters": [
-        "Verbruggen",
-        "Justin",
-        "De Cuyper",
-        "Kayode",
-        "B.Fernandes",
-        "Rogers",
-        "Wirtz",
-        "Gro\u00df",
-        "Calvert-Lewin",
-        "Barry",
-        "Haaland"
-      ],
-      "bench": [
-        "Kelleher",
-        "Belloumi",
-        "Calafiori",
-        "Ajayi"
       ]
     },
     {
@@ -1615,6 +1615,30 @@
       ]
     },
     {
+      "entry_id": 5917809,
+      "team_name": "Sanjeev's Team",
+      "manager": "Sanjeev Niroula",
+      "starters": [
+        "Raya",
+        "Gu\u00e9hi",
+        "Mitchell",
+        "Davis",
+        "Palmer",
+        "B.Fernandes",
+        "Gro\u00df",
+        "Slater",
+        "Jo\u00e3o Pedro",
+        "Haaland",
+        "Delap"
+      ],
+      "bench": [
+        "Palmer",
+        "Gomez",
+        "Calafiori",
+        "van Ewijk"
+      ]
+    },
+    {
       "entry_id": 558137,
       "team_name": "Morethrillesschill11",
       "manager": "Rajiv Bhandari",
@@ -1660,30 +1684,6 @@
         "Tavernier",
         "van Ewijk",
         "Ajayi"
-      ]
-    },
-    {
-      "entry_id": 5917809,
-      "team_name": "Sanjeev's Team",
-      "manager": "Sanjeev Niroula",
-      "starters": [
-        "Raya",
-        "Gu\u00e9hi",
-        "Mitchell",
-        "Davis",
-        "Palmer",
-        "B.Fernandes",
-        "Gro\u00df",
-        "Slater",
-        "Jo\u00e3o Pedro",
-        "Haaland",
-        "Delap"
-      ],
-      "bench": [
-        "Palmer",
-        "Gomez",
-        "Calafiori",
-        "van Ewijk"
       ]
     },
     {
@@ -1914,6 +1914,16 @@
         "contribution": 16
       },
       {
+        "entry_id": 2253554,
+        "team_name": "Soraaa",
+        "manager": "Subigya Shah",
+        "element_id": 40,
+        "player_name": "Rogers",
+        "points": 16,
+        "multiplier": 2,
+        "contribution": 32
+      },
+      {
         "entry_id": 1664566,
         "team_name": "Yo pali yestai bhayo",
         "manager": "Karna Karki",
@@ -1927,16 +1937,6 @@
         "entry_id": 969893,
         "team_name": "Team Utthan",
         "manager": "Anit Yadav",
-        "element_id": 40,
-        "player_name": "Rogers",
-        "points": 16,
-        "multiplier": 2,
-        "contribution": 32
-      },
-      {
-        "entry_id": 2253554,
-        "team_name": "Soraaa",
-        "manager": "Subigya Shah",
         "element_id": 40,
         "player_name": "Rogers",
         "points": 16,
@@ -2044,6 +2044,16 @@
         "contribution": 4
       },
       {
+        "entry_id": 5917809,
+        "team_name": "Sanjeev's Team",
+        "manager": "Sanjeev Niroula",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 2,
+        "multiplier": 2,
+        "contribution": 4
+      },
+      {
         "entry_id": 558137,
         "team_name": "Morethrillesschill11",
         "manager": "Rajiv Bhandari",
@@ -2057,16 +2067,6 @@
         "entry_id": 3479050,
         "team_name": "chelsea FC",
         "manager": "Prasis Timilsena",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 2,
-        "multiplier": 2,
-        "contribution": 4
-      },
-      {
-        "entry_id": 5917809,
-        "team_name": "Sanjeev's Team",
-        "manager": "Sanjeev Niroula",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 2,
@@ -3027,9 +3027,9 @@
         }
       },
       {
-        "entry_id": 3479050,
-        "team_name": "chelsea FC",
-        "manager": "Prasis Timilsena",
+        "entry_id": 5917809,
+        "team_name": "Sanjeev's Team",
+        "manager": "Sanjeev Niroula",
         "total": 256,
         "gws": {
           "1": {
@@ -3125,9 +3125,9 @@
         }
       },
       {
-        "entry_id": 5917809,
-        "team_name": "Sanjeev's Team",
-        "manager": "Sanjeev Niroula",
+        "entry_id": 3479050,
+        "team_name": "chelsea FC",
+        "manager": "Prasis Timilsena",
         "total": 256,
         "gws": {
           "1": {
