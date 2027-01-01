@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2027-01-01T20:10:23.690166+00:00",
+  "generated_at": "2027-01-01T20:15:20.238660+00:00",
   "next_deadline": "2027-01-05T18:00:00Z",
   "current_gw": 19,
   "current_gw_finalized": false,
@@ -263,7 +263,7 @@
     },
     {
       "gw": 19,
-      "points": 3,
+      "points": 6,
       "shared": true,
       "provisional": true,
       "winners": [
@@ -392,7 +392,7 @@
     {
       "month": "January",
       "label": "January",
-      "points": 3,
+      "points": 6,
       "shared": true,
       "provisional": true,
       "gameweeks": [
@@ -441,7 +441,7 @@
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
       "gw": 19,
-      "points": 3
+      "points": 6
     },
     "starts": "2027-01"
   }

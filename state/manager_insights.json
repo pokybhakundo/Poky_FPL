@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:10:31.048444+00:00",
+  "generated_at": "2027-01-01T20:15:23.434988+00:00",
   "form": {
     "gws": [
       14,
@@ -366,29 +366,6 @@
       ]
     },
     {
-      "entry_id": 1575639,
-      "team_name": "SpecialOne",
-      "manager": "Ganesh Sapkota",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
-        },
-        {
-          "name": "freehit",
-          "gw": 19
-        }
-      ]
-    },
-    {
       "entry_id": 3309536,
       "team_name": "Everest Eleven",
       "manager": "Anil Ghimire",
@@ -427,6 +404,29 @@
         {
           "name": "freehit",
           "gw": 18
+        }
+      ]
+    },
+    {
+      "entry_id": 1575639,
+      "team_name": "SpecialOne",
+      "manager": "Ganesh Sapkota",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 6
+        },
+        {
+          "name": "freehit",
+          "gw": 19
         }
       ]
     },
@@ -569,29 +569,6 @@
       ]
     },
     {
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 4
-        },
-        {
-          "name": "freehit",
-          "gw": 9
-        }
-      ]
-    },
-    {
       "entry_id": 3769764,
       "team_name": "XabiBaby",
       "manager": "Rikesh Puri",
@@ -611,6 +588,29 @@
         {
           "name": "bboost",
           "gw": 19
+        }
+      ]
+    },
+    {
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 4
+        },
+        {
+          "name": "freehit",
+          "gw": 9
         }
       ]
     },
@@ -1070,30 +1070,6 @@
       ]
     },
     {
-      "entry_id": 1575639,
-      "team_name": "SpecialOne",
-      "manager": "Ganesh Sapkota",
-      "starters": [
-        "Raya",
-        "White",
-        "Muharemovi\u0107",
-        "De Cuyper",
-        "\u00d8degaard",
-        "Szoboszlai",
-        "Gibbs-White",
-        "Wirtz",
-        "Haaland",
-        "Jo\u00e3o Pedro",
-        "Thiago"
-      ],
-      "bench": [
-        "Steele",
-        "Gomez",
-        "Elvedi",
-        "O'Nien"
-      ]
-    },
-    {
       "entry_id": 3309536,
       "team_name": "Everest Eleven",
       "manager": "Anil Ghimire",
@@ -1139,6 +1115,30 @@
         "Manzambi",
         "Egan",
         "Calafiori"
+      ]
+    },
+    {
+      "entry_id": 1575639,
+      "team_name": "SpecialOne",
+      "manager": "Ganesh Sapkota",
+      "starters": [
+        "Raya",
+        "White",
+        "Muharemovi\u0107",
+        "De Cuyper",
+        "\u00d8degaard",
+        "Szoboszlai",
+        "Gibbs-White",
+        "Wirtz",
+        "Haaland",
+        "Jo\u00e3o Pedro",
+        "Thiago"
+      ],
+      "bench": [
+        "Steele",
+        "Gomez",
+        "Elvedi",
+        "O'Nien"
       ]
     },
     {
@@ -1286,30 +1286,6 @@
       ]
     },
     {
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
-      "starters": [
-        "Leno",
-        "De Cuyper",
-        "Ajer",
-        "Calafiori",
-        "Rogers",
-        "\u00d8degaard",
-        "O.Dango",
-        "Wirtz",
-        "Manzambi",
-        "Haaland",
-        "Jo\u00e3o Pedro"
-      ],
-      "bench": [
-        "Kinsky",
-        "Kostoulas",
-        "Vuskovic",
-        "Hall"
-      ]
-    },
-    {
       "entry_id": 3769764,
       "team_name": "XabiBaby",
       "manager": "Rikesh Puri",
@@ -1331,6 +1307,30 @@
         "Hall",
         "Rudoni",
         "Thomas"
+      ]
+    },
+    {
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
+      "starters": [
+        "Leno",
+        "De Cuyper",
+        "Ajer",
+        "Calafiori",
+        "Rogers",
+        "\u00d8degaard",
+        "O.Dango",
+        "Wirtz",
+        "Manzambi",
+        "Haaland",
+        "Jo\u00e3o Pedro"
+      ],
+      "bench": [
+        "Kinsky",
+        "Kostoulas",
+        "Vuskovic",
+        "Hall"
       ]
     },
     {
@@ -1849,16 +1849,6 @@
         "contribution": 0
       },
       {
-        "entry_id": 1575639,
-        "team_name": "SpecialOne",
-        "manager": "Ganesh Sapkota",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 3309536,
         "team_name": "Everest Eleven",
         "manager": "Anil Ghimire",
@@ -1872,6 +1862,16 @@
         "entry_id": 36783,
         "team_name": "Kids to Unc's FC",
         "manager": "Bishal Neupane",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 1575639,
+        "team_name": "SpecialOne",
+        "manager": "Ganesh Sapkota",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1939,21 +1939,21 @@
         "contribution": 0
       },
       {
-        "entry_id": 1843084,
-        "team_name": "Gura's Invincibles",
-        "manager": "Prashant Guragai",
-        "element_id": 366,
-        "player_name": "Wirtz",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 3769764,
         "team_name": "XabiBaby",
         "manager": "Rikesh Puri",
         "element_id": 411,
         "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 1843084,
+        "team_name": "Gura's Invincibles",
+        "manager": "Prashant Guragai",
+        "element_id": 366,
+        "player_name": "Wirtz",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
@@ -3642,109 +3642,6 @@
         }
       },
       {
-        "entry_id": 1843084,
-        "team_name": "Gura's Invincibles",
-        "manager": "Prashant Guragai",
-        "total": 249,
-        "gws": {
-          "1": {
-            "points": 4,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "14": {
-            "points": 12,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "2": {
-            "points": 26,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "3": {
-            "points": 27,
-            "player_name": "Haaland",
-            "is_tc": true
-          },
-          "4": {
-            "points": 10,
-            "player_name": "Palmer",
-            "is_tc": false
-          },
-          "5": {
-            "points": 12,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "6": {
-            "points": 16,
-            "player_name": "Palmer",
-            "is_tc": false
-          },
-          "7": {
-            "points": 26,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "8": {
-            "points": 16,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "9": {
-            "points": 6,
-            "player_name": "Tavernier",
-            "is_tc": false
-          },
-          "10": {
-            "points": 4,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "11": {
-            "points": 4,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "12": {
-            "points": 4,
-            "player_name": "Palmer",
-            "is_tc": false
-          },
-          "13": {
-            "points": 16,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "15": {
-            "points": 12,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "16": {
-            "points": 26,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "17": {
-            "points": 24,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "18": {
-            "points": 4,
-            "player_name": "Haaland",
-            "is_tc": false
-          },
-          "19": {
-            "points": 0,
-            "player_name": "Wirtz",
-            "is_tc": false
-          }
-        }
-      },
-      {
         "entry_id": 3769764,
         "team_name": "XabiBaby",
         "manager": "Rikesh Puri",
@@ -3843,6 +3740,109 @@
           "19": {
             "points": 0,
             "player_name": "Haaland",
+            "is_tc": false
+          }
+        }
+      },
+      {
+        "entry_id": 1843084,
+        "team_name": "Gura's Invincibles",
+        "manager": "Prashant Guragai",
+        "total": 249,
+        "gws": {
+          "1": {
+            "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "14": {
+            "points": 12,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "2": {
+            "points": 26,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "3": {
+            "points": 27,
+            "player_name": "Haaland",
+            "is_tc": true
+          },
+          "4": {
+            "points": 10,
+            "player_name": "Palmer",
+            "is_tc": false
+          },
+          "5": {
+            "points": 12,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "6": {
+            "points": 16,
+            "player_name": "Palmer",
+            "is_tc": false
+          },
+          "7": {
+            "points": 26,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "8": {
+            "points": 16,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "9": {
+            "points": 6,
+            "player_name": "Tavernier",
+            "is_tc": false
+          },
+          "10": {
+            "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "11": {
+            "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "12": {
+            "points": 4,
+            "player_name": "Palmer",
+            "is_tc": false
+          },
+          "13": {
+            "points": 16,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "15": {
+            "points": 12,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "16": {
+            "points": 26,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "17": {
+            "points": 24,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "18": {
+            "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Wirtz",
             "is_tc": false
           }
         }
