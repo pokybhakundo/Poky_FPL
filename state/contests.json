@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2027-01-01T20:20:22.424981+00:00",
+  "generated_at": "2027-01-01T20:25:17.336315+00:00",
   "next_deadline": "2027-01-05T18:00:00Z",
   "current_gw": 19,
   "current_gw_finalized": false,
@@ -263,20 +263,10 @@
     },
     {
       "gw": 19,
-      "points": 6,
-      "shared": true,
+      "points": 9,
+      "shared": false,
       "provisional": true,
       "winners": [
-        {
-          "entry_id": 254926,
-          "team_name": "Vrum Vrummmmmm",
-          "manager": "Mahesh Acharya"
-        },
-        {
-          "entry_id": 1966921,
-          "team_name": "FalamBottleKagaj",
-          "manager": "Rijan Bajagain"
-        },
         {
           "entry_id": 2435657,
           "team_name": "HawaHawai",
@@ -392,23 +382,13 @@
     {
       "month": "January",
       "label": "January",
-      "points": 6,
-      "shared": true,
+      "points": 9,
+      "shared": false,
       "provisional": true,
       "gameweeks": [
         19
       ],
       "winners": [
-        {
-          "entry_id": 254926,
-          "team_name": "Vrum Vrummmmmm",
-          "manager": "Mahesh Acharya"
-        },
-        {
-          "entry_id": 1966921,
-          "team_name": "FalamBottleKagaj",
-          "manager": "Rijan Bajagain"
-        },
         {
           "entry_id": 2435657,
           "team_name": "HawaHawai",
@@ -437,11 +417,11 @@
     "provisional": false,
     "winners": [],
     "best": {
-      "entry_id": 254926,
-      "team_name": "Vrum Vrummmmmm",
-      "manager": "Mahesh Acharya",
+      "entry_id": 2435657,
+      "team_name": "HawaHawai",
+      "manager": "Rajendra Shrestha",
       "gw": 19,
-      "points": 6
+      "points": 9
     },
     "starts": "2027-01"
   }
