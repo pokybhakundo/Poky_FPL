@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:05:18.349528+00:00",
+  "generated_at": "2027-01-01T20:10:31.048444+00:00",
   "form": {
     "gws": [
       14,
@@ -431,29 +431,6 @@
       ]
     },
     {
-      "entry_id": 1548786,
-      "team_name": "ThunderYeti",
-      "manager": "Samir Gyawali",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 6
-        },
-        {
-          "name": "freehit",
-          "gw": 19
-        }
-      ]
-    },
-    {
       "entry_id": 464574,
       "team_name": "40 Points & Prayers",
       "manager": "Mohan S Madai",
@@ -473,6 +450,29 @@
         {
           "name": "wildcard",
           "gw": 6
+        }
+      ]
+    },
+    {
+      "entry_id": 1548786,
+      "team_name": "ThunderYeti",
+      "manager": "Samir Gyawali",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 6
+        },
+        {
+          "name": "freehit",
+          "gw": 19
         }
       ]
     },
@@ -856,6 +856,17 @@
       ]
     },
     {
+      "entry_id": 2798038,
+      "team_name": "CookedRice",
+      "manager": "Abhishek Jaiswal",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 19
+        }
+      ]
+    },
+    {
       "entry_id": 2659214,
       "team_name": "Yoro Wizard Harry",
       "manager": "Aayush Jha",
@@ -879,17 +890,6 @@
       ]
     },
     {
-      "entry_id": 2798038,
-      "team_name": "CookedRice",
-      "manager": "Abhishek Jaiswal",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 19
-        }
-      ]
-    },
-    {
       "entry_id": 2546180,
       "team_name": "Pharaoh's Team",
       "manager": "Don theGod",
@@ -905,6 +905,17 @@
         {
           "name": "bboost",
           "gw": 17
+        }
+      ]
+    },
+    {
+      "entry_id": 3479050,
+      "team_name": "chelsea FC",
+      "manager": "Prasis Timilsena",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 3
         }
       ]
     },
@@ -928,17 +939,6 @@
         {
           "name": "bboost",
           "gw": 17
-        }
-      ]
-    },
-    {
-      "entry_id": 3479050,
-      "team_name": "chelsea FC",
-      "manager": "Prasis Timilsena",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
         }
       ]
     },
@@ -1142,30 +1142,6 @@
       ]
     },
     {
-      "entry_id": 1548786,
-      "team_name": "ThunderYeti",
-      "manager": "Samir Gyawali",
-      "starters": [
-        "Raya",
-        "Konsa",
-        "Gabriel",
-        "Ajer",
-        "Wirtz",
-        "Gro\u00df",
-        "Gibbs-White",
-        "Szoboszlai",
-        "Thiago",
-        "Haaland",
-        "Isak"
-      ],
-      "bench": [
-        "Steele",
-        "Hughes",
-        "Diop",
-        "Thomas"
-      ]
-    },
-    {
       "entry_id": 464574,
       "team_name": "40 Points & Prayers",
       "manager": "Mohan S Madai",
@@ -1187,6 +1163,30 @@
         "Tavernier",
         "Silva",
         "Van Hecke"
+      ]
+    },
+    {
+      "entry_id": 1548786,
+      "team_name": "ThunderYeti",
+      "manager": "Samir Gyawali",
+      "starters": [
+        "Raya",
+        "Konsa",
+        "Gabriel",
+        "Ajer",
+        "Wirtz",
+        "Gro\u00df",
+        "Gibbs-White",
+        "Szoboszlai",
+        "Thiago",
+        "Haaland",
+        "Isak"
+      ],
+      "bench": [
+        "Steele",
+        "Hughes",
+        "Diop",
+        "Thomas"
       ]
     },
     {
@@ -1598,30 +1598,6 @@
       ]
     },
     {
-      "entry_id": 2659214,
-      "team_name": "Yoro Wizard Harry",
-      "manager": "Aayush Jha",
-      "starters": [
-        "Verbruggen",
-        "De Cuyper",
-        "Hall",
-        "Van Hecke",
-        "Hill",
-        "Rogers",
-        "Gro\u00df",
-        "Wirtz",
-        "Calvert-Lewin",
-        "Haaland",
-        "N.Jackson"
-      ],
-      "bench": [
-        "Dubravka",
-        "Tavernier",
-        "Konsa",
-        "Belloumi"
-      ]
-    },
-    {
       "entry_id": 2798038,
       "team_name": "CookedRice",
       "manager": "Abhishek Jaiswal",
@@ -1643,6 +1619,30 @@
         "Manzambi",
         "Maguire",
         "Egan"
+      ]
+    },
+    {
+      "entry_id": 2659214,
+      "team_name": "Yoro Wizard Harry",
+      "manager": "Aayush Jha",
+      "starters": [
+        "Verbruggen",
+        "De Cuyper",
+        "Hall",
+        "Van Hecke",
+        "Hill",
+        "Rogers",
+        "Gro\u00df",
+        "Wirtz",
+        "Calvert-Lewin",
+        "Haaland",
+        "N.Jackson"
+      ],
+      "bench": [
+        "Dubravka",
+        "Tavernier",
+        "Konsa",
+        "Belloumi"
       ]
     },
     {
@@ -1694,30 +1694,6 @@
       ]
     },
     {
-      "entry_id": 558137,
-      "team_name": "Morethrillesschill11",
-      "manager": "Rajiv Bhandari",
-      "starters": [
-        "Kinsky",
-        "De Cuyper",
-        "Kayode",
-        "N.Williams",
-        "Anthony",
-        "Wirtz",
-        "Dowman",
-        "Palmer",
-        "Jo\u00e3o Pedro",
-        "N.Jackson",
-        "Haaland"
-      ],
-      "bench": [
-        "Leno",
-        "Kudus",
-        "Hume",
-        "Van de Ven"
-      ]
-    },
-    {
       "entry_id": 3479050,
       "team_name": "chelsea FC",
       "manager": "Prasis Timilsena",
@@ -1739,6 +1715,30 @@
         "Tavernier",
         "van Ewijk",
         "Ajayi"
+      ]
+    },
+    {
+      "entry_id": 558137,
+      "team_name": "Morethrillesschill11",
+      "manager": "Rajiv Bhandari",
+      "starters": [
+        "Kinsky",
+        "De Cuyper",
+        "Kayode",
+        "N.Williams",
+        "Anthony",
+        "Wirtz",
+        "Dowman",
+        "Palmer",
+        "Jo\u00e3o Pedro",
+        "N.Jackson",
+        "Haaland"
+      ],
+      "bench": [
+        "Leno",
+        "Kudus",
+        "Hume",
+        "Van de Ven"
       ]
     },
     {
@@ -1879,9 +1879,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 1548786,
-        "team_name": "ThunderYeti",
-        "manager": "Samir Gyawali",
+        "entry_id": 464574,
+        "team_name": "40 Points & Prayers",
+        "manager": "Mohan S Madai",
         "element_id": 366,
         "player_name": "Wirtz",
         "points": 0,
@@ -1889,9 +1889,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 464574,
-        "team_name": "40 Points & Prayers",
-        "manager": "Mohan S Madai",
+        "entry_id": 1548786,
+        "team_name": "ThunderYeti",
+        "manager": "Samir Gyawali",
         "element_id": 366,
         "player_name": "Wirtz",
         "points": 0,
@@ -2069,21 +2069,21 @@
         "contribution": 0
       },
       {
-        "entry_id": 2659214,
-        "team_name": "Yoro Wizard Harry",
-        "manager": "Aayush Jha",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 2798038,
         "team_name": "CookedRice",
         "manager": "Abhishek Jaiswal",
         "element_id": 15,
         "player_name": "\u00d8degaard",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 2659214,
+        "team_name": "Yoro Wizard Harry",
+        "manager": "Aayush Jha",
+        "element_id": 411,
+        "player_name": "Haaland",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
@@ -2109,9 +2109,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 558137,
-        "team_name": "Morethrillesschill11",
-        "manager": "Rajiv Bhandari",
+        "entry_id": 3479050,
+        "team_name": "chelsea FC",
+        "manager": "Prasis Timilsena",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -2119,9 +2119,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 3479050,
-        "team_name": "chelsea FC",
-        "manager": "Prasis Timilsena",
+        "entry_id": 558137,
+        "team_name": "Morethrillesschill11",
+        "manager": "Rajiv Bhandari",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
