@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:45:33.441525+00:00",
+  "generated_at": "2027-01-01T20:50:25.926335+00:00",
   "form": {
     "gws": [
       14,
@@ -366,6 +366,25 @@
       ]
     },
     {
+      "entry_id": 3309536,
+      "team_name": "Everest Eleven",
+      "manager": "Anil Ghimire",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "wildcard",
+          "gw": 9
+        },
+        {
+          "name": "freehit",
+          "gw": 18
+        }
+      ]
+    },
+    {
       "entry_id": 36783,
       "team_name": "Kids to Unc's FC",
       "manager": "Bishal Neupane",
@@ -408,25 +427,6 @@
         {
           "name": "freehit",
           "gw": 19
-        }
-      ]
-    },
-    {
-      "entry_id": 3309536,
-      "team_name": "Everest Eleven",
-      "manager": "Anil Ghimire",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "wildcard",
-          "gw": 9
-        },
-        {
-          "name": "freehit",
-          "gw": 18
         }
       ]
     },
@@ -546,29 +546,6 @@
       ]
     },
     {
-      "entry_id": 500535,
-      "team_name": "Jhol Momo",
-      "manager": "Akash Shrestha",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 3
-        },
-        {
-          "name": "3xc",
-          "gw": 14
-        },
-        {
-          "name": "bboost",
-          "gw": 17
-        },
-        {
-          "name": "freehit",
-          "gw": 18
-        }
-      ]
-    },
-    {
       "entry_id": 3769764,
       "team_name": "XabiBaby",
       "manager": "Rikesh Puri",
@@ -592,25 +569,25 @@
       ]
     },
     {
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
+      "entry_id": 500535,
+      "team_name": "Jhol Momo",
+      "manager": "Akash Shrestha",
       "chips": [
         {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
+          "name": "wildcard",
           "gw": 3
         },
         {
-          "name": "wildcard",
-          "gw": 4
+          "name": "3xc",
+          "gw": 14
+        },
+        {
+          "name": "bboost",
+          "gw": 17
         },
         {
           "name": "freehit",
-          "gw": 9
+          "gw": 18
         }
       ]
     },
@@ -676,6 +653,29 @@
         {
           "name": "bboost",
           "gw": 19
+        }
+      ]
+    },
+    {
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 1
+        },
+        {
+          "name": "3xc",
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 4
+        },
+        {
+          "name": "freehit",
+          "gw": 9
         }
       ]
     },
@@ -787,29 +787,6 @@
       ]
     },
     {
-      "entry_id": 1845615,
-      "team_name": "Kylian Dictator",
-      "manager": "Rakesh Itani",
-      "chips": [
-        {
-          "name": "bboost",
-          "gw": 1
-        },
-        {
-          "name": "3xc",
-          "gw": 3
-        },
-        {
-          "name": "wildcard",
-          "gw": 4
-        },
-        {
-          "name": "freehit",
-          "gw": 5
-        }
-      ]
-    },
-    {
       "entry_id": 1966921,
       "team_name": "FalamBottleKagaj",
       "manager": "Rijan Bajagain",
@@ -833,25 +810,25 @@
       ]
     },
     {
-      "entry_id": 165293,
-      "team_name": "Power",
-      "manager": "Arjun Prasai",
+      "entry_id": 1845615,
+      "team_name": "Kylian Dictator",
+      "manager": "Rakesh Itani",
       "chips": [
         {
-          "name": "freehit",
-          "gw": 4
-        },
-        {
-          "name": "wildcard",
-          "gw": 7
-        },
-        {
           "name": "bboost",
-          "gw": 13
+          "gw": 1
         },
         {
           "name": "3xc",
-          "gw": 16
+          "gw": 3
+        },
+        {
+          "name": "wildcard",
+          "gw": 4
+        },
+        {
+          "name": "freehit",
+          "gw": 5
         }
       ]
     },
@@ -886,6 +863,29 @@
         {
           "name": "bboost",
           "gw": 17
+        }
+      ]
+    },
+    {
+      "entry_id": 165293,
+      "team_name": "Power",
+      "manager": "Arjun Prasai",
+      "chips": [
+        {
+          "name": "freehit",
+          "gw": 4
+        },
+        {
+          "name": "wildcard",
+          "gw": 7
+        },
+        {
+          "name": "bboost",
+          "gw": 13
+        },
+        {
+          "name": "3xc",
+          "gw": 16
         }
       ]
     },
@@ -1070,6 +1070,30 @@
       ]
     },
     {
+      "entry_id": 3309536,
+      "team_name": "Everest Eleven",
+      "manager": "Anil Ghimire",
+      "starters": [
+        "Raya",
+        "De Cuyper",
+        "Jacquet",
+        "Gabriel",
+        "Wirtz",
+        "Manzambi",
+        "Rogers",
+        "Gro\u00df",
+        "Haaland",
+        "Calvert-Lewin",
+        "Thiago"
+      ],
+      "bench": [
+        "Kinsky",
+        "Hume",
+        "Van Hecke",
+        "Alysson"
+      ]
+    },
+    {
       "entry_id": 36783,
       "team_name": "Kids to Unc's FC",
       "manager": "Bishal Neupane",
@@ -1115,30 +1139,6 @@
         "Gomez",
         "Elvedi",
         "O'Nien"
-      ]
-    },
-    {
-      "entry_id": 3309536,
-      "team_name": "Everest Eleven",
-      "manager": "Anil Ghimire",
-      "starters": [
-        "Raya",
-        "De Cuyper",
-        "Jacquet",
-        "Gabriel",
-        "Wirtz",
-        "Manzambi",
-        "Rogers",
-        "Gro\u00df",
-        "Haaland",
-        "Calvert-Lewin",
-        "Thiago"
-      ],
-      "bench": [
-        "Kinsky",
-        "Hume",
-        "Van Hecke",
-        "Alysson"
       ]
     },
     {
@@ -1262,30 +1262,6 @@
       ]
     },
     {
-      "entry_id": 500535,
-      "team_name": "Jhol Momo",
-      "manager": "Akash Shrestha",
-      "starters": [
-        "Tzolakis",
-        "Maatsen",
-        "Jacquet",
-        "White",
-        "B.Fernandes",
-        "Manzambi",
-        "Wirtz",
-        "Rogers",
-        "Haaland",
-        "Barry",
-        "Jo\u00e3o Pedro"
-      ],
-      "bench": [
-        "Verbruggen",
-        "Rudoni",
-        "De Cuyper",
-        "Thomas"
-      ]
-    },
-    {
       "entry_id": 3769764,
       "team_name": "XabiBaby",
       "manager": "Rikesh Puri",
@@ -1310,27 +1286,27 @@
       ]
     },
     {
-      "entry_id": 1843084,
-      "team_name": "Gura's Invincibles",
-      "manager": "Prashant Guragai",
+      "entry_id": 500535,
+      "team_name": "Jhol Momo",
+      "manager": "Akash Shrestha",
       "starters": [
-        "Leno",
-        "De Cuyper",
-        "Ajer",
-        "Calafiori",
-        "Rogers",
-        "\u00d8degaard",
-        "O.Dango",
-        "Wirtz",
+        "Tzolakis",
+        "Maatsen",
+        "Jacquet",
+        "White",
+        "B.Fernandes",
         "Manzambi",
+        "Wirtz",
+        "Rogers",
         "Haaland",
+        "Barry",
         "Jo\u00e3o Pedro"
       ],
       "bench": [
-        "Kinsky",
-        "Kostoulas",
-        "Vuskovic",
-        "Hall"
+        "Verbruggen",
+        "Rudoni",
+        "De Cuyper",
+        "Thomas"
       ]
     },
     {
@@ -1403,6 +1379,30 @@
         "Belloumi",
         "Justin",
         "Ajayi"
+      ]
+    },
+    {
+      "entry_id": 1843084,
+      "team_name": "Gura's Invincibles",
+      "manager": "Prashant Guragai",
+      "starters": [
+        "Leno",
+        "De Cuyper",
+        "Ajer",
+        "Calafiori",
+        "Rogers",
+        "\u00d8degaard",
+        "O.Dango",
+        "Wirtz",
+        "Manzambi",
+        "Haaland",
+        "Jo\u00e3o Pedro"
+      ],
+      "bench": [
+        "Kinsky",
+        "Kostoulas",
+        "Vuskovic",
+        "Hall"
       ]
     },
     {
@@ -1526,30 +1526,6 @@
       ]
     },
     {
-      "entry_id": 1845615,
-      "team_name": "Kylian Dictator",
-      "manager": "Rakesh Itani",
-      "starters": [
-        "Horn\u00ed\u010dek",
-        "De Cuyper",
-        "Gvardiol",
-        "Muharemovi\u0107",
-        "Gro\u00df",
-        "Gomez",
-        "Gibbs-White",
-        "Tavernier",
-        "Haaland",
-        "Evanilson",
-        "Thiago"
-      ],
-      "bench": [
-        "Raya",
-        "O.Dango",
-        "Mykolenko",
-        "Mitchell"
-      ]
-    },
-    {
       "entry_id": 1966921,
       "team_name": "FalamBottleKagaj",
       "manager": "Rijan Bajagain",
@@ -1574,27 +1550,27 @@
       ]
     },
     {
-      "entry_id": 165293,
-      "team_name": "Power",
-      "manager": "Arjun Prasai",
+      "entry_id": 1845615,
+      "team_name": "Kylian Dictator",
+      "manager": "Rakesh Itani",
       "starters": [
-        "Verbruggen",
-        "Jacquet",
+        "Horn\u00ed\u010dek",
         "De Cuyper",
-        "Ajer",
-        "Rogers",
+        "Gvardiol",
+        "Muharemovi\u0107",
         "Gro\u00df",
-        "Szoboszlai",
+        "Gomez",
         "Gibbs-White",
+        "Tavernier",
         "Haaland",
-        "Havertz",
-        "Isak"
+        "Evanilson",
+        "Thiago"
       ],
       "bench": [
-        "Kinsky",
-        "Rudoni",
-        "Coyle",
-        "Thomas"
+        "Raya",
+        "O.Dango",
+        "Mykolenko",
+        "Mitchell"
       ]
     },
     {
@@ -1643,6 +1619,30 @@
         "Tavernier",
         "Konsa",
         "Belloumi"
+      ]
+    },
+    {
+      "entry_id": 165293,
+      "team_name": "Power",
+      "manager": "Arjun Prasai",
+      "starters": [
+        "Verbruggen",
+        "Jacquet",
+        "De Cuyper",
+        "Ajer",
+        "Rogers",
+        "Gro\u00df",
+        "Szoboszlai",
+        "Gibbs-White",
+        "Haaland",
+        "Havertz",
+        "Isak"
+      ],
+      "bench": [
+        "Kinsky",
+        "Rudoni",
+        "Coyle",
+        "Thomas"
       ]
     },
     {
@@ -1849,6 +1849,16 @@
         "contribution": 0
       },
       {
+        "entry_id": 3309536,
+        "team_name": "Everest Eleven",
+        "manager": "Anil Ghimire",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
         "entry_id": 36783,
         "team_name": "Kids to Unc's FC",
         "manager": "Bishal Neupane",
@@ -1862,16 +1872,6 @@
         "entry_id": 1575639,
         "team_name": "SpecialOne",
         "manager": "Ganesh Sapkota",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
-        "entry_id": 3309536,
-        "team_name": "Everest Eleven",
-        "manager": "Anil Ghimire",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -1929,16 +1929,6 @@
         "contribution": 0
       },
       {
-        "entry_id": 500535,
-        "team_name": "Jhol Momo",
-        "manager": "Akash Shrestha",
-        "element_id": 366,
-        "player_name": "Wirtz",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 3769764,
         "team_name": "XabiBaby",
         "manager": "Rikesh Puri",
@@ -1949,9 +1939,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 1843084,
-        "team_name": "Gura's Invincibles",
-        "manager": "Prashant Guragai",
+        "entry_id": 500535,
+        "team_name": "Jhol Momo",
+        "manager": "Akash Shrestha",
         "element_id": 366,
         "player_name": "Wirtz",
         "points": 0,
@@ -1982,6 +1972,16 @@
         "entry_id": 2253554,
         "team_name": "Soraaa",
         "manager": "Subigya Shah",
+        "element_id": 366,
+        "player_name": "Wirtz",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 1843084,
+        "team_name": "Gura's Invincibles",
+        "manager": "Prashant Guragai",
         "element_id": 366,
         "player_name": "Wirtz",
         "points": 0,
@@ -2039,16 +2039,6 @@
         "contribution": 0
       },
       {
-        "entry_id": 1845615,
-        "team_name": "Kylian Dictator",
-        "manager": "Rakesh Itani",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 1966921,
         "team_name": "FalamBottleKagaj",
         "manager": "Rijan Bajagain",
@@ -2059,9 +2049,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 165293,
-        "team_name": "Power",
-        "manager": "Arjun Prasai",
+        "entry_id": 1845615,
+        "team_name": "Kylian Dictator",
+        "manager": "Rakesh Itani",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
@@ -2082,6 +2072,16 @@
         "entry_id": 2659214,
         "team_name": "Yoro Wizard Harry",
         "manager": "Aayush Jha",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 165293,
+        "team_name": "Power",
+        "manager": "Arjun Prasai",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
