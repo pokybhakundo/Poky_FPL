@@ -1,10 +1,10 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2027-01-01T18:25:21.911284+00:00",
-  "next_deadline": "2027-01-01T18:30:00Z",
-  "current_gw": 18,
-  "current_gw_finalized": true,
+  "generated_at": "2027-01-01T19:10:27.779900+00:00",
+  "next_deadline": "2027-01-05T18:00:00Z",
+  "current_gw": 19,
+  "current_gw_finalized": false,
   "updated_from_gws": [
     1,
     2,
@@ -23,7 +23,8 @@
     15,
     16,
     17,
-    18
+    18,
+    19
   ],
   "manager_of_the_week": [
     {
@@ -259,6 +260,19 @@
           "manager": "Rikesh Puri"
         }
       ]
+    },
+    {
+      "gw": 19,
+      "points": 108,
+      "shared": false,
+      "provisional": true,
+      "winners": [
+        {
+          "entry_id": 3769764,
+          "team_name": "XabiBaby",
+          "manager": "Rikesh Puri"
+        }
+      ]
     }
   ],
   "manager_of_the_month": [
@@ -364,6 +378,23 @@
           "manager": "Akash Shrestha"
         }
       ]
+    },
+    {
+      "month": "January",
+      "label": "January",
+      "points": 108,
+      "shared": false,
+      "provisional": true,
+      "gameweeks": [
+        19
+      ],
+      "winners": [
+        {
+          "entry_id": 3769764,
+          "team_name": "XabiBaby",
+          "manager": "Rikesh Puri"
+        }
+      ]
     }
   ],
   "king_of_the_ring": {
@@ -381,11 +412,19 @@
     ]
   },
   "centurion": {
-    "achieved": false,
+    "achieved": true,
     "shared": false,
-    "provisional": false,
-    "winners": [],
-    "best": null,
-    "starts": "2027-01"
+    "provisional": true,
+    "gw": 19,
+    "points": 108,
+    "starts": "2027-01",
+    "winners": [
+      {
+        "entry_id": 3769764,
+        "team_name": "XabiBaby",
+        "manager": "Rikesh Puri"
+      }
+    ],
+    "best": null
   }
 }

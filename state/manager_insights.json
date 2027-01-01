@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:25:30.695566+00:00",
+  "generated_at": "2027-01-01T19:10:35.916488+00:00",
   "form": {
     "gws": [
       14,
@@ -381,6 +381,10 @@
         {
           "name": "wildcard",
           "gw": 6
+        },
+        {
+          "name": "freehit",
+          "gw": 19
         }
       ]
     },
@@ -442,6 +446,10 @@
         {
           "name": "wildcard",
           "gw": 6
+        },
+        {
+          "name": "freehit",
+          "gw": 19
         }
       ]
     },
@@ -484,6 +492,10 @@
         {
           "name": "wildcard",
           "gw": 18
+        },
+        {
+          "name": "bboost",
+          "gw": 19
         }
       ]
     },
@@ -503,6 +515,10 @@
         {
           "name": "bboost",
           "gw": 18
+        },
+        {
+          "name": "freehit",
+          "gw": 19
         }
       ]
     },
@@ -522,6 +538,10 @@
         {
           "name": "bboost",
           "gw": 17
+        },
+        {
+          "name": "freehit",
+          "gw": 19
         }
       ]
     },
@@ -610,6 +630,10 @@
         {
           "name": "freehit",
           "gw": 18
+        },
+        {
+          "name": "bboost",
+          "gw": 19
         }
       ]
     },
@@ -625,6 +649,10 @@
         {
           "name": "3xc",
           "gw": 4
+        },
+        {
+          "name": "bboost",
+          "gw": 19
         }
       ]
     },
@@ -709,6 +737,10 @@
         {
           "name": "freehit",
           "gw": 17
+        },
+        {
+          "name": "3xc",
+          "gw": 19
         }
       ]
     },
@@ -747,6 +779,10 @@
         {
           "name": "freehit",
           "gw": 17
+        },
+        {
+          "name": "wildcard",
+          "gw": 19
         }
       ]
     },
@@ -843,6 +879,17 @@
       ]
     },
     {
+      "entry_id": 2798038,
+      "team_name": "CookedRice",
+      "manager": "Abhishek Jaiswal",
+      "chips": [
+        {
+          "name": "bboost",
+          "gw": 19
+        }
+      ]
+    },
+    {
       "entry_id": 2546180,
       "team_name": "Pharaoh's Team",
       "manager": "Don theGod",
@@ -907,6 +954,10 @@
         {
           "name": "bboost",
           "gw": 18
+        },
+        {
+          "name": "freehit",
+          "gw": 19
         }
       ]
     },
@@ -937,6 +988,10 @@
         {
           "name": "freehit",
           "gw": 14
+        },
+        {
+          "name": "3xc",
+          "gw": 19
         }
       ]
     }
@@ -949,7 +1004,7 @@
       "starters": [
         "Raya",
         "Muharemovi\u0107",
-        "Silva",
+        "Jacquet",
         "De Cuyper",
         "Gro\u00df",
         "Gibbs-White",
@@ -961,9 +1016,9 @@
       ],
       "bench": [
         "Lecomte",
+        "Silva",
         "Van Hecke",
-        "Tavernier",
-        "Jacquet"
+        "Tavernier"
       ]
     },
     {
@@ -973,21 +1028,21 @@
       "starters": [
         "Verbruggen",
         "De Cuyper",
-        "Silva",
         "Muharemovi\u0107",
+        "Jacquet",
         "Wirtz",
         "Gro\u00df",
-        "Palmer",
+        "Barnes",
         "\u00d8degaard",
+        "Gibbs-White",
         "Haaland",
-        "N.Jackson",
         "Thiago"
       ],
       "bench": [
         "Palmer",
-        "Van Hecke",
-        "Jacquet",
-        "King"
+        "N.Jackson",
+        "Silva",
+        "Van Hecke"
       ]
     },
     {
@@ -995,23 +1050,23 @@
       "team_name": "CuledBarca",
       "manager": "Kaushal Raj Ghimire",
       "starters": [
-        "Raya",
-        "Saliba",
-        "Bogle",
+        "Verbruggen",
+        "De Cuyper",
+        "Muharemovi\u0107",
         "Ajer",
-        "Palmer",
-        "Barnes",
+        "Wirtz",
+        "Gibbs-White",
         "Rogers",
-        "B.Fernandes",
-        "Hinshelwood",
-        "Thiago",
+        "\u00d8degaard",
+        "Calvert-Lewin",
+        "Jo\u00e3o Pedro",
         "Haaland"
       ],
       "bench": [
-        "Dubravka",
-        "Egan",
-        "Diop",
-        "Kusi-Asare"
+        "Kinsky",
+        "Barnes",
+        "Van Hecke",
+        "Hill"
       ]
     },
     {
@@ -1020,22 +1075,22 @@
       "manager": "Ganesh Sapkota",
       "starters": [
         "Raya",
-        "Silva",
+        "White",
         "Muharemovi\u0107",
         "De Cuyper",
-        "B.Fernandes",
-        "Gro\u00df",
-        "Rogers",
-        "O.Dango",
+        "\u00d8degaard",
+        "Szoboszlai",
+        "Gibbs-White",
+        "Wirtz",
         "Haaland",
-        "Calvert-Lewin",
-        "N.Jackson"
+        "Jo\u00e3o Pedro",
+        "Thiago"
       ],
       "bench": [
-        "Dubravka",
-        "Manzambi",
-        "Egan",
-        "Thomas"
+        "Steele",
+        "Gomez",
+        "Elvedi",
+        "O'Nien"
       ]
     },
     {
@@ -1043,23 +1098,23 @@
       "team_name": "Everest Eleven",
       "manager": "Anil Ghimire",
       "starters": [
-        "Lammens",
-        "Hall",
-        "Muharemovi\u0107",
+        "Raya",
+        "De Cuyper",
+        "Jacquet",
         "Gabriel",
-        "O.Dango",
-        "Barnes",
+        "Wirtz",
+        "Manzambi",
         "Rogers",
-        "B.Fernandes",
+        "Gro\u00df",
         "Haaland",
         "Calvert-Lewin",
         "Thiago"
       ],
       "bench": [
-        "Steele",
-        "Hughes",
-        "van Ewijk",
-        "Diop"
+        "Kinsky",
+        "Hume",
+        "Van Hecke",
+        "Alysson"
       ]
     },
     {
@@ -1067,23 +1122,23 @@
       "team_name": "Kids to Unc's FC",
       "manager": "Bishal Neupane",
       "starters": [
-        "Trafford",
-        "Hall",
-        "Gabriel",
-        "Hill",
-        "Barnes",
-        "B.Fernandes",
+        "Raya",
+        "Muharemovi\u0107",
+        "De Cuyper",
+        "Ajer",
+        "Gro\u00df",
+        "Wirtz",
         "Rogers",
-        "\u00d8degaard",
-        "Rashford",
+        "Barnes",
+        "Haaland",
         "Jo\u00e3o Pedro",
-        "Thiago"
+        "Calvert-Lewin"
       ],
       "bench": [
-        "Kelleher",
-        "Calvert-Lewin",
-        "Ajer",
-        "Egan"
+        "Kinsky",
+        "Manzambi",
+        "Egan",
+        "Calafiori"
       ]
     },
     {
@@ -1092,21 +1147,21 @@
       "manager": "Samir Gyawali",
       "starters": [
         "Raya",
-        "Silva",
-        "Hill",
-        "De Cuyper",
-        "\u00d8degaard",
+        "Konsa",
+        "Gabriel",
+        "Ajer",
+        "Wirtz",
         "Gro\u00df",
-        "Rogers",
-        "Barnes",
+        "Gibbs-White",
+        "Szoboszlai",
         "Thiago",
         "Haaland",
-        "Havertz"
+        "Isak"
       ],
       "bench": [
-        "Phillips",
-        "Tavernier",
-        "Jacquet",
+        "Steele",
+        "Hughes",
+        "Diop",
         "Thomas"
       ]
     },
@@ -1116,22 +1171,22 @@
       "manager": "Mohan S Madai",
       "starters": [
         "Verbruggen",
-        "Silva",
+        "Jacquet",
         "Elvedi",
         "De Cuyper",
         "Wirtz",
         "Gro\u00df",
         "Rogers",
-        "Tavernier",
         "Barnes",
         "Thiago",
-        "Haaland"
+        "Haaland",
+        "Jo\u00e3o Pedro"
       ],
       "bench": [
         "Palmer",
-        "Evanilson",
-        "Van Hecke",
-        "Thomas"
+        "Tavernier",
+        "Silva",
+        "Van Hecke"
       ]
     },
     {
@@ -1142,8 +1197,8 @@
         "Raya",
         "De Cuyper",
         "Ajer",
-        "Hill",
-        "Barnes",
+        "Jacquet",
+        "Manzambi",
         "\u00d8degaard",
         "Gro\u00df",
         "Rogers",
@@ -1154,8 +1209,8 @@
       "bench": [
         "Verbruggen",
         "Ajayi",
-        "Manzambi",
-        "Jacquet"
+        "Gu\u00e9hi",
+        "Barnes"
       ]
     },
     {
@@ -1163,23 +1218,23 @@
       "team_name": "4toothee1",
       "manager": "shakti karki",
       "starters": [
-        "Kinsky",
+        "Trafford",
         "Jacquet",
-        "De Cuyper",
-        "Ajer",
-        "Lewis-Potter",
+        "Gabriel",
+        "Justin",
+        "Rashford",
         "Wirtz",
-        "B.Fernandes",
-        "Gro\u00df",
-        "Calvert-Lewin",
+        "Gibbs-White",
+        "\u00d8degaard",
+        "Thiago",
         "Haaland",
         "Jo\u00e3o Pedro"
       ],
       "bench": [
-        "Petrovi\u0107",
-        "Tavernier",
-        "Muharemovi\u0107",
-        "Egan"
+        "Steele",
+        "Gomez",
+        "Hume",
+        "van Ewijk"
       ]
     },
     {
@@ -1188,22 +1243,22 @@
       "manager": "Ankit Bhaukajee",
       "starters": [
         "Raya",
+        "Saliba",
         "De Cuyper",
-        "Silva",
-        "Vuskovic",
-        "Muharemovi\u0107",
-        "Barnes",
-        "Tavernier",
+        "White",
+        "Jacquet",
+        "Rogers",
+        "B.Fernandes",
         "Wirtz",
-        "Gro\u00df",
-        "Calvert-Lewin",
-        "Haaland"
+        "Gibbs-White",
+        "Isak",
+        "Jo\u00e3o Pedro"
       ],
       "bench": [
-        "Kinsky",
-        "White",
-        "Evanilson",
-        "M.Sangar\u00e9"
+        "Steele",
+        "Gro\u00df",
+        "Kusi-Asare",
+        "van Ewijk"
       ]
     },
     {
@@ -1211,22 +1266,22 @@
       "team_name": "Jhol Momo",
       "manager": "Akash Shrestha",
       "starters": [
-        "Lammens",
-        "Egan",
-        "Hall",
-        "De Cuyper",
+        "Tzolakis",
+        "Maatsen",
+        "Jacquet",
+        "White",
         "B.Fernandes",
-        "Barnes",
-        "\u00d8degaard",
+        "Manzambi",
+        "Wirtz",
         "Rogers",
-        "Havertz",
         "Haaland",
-        "Calvert-Lewin"
+        "Barry",
+        "Jo\u00e3o Pedro"
       ],
       "bench": [
-        "Balcombe",
-        "Anthony",
-        "White",
+        "Verbruggen",
+        "Rudoni",
+        "De Cuyper",
         "Thomas"
       ]
     },
@@ -1235,10 +1290,10 @@
       "team_name": "Gura's Invincibles",
       "manager": "Prashant Guragai",
       "starters": [
-        "Kinsky",
+        "Leno",
         "De Cuyper",
         "Ajer",
-        "Hall",
+        "Calafiori",
         "Rogers",
         "\u00d8degaard",
         "O.Dango",
@@ -1248,10 +1303,10 @@
         "Jo\u00e3o Pedro"
       ],
       "bench": [
-        "Leno",
+        "Kinsky",
         "Kostoulas",
-        "Calafiori",
-        "Vuskovic"
+        "Vuskovic",
+        "Hall"
       ]
     },
     {
@@ -1260,13 +1315,13 @@
       "manager": "Mahesh Acharya",
       "starters": [
         "Verbruggen",
-        "Vuskovic",
-        "Hill",
+        "Elvedi",
+        "Jacquet",
         "Muharemovi\u0107",
         "B.Fernandes",
         "Rogers",
-        "Tavernier",
-        "Lewis-Potter",
+        "Barnes",
+        "Szoboszlai",
         "Jo\u00e3o Pedro",
         "Calvert-Lewin",
         "Haaland"
@@ -1274,7 +1329,7 @@
       "bench": [
         "Forster",
         "Gro\u00df",
-        "Calafiori",
+        "Vuskovic",
         "Davis"
       ]
     },
@@ -1283,22 +1338,22 @@
       "team_name": "XabiBaby",
       "manager": "Rikesh Puri",
       "starters": [
-        "Trafford",
+        "Verbruggen",
         "De Cuyper",
-        "Muharemovi\u0107",
-        "Maguire",
-        "B.Fernandes",
-        "Barnes",
-        "Rashford",
-        "Rogers",
+        "Hill",
+        "Gabriel",
+        "Wirtz",
+        "Gro\u00df",
+        "Gibbs-White",
+        "O.Dango",
         "Haaland",
-        "Thiago",
+        "Barry",
         "Calvert-Lewin"
       ],
       "bench": [
-        "Verbruggen",
-        "Ahoka",
-        "O'Nien",
+        "Trafford",
+        "Hall",
+        "Rudoni",
         "Thomas"
       ]
     },
@@ -1308,21 +1363,21 @@
       "manager": "Subigya Shah",
       "starters": [
         "Verbruggen",
-        "Justin",
-        "De Cuyper",
+        "Jacquet",
         "Kayode",
-        "B.Fernandes",
+        "De Cuyper",
         "Rogers",
-        "Wirtz",
         "Gro\u00df",
+        "Wirtz",
+        "B.Fernandes",
+        "Haaland",
         "Calvert-Lewin",
-        "Barry",
-        "Haaland"
+        "Thiago"
       ],
       "bench": [
         "Kelleher",
         "Belloumi",
-        "Calafiori",
+        "Justin",
         "Ajayi"
       ]
     },
@@ -1332,22 +1387,22 @@
       "manager": "Karna Karki",
       "starters": [
         "Raya",
-        "Hill",
         "De Cuyper",
         "Van den Berg",
-        "Hall",
+        "Muharemovi\u0107",
         "Wirtz",
-        "Rogers",
+        "Gro\u00df",
         "Barnes",
+        "Szoboszlai",
         "Haaland",
         "Havertz",
         "Calvert-Lewin"
       ],
       "bench": [
         "Verbruggen",
-        "Tavernier",
-        "Muharemovi\u0107",
-        "Gro\u00df"
+        "Rogers",
+        "Hall",
+        "Hill"
       ]
     },
     {
@@ -1356,22 +1411,22 @@
       "manager": "Anit Yadav",
       "starters": [
         "Verbruggen",
-        "Konsa",
-        "Silva",
-        "De Cuyper",
-        "Rogers",
+        "Jacquet",
+        "Calafiori",
+        "Kayode",
         "Gro\u00df",
         "Palmer",
+        "Rogers",
         "Wirtz",
         "Haaland",
-        "Evanilson",
-        "Jo\u00e3o Pedro"
+        "Jo\u00e3o Pedro",
+        "Evanilson"
       ],
       "bench": [
         "Kinsky",
-        "Calafiori",
-        "Tavernier",
-        "Jacquet"
+        "Silva",
+        "De Cuyper",
+        "Tavernier"
       ]
     },
     {
@@ -1430,7 +1485,7 @@
         "Verbruggen",
         "Muharemovi\u0107",
         "Van Hecke",
-        "De Cuyper",
+        "Konsa",
         "Hall",
         "Tavernier",
         "Rogers",
@@ -1442,8 +1497,8 @@
       "bench": [
         "Tzolakis",
         "Gro\u00df",
-        "Walle Egeli",
-        "Konsa"
+        "De Cuyper",
+        "Walle Egeli"
       ]
     },
     {
@@ -1451,23 +1506,23 @@
       "team_name": "Bhaire FC",
       "manager": "Saujan Acharya",
       "starters": [
-        "Verbruggen",
-        "Hall",
-        "De Cuyper",
+        "Raya",
+        "Egan",
+        "O'Nien",
         "Ajer",
         "Wirtz",
-        "Gro\u00df",
-        "Ndiaye",
+        "Rogers",
+        "Manzambi",
         "Barnes",
-        "Evanilson",
-        "N.Jackson",
+        "Gro\u00df",
+        "Delap",
         "Haaland"
       ],
       "bench": [
-        "Sels",
-        "Calafiori",
-        "Belloumi",
-        "Van Hecke"
+        "Steele",
+        "Calvert-Lewin",
+        "De Cuyper",
+        "Justin"
       ]
     },
     {
@@ -1476,21 +1531,21 @@
       "manager": "Rakesh Itani",
       "starters": [
         "Horn\u00ed\u010dek",
-        "Muharemovi\u0107",
-        "Mykolenko",
         "De Cuyper",
-        "Gomez",
-        "Tavernier",
-        "Gibbs-White",
+        "Gvardiol",
+        "Muharemovi\u0107",
         "Gro\u00df",
-        "Evanilson",
+        "Gomez",
+        "Gibbs-White",
+        "Tavernier",
         "Haaland",
+        "Evanilson",
         "Thiago"
       ],
       "bench": [
         "Raya",
         "O.Dango",
-        "Gvardiol",
+        "Mykolenko",
         "Mitchell"
       ]
     },
@@ -1501,21 +1556,21 @@
       "starters": [
         "Trafford",
         "Gabriel",
-        "Silva",
         "Muharemovi\u0107",
         "De Cuyper",
         "Rogers",
         "Szoboszlai",
-        "Maddison",
         "Barnes",
+        "Gro\u00df",
         "Haaland",
-        "Thiago"
+        "Thiago",
+        "Calvert-Lewin"
       ],
       "bench": [
         "Dubravka",
-        "Barry",
-        "Gro\u00df",
-        "Vuskovic"
+        "Maddison",
+        "Vuskovic",
+        "Silva"
       ]
     },
     {
@@ -1524,22 +1579,22 @@
       "manager": "Arjun Prasai",
       "starters": [
         "Verbruggen",
-        "Thomas",
+        "Jacquet",
         "De Cuyper",
-        "Hall",
+        "Ajer",
         "Rogers",
         "Gro\u00df",
         "Szoboszlai",
-        "Mbeumo",
+        "Gibbs-White",
         "Haaland",
-        "N.Jackson",
+        "Havertz",
         "Isak"
       ],
       "bench": [
         "Kinsky",
-        "Coyle",
         "Rudoni",
-        "Jacquet"
+        "Coyle",
+        "Thomas"
       ]
     },
     {
@@ -1572,22 +1627,22 @@
       "manager": "Abhishek Jaiswal",
       "starters": [
         "Verbruggen",
-        "Maguire",
-        "Egan",
+        "Calafiori",
         "De Cuyper",
-        "\u00d8degaard",
-        "Rogers",
+        "Bogle",
         "Wirtz",
-        "Manzambi",
+        "Rogers",
+        "Gibbs-White",
+        "\u00d8degaard",
+        "Calvert-Lewin",
         "Haaland",
-        "N.Jackson",
-        "Calvert-Lewin"
+        "N.Jackson"
       ],
       "bench": [
         "Kinsky",
-        "Gakpo",
-        "Calafiori",
-        "Bogle"
+        "Manzambi",
+        "Maguire",
+        "Egan"
       ]
     },
     {
@@ -1596,20 +1651,20 @@
       "manager": "Don theGod",
       "starters": [
         "Kinsky",
+        "Egan",
+        "Calafiori",
         "Jacquet",
         "Gabriel",
-        "Egan",
-        "Gro\u00df",
-        "Tavernier",
         "Wirtz",
         "\u00d8degaard",
-        "Haaland",
+        "Tavernier",
         "Calvert-Lewin",
+        "Haaland",
         "N.Jackson"
       ],
       "bench": [
         "Petrovi\u0107",
-        "Calafiori",
+        "Gro\u00df",
         "McGinn",
         "Vuskovic"
       ]
@@ -1620,7 +1675,7 @@
       "manager": "Sanjeev Niroula",
       "starters": [
         "Raya",
-        "Gu\u00e9hi",
+        "Calafiori",
         "Mitchell",
         "Davis",
         "Palmer",
@@ -1634,7 +1689,7 @@
       "bench": [
         "Palmer",
         "Gomez",
-        "Calafiori",
+        "Gu\u00e9hi",
         "van Ewijk"
       ]
     },
@@ -1649,7 +1704,7 @@
         "N.Williams",
         "Anthony",
         "Wirtz",
-        "Rayan",
+        "Dowman",
         "Palmer",
         "Jo\u00e3o Pedro",
         "N.Jackson",
@@ -1691,23 +1746,23 @@
       "team_name": "HawaHawai",
       "manager": "Rajendra Shrestha",
       "starters": [
-        "Verbruggen",
-        "Shaw",
-        "Hall",
+        "Trafford",
+        "Gabriel",
+        "Jacquet",
         "Justin",
         "Barnes",
         "B.Fernandes",
-        "Gomez",
-        "Neto",
-        "Haaland",
-        "Jo\u00e3o Pedro",
+        "Szoboszlai",
+        "\u00d8degaard",
+        "Havertz",
+        "Isak",
         "Calvert-Lewin"
       ],
       "bench": [
-        "Tzolakis",
-        "Gro\u00df",
-        "Ajayi",
-        "Robertson"
+        "Kinsky",
+        "Belloumi",
+        "De Cuyper",
+        "Ouattara"
       ]
     },
     {
@@ -1716,22 +1771,22 @@
       "manager": "Aayush Palikhel",
       "starters": [
         "Roefs",
-        "Hill",
-        "Gabriel",
         "De Cuyper",
-        "Wirtz",
-        "Gro\u00df",
+        "Gabriel",
+        "Calafiori",
+        "Szoboszlai",
         "Rice",
+        "Wirtz",
         "Neto",
+        "Gro\u00df",
         "Kostoulas",
-        "Haaland",
-        "Evanilson"
+        "Haaland"
       ],
       "bench": [
         "Palmer",
-        "Calafiori",
-        "Tavernier",
-        "Justin"
+        "Barry",
+        "Justin",
+        "Hill"
       ]
     },
     {
@@ -1740,58 +1795,58 @@
       "manager": "MESSI GOAT",
       "starters": [
         "Suzuki",
+        "Calafiori",
         "Konsa",
-        "Van Hecke",
         "Silva",
-        "Gro\u00df",
         "Gibbs-White",
         "Manzambi",
-        "Enzo",
-        "Tavernier",
+        "Gro\u00df",
+        "Wirtz",
+        "Isak",
         "N.Jackson",
-        "Isak"
+        "Calvert-Lewin"
       ],
       "bench": [
         "Kinsky",
-        "Evanilson",
+        "Tavernier",
         "Lewis",
-        "Calafiori"
+        "Van Hecke"
       ]
     }
   ],
   "captain": {
-    "gw": 18,
-    "provisional": false,
+    "gw": 19,
+    "provisional": true,
     "picks": [
       {
         "entry_id": 1966033,
         "team_name": "Or3gonian",
         "manager": "Biraj Shakya",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 2,
+        "element_id": 366,
+        "player_name": "Wirtz",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 33334,
         "team_name": "Not too Xabi",
         "manager": "Swapnil Tiwari",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 2,
+        "element_id": 366,
+        "player_name": "Wirtz",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 75325,
         "team_name": "CuledBarca",
         "manager": "Kaushal Raj Ghimire",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 2,
+        "element_id": 366,
+        "player_name": "Wirtz",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 1575639,
@@ -1799,9 +1854,9 @@
         "manager": "Ganesh Sapkota",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 2,
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 3309536,
@@ -1809,39 +1864,39 @@
         "manager": "Anil Ghimire",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 2,
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 36783,
         "team_name": "Kids to Unc's FC",
         "manager": "Bishal Neupane",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 8,
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 16
+        "contribution": 0
       },
       {
         "entry_id": 1548786,
         "team_name": "ThunderYeti",
         "manager": "Samir Gyawali",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 2,
+        "element_id": 366,
+        "player_name": "Wirtz",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 464574,
         "team_name": "40 Points & Prayers",
         "manager": "Mohan S Madai",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 2,
+        "element_id": 366,
+        "player_name": "Wirtz",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 2310055,
@@ -1849,99 +1904,99 @@
         "manager": "Sabin Shrestha",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 2,
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 228817,
         "team_name": "4toothee1",
         "manager": "shakti karki",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 8,
+        "element_id": 15,
+        "player_name": "\u00d8degaard",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 16
+        "contribution": 0
       },
       {
         "entry_id": 1595343,
         "team_name": "Janta Tanna Chahncha",
         "manager": "Ankit Bhaukajee",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 2,
+        "element_id": 366,
+        "player_name": "Wirtz",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 500535,
         "team_name": "Jhol Momo",
         "manager": "Akash Shrestha",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 8,
+        "element_id": 366,
+        "player_name": "Wirtz",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 16
+        "contribution": 0
       },
       {
         "entry_id": 1843084,
         "team_name": "Gura's Invincibles",
         "manager": "Prashant Guragai",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 2,
+        "element_id": 366,
+        "player_name": "Wirtz",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 254926,
         "team_name": "Vrum Vrummmmmm",
         "manager": "Mahesh Acharya",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 8,
-        "multiplier": 3,
-        "contribution": 24
+        "element_id": 165,
+        "player_name": "Jo\u00e3o Pedro",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
       },
       {
         "entry_id": 3769764,
         "team_name": "XabiBaby",
         "manager": "Rikesh Puri",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 8,
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 16
+        "contribution": 0
       },
       {
         "entry_id": 2253554,
         "team_name": "Soraaa",
         "manager": "Subigya Shah",
-        "element_id": 40,
-        "player_name": "Rogers",
-        "points": 16,
+        "element_id": 366,
+        "player_name": "Wirtz",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 32
+        "contribution": 0
       },
       {
         "entry_id": 1664566,
         "team_name": "Yo pali yestai bhayo",
         "manager": "Karna Karki",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 2,
+        "element_id": 366,
+        "player_name": "Wirtz",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 969893,
         "team_name": "Team Utthan",
         "manager": "Anit Yadav",
-        "element_id": 40,
-        "player_name": "Rogers",
-        "points": 16,
+        "element_id": 366,
+        "player_name": "Wirtz",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 32
+        "contribution": 0
       },
       {
         "entry_id": 4122498,
@@ -1949,9 +2004,9 @@
         "manager": "Rosham Sharma",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 2,
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 1913463,
@@ -1959,9 +2014,9 @@
         "manager": "Nischal Koirala",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 2,
-        "multiplier": 2,
-        "contribution": 4
+        "points": 0,
+        "multiplier": 3,
+        "contribution": 0
       },
       {
         "entry_id": 395170,
@@ -1969,9 +2024,9 @@
         "manager": "Rajesh Baduwal",
         "element_id": 426,
         "player_name": "B.Fernandes",
-        "points": 8,
-        "multiplier": 3,
-        "contribution": 24
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
       },
       {
         "entry_id": 4048482,
@@ -1979,9 +2034,9 @@
         "manager": "Saujan Acharya",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 2,
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 1845615,
@@ -1989,19 +2044,19 @@
         "manager": "Rakesh Itani",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 2,
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 1966921,
         "team_name": "FalamBottleKagaj",
         "manager": "Rijan Bajagain",
-        "element_id": 106,
-        "player_name": "Thiago",
-        "points": 15,
+        "element_id": 4,
+        "player_name": "Gabriel",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 30
+        "contribution": 0
       },
       {
         "entry_id": 165293,
@@ -2009,9 +2064,9 @@
         "manager": "Arjun Prasai",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 2,
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 2659214,
@@ -2019,9 +2074,9 @@
         "manager": "Aayush Jha",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 2,
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 2798038,
@@ -2029,9 +2084,9 @@
         "manager": "Abhishek Jaiswal",
         "element_id": 15,
         "player_name": "\u00d8degaard",
-        "points": 4,
+        "points": 0,
         "multiplier": 2,
-        "contribution": 8
+        "contribution": 0
       },
       {
         "entry_id": 2546180,
@@ -2039,9 +2094,9 @@
         "manager": "Don theGod",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 2,
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 5917809,
@@ -2049,9 +2104,9 @@
         "manager": "Sanjeev Niroula",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 2,
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 558137,
@@ -2059,9 +2114,9 @@
         "manager": "Rajiv Bhandari",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 2,
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 3479050,
@@ -2069,76 +2124,76 @@
         "manager": "Prasis Timilsena",
         "element_id": 411,
         "player_name": "Haaland",
-        "points": 2,
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 2435657,
         "team_name": "HawaHawai",
         "manager": "Rajendra Shrestha",
-        "element_id": 426,
-        "player_name": "B.Fernandes",
-        "points": 8,
+        "element_id": 26,
+        "player_name": "Havertz",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 16
+        "contribution": 0
       },
       {
         "entry_id": 2017811,
         "team_name": "HeavyMetal Areola",
         "manager": "Aayush Palikhel",
-        "element_id": 79,
-        "player_name": "Evanilson",
-        "points": 2,
+        "element_id": 366,
+        "player_name": "Wirtz",
+        "points": 0,
         "multiplier": 2,
-        "contribution": 4
+        "contribution": 0
       },
       {
         "entry_id": 1955412,
         "team_name": "MAGA",
         "manager": "MESSI GOAT",
-        "element_id": 379,
-        "player_name": "Isak",
-        "points": 2,
-        "multiplier": 2,
-        "contribution": 4
+        "element_id": 366,
+        "player_name": "Wirtz",
+        "points": 0,
+        "multiplier": 3,
+        "contribution": 0
       }
     ],
     "summary": [
       {
         "player_name": "Haaland",
-        "count": 21,
-        "points": 2
+        "count": 15,
+        "points": 0
       },
       {
-        "player_name": "B.Fernandes",
-        "count": 7,
-        "points": 8
-      },
-      {
-        "player_name": "Rogers",
-        "count": 2,
-        "points": 16
-      },
-      {
-        "player_name": "Thiago",
-        "count": 1,
-        "points": 15
+        "player_name": "Wirtz",
+        "count": 13,
+        "points": 0
       },
       {
         "player_name": "\u00d8degaard",
-        "count": 1,
-        "points": 4
+        "count": 2,
+        "points": 0
       },
       {
-        "player_name": "Evanilson",
+        "player_name": "Jo\u00e3o Pedro",
         "count": 1,
-        "points": 2
+        "points": 0
       },
       {
-        "player_name": "Isak",
+        "player_name": "B.Fernandes",
         "count": 1,
-        "points": 2
+        "points": 0
+      },
+      {
+        "player_name": "Gabriel",
+        "count": 1,
+        "points": 0
+      },
+      {
+        "player_name": "Havertz",
+        "count": 1,
+        "points": 0
       }
     ]
   },
@@ -2239,6 +2294,11 @@
             "points": 4,
             "player_name": "Haaland",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Wirtz",
+            "is_tc": false
           }
         }
       },
@@ -2335,6 +2395,11 @@
           },
           "18": {
             "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "19": {
+            "points": 0,
             "player_name": "Haaland",
             "is_tc": false
           }
@@ -2435,6 +2500,11 @@
             "points": 24,
             "player_name": "B.Fernandes",
             "is_tc": true
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Jo\u00e3o Pedro",
+            "is_tc": false
           }
         }
       },
@@ -2533,6 +2603,11 @@
             "points": 4,
             "player_name": "Haaland",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Wirtz",
+            "is_tc": false
           }
         }
       },
@@ -2629,6 +2704,11 @@
           },
           "18": {
             "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "19": {
+            "points": 0,
             "player_name": "Haaland",
             "is_tc": false
           }
@@ -2729,6 +2809,11 @@
             "points": 16,
             "player_name": "B.Fernandes",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Haaland",
+            "is_tc": false
           }
         }
       },
@@ -2825,6 +2910,11 @@
           },
           "18": {
             "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "19": {
+            "points": 0,
             "player_name": "Haaland",
             "is_tc": false
           }
@@ -2925,6 +3015,11 @@
             "points": 4,
             "player_name": "Haaland",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Haaland",
+            "is_tc": false
           }
         }
       },
@@ -3023,6 +3118,11 @@
             "points": 32,
             "player_name": "Rogers",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Wirtz",
+            "is_tc": false
           }
         }
       },
@@ -3119,6 +3219,11 @@
           },
           "18": {
             "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "19": {
+            "points": 0,
             "player_name": "Haaland",
             "is_tc": false
           }
@@ -3219,6 +3324,11 @@
             "points": 4,
             "player_name": "Haaland",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Haaland",
+            "is_tc": false
           }
         }
       },
@@ -3316,6 +3426,11 @@
           "18": {
             "points": 4,
             "player_name": "Haaland",
+            "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Wirtz",
             "is_tc": false
           }
         }
@@ -3415,6 +3530,11 @@
             "points": 16,
             "player_name": "B.Fernandes",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Havertz",
+            "is_tc": false
           }
         }
       },
@@ -3511,6 +3631,11 @@
           },
           "18": {
             "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "19": {
+            "points": 0,
             "player_name": "Haaland",
             "is_tc": false
           }
@@ -3611,6 +3736,11 @@
             "points": 4,
             "player_name": "Haaland",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Wirtz",
+            "is_tc": false
           }
         }
       },
@@ -3709,6 +3839,11 @@
             "points": 16,
             "player_name": "B.Fernandes",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Haaland",
+            "is_tc": false
           }
         }
       },
@@ -3805,6 +3940,11 @@
           },
           "18": {
             "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "19": {
+            "points": 0,
             "player_name": "Haaland",
             "is_tc": false
           }
@@ -3905,6 +4045,11 @@
             "points": 24,
             "player_name": "B.Fernandes",
             "is_tc": true
+          },
+          "19": {
+            "points": 0,
+            "player_name": "B.Fernandes",
+            "is_tc": false
           }
         }
       },
@@ -4001,6 +4146,11 @@
           },
           "18": {
             "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "19": {
+            "points": 0,
             "player_name": "Haaland",
             "is_tc": false
           }
@@ -4101,6 +4251,11 @@
             "points": 32,
             "player_name": "Rogers",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Wirtz",
+            "is_tc": false
           }
         }
       },
@@ -4199,6 +4354,11 @@
             "points": 16,
             "player_name": "B.Fernandes",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Wirtz",
+            "is_tc": false
           }
         }
       },
@@ -4295,6 +4455,11 @@
           },
           "18": {
             "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "19": {
+            "points": 0,
             "player_name": "Haaland",
             "is_tc": false
           }
@@ -4395,6 +4560,11 @@
             "points": 4,
             "player_name": "Haaland",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Haaland",
+            "is_tc": false
           }
         }
       },
@@ -4492,6 +4662,11 @@
           "18": {
             "points": 4,
             "player_name": "Haaland",
+            "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Wirtz",
             "is_tc": false
           }
         }
@@ -4591,6 +4766,11 @@
             "points": 4,
             "player_name": "Haaland",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Wirtz",
+            "is_tc": false
           }
         }
       },
@@ -4688,6 +4868,11 @@
           "18": {
             "points": 4,
             "player_name": "Haaland",
+            "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Wirtz",
             "is_tc": false
           }
         }
@@ -4787,6 +4972,11 @@
             "points": 16,
             "player_name": "B.Fernandes",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "\u00d8degaard",
+            "is_tc": false
           }
         }
       },
@@ -4883,6 +5073,11 @@
           },
           "18": {
             "points": 4,
+            "player_name": "Haaland",
+            "is_tc": false
+          },
+          "19": {
+            "points": 0,
             "player_name": "Haaland",
             "is_tc": false
           }
@@ -4983,6 +5178,11 @@
             "points": 8,
             "player_name": "\u00d8degaard",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "\u00d8degaard",
+            "is_tc": false
           }
         }
       },
@@ -5081,6 +5281,11 @@
             "points": 4,
             "player_name": "Haaland",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Haaland",
+            "is_tc": true
           }
         }
       },
@@ -5178,6 +5383,11 @@
           "18": {
             "points": 30,
             "player_name": "Thiago",
+            "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Gabriel",
             "is_tc": false
           }
         }
@@ -5277,6 +5487,11 @@
             "points": 4,
             "player_name": "Evanilson",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Wirtz",
+            "is_tc": false
           }
         }
       },
@@ -5374,6 +5589,11 @@
           "18": {
             "points": 4,
             "player_name": "Haaland",
+            "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Wirtz",
             "is_tc": false
           }
         }
@@ -5473,10 +5693,15 @@
             "points": 4,
             "player_name": "Isak",
             "is_tc": false
+          },
+          "19": {
+            "points": 0,
+            "player_name": "Wirtz",
+            "is_tc": true
           }
         }
       }
     ],
-    "through_gw": 18
+    "through_gw": 19
   }
 }
