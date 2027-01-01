@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2027-01-01T21:20:20.517147+00:00",
+  "generated_at": "2027-01-01T21:25:33.791169+00:00",
   "next_deadline": "2027-01-05T18:00:00Z",
   "current_gw": 19,
   "current_gw_finalized": false,
@@ -263,14 +263,24 @@
     },
     {
       "gw": 19,
-      "points": 15,
-      "shared": false,
+      "points": 25,
+      "shared": true,
       "provisional": true,
       "winners": [
         {
-          "entry_id": 2798038,
-          "team_name": "CookedRice",
-          "manager": "Abhishek Jaiswal"
+          "entry_id": 254926,
+          "team_name": "Vrum Vrummmmmm",
+          "manager": "Mahesh Acharya"
+        },
+        {
+          "entry_id": 1966921,
+          "team_name": "FalamBottleKagaj",
+          "manager": "Rijan Bajagain"
+        },
+        {
+          "entry_id": 2435657,
+          "team_name": "HawaHawai",
+          "manager": "Rajendra Shrestha"
         }
       ]
     }
@@ -382,17 +392,27 @@
     {
       "month": "January",
       "label": "January",
-      "points": 15,
-      "shared": false,
+      "points": 25,
+      "shared": true,
       "provisional": true,
       "gameweeks": [
         19
       ],
       "winners": [
         {
-          "entry_id": 2798038,
-          "team_name": "CookedRice",
-          "manager": "Abhishek Jaiswal"
+          "entry_id": 254926,
+          "team_name": "Vrum Vrummmmmm",
+          "manager": "Mahesh Acharya"
+        },
+        {
+          "entry_id": 1966921,
+          "team_name": "FalamBottleKagaj",
+          "manager": "Rijan Bajagain"
+        },
+        {
+          "entry_id": 2435657,
+          "team_name": "HawaHawai",
+          "manager": "Rajendra Shrestha"
         }
       ]
     }
@@ -417,11 +437,11 @@
     "provisional": false,
     "winners": [],
     "best": {
-      "entry_id": 2798038,
-      "team_name": "CookedRice",
-      "manager": "Abhishek Jaiswal",
+      "entry_id": 254926,
+      "team_name": "Vrum Vrummmmmm",
+      "manager": "Mahesh Acharya",
       "gw": 19,
-      "points": 15
+      "points": 25
     },
     "starts": "2027-01"
   }
