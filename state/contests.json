@@ -1,7 +1,7 @@
 {
   "league": "classic",
   "league_id": 423590,
-  "generated_at": "2027-01-01T21:40:18.728681+00:00",
+  "generated_at": "2027-01-01T21:45:21.477161+00:00",
   "next_deadline": "2027-01-05T18:00:00Z",
   "current_gw": 19,
   "current_gw_finalized": false,
@@ -263,24 +263,14 @@
     },
     {
       "gw": 19,
-      "points": 25,
-      "shared": true,
+      "points": 16,
+      "shared": false,
       "provisional": true,
       "winners": [
         {
-          "entry_id": 254926,
-          "team_name": "Vrum Vrummmmmm",
-          "manager": "Mahesh Acharya"
-        },
-        {
-          "entry_id": 1966921,
-          "team_name": "FalamBottleKagaj",
-          "manager": "Rijan Bajagain"
-        },
-        {
-          "entry_id": 2435657,
-          "team_name": "HawaHawai",
-          "manager": "Rajendra Shrestha"
+          "entry_id": 2798038,
+          "team_name": "CookedRice",
+          "manager": "Abhishek Jaiswal"
         }
       ]
     }
@@ -392,7 +382,7 @@
     {
       "month": "January",
       "label": "January",
-      "points": 25,
+      "points": 16,
       "shared": true,
       "provisional": true,
       "gameweeks": [
@@ -408,6 +398,11 @@
           "entry_id": 1966921,
           "team_name": "FalamBottleKagaj",
           "manager": "Rijan Bajagain"
+        },
+        {
+          "entry_id": 2798038,
+          "team_name": "CookedRice",
+          "manager": "Abhishek Jaiswal"
         },
         {
           "entry_id": 2435657,
@@ -441,7 +436,7 @@
       "team_name": "Vrum Vrummmmmm",
       "manager": "Mahesh Acharya",
       "gw": 19,
-      "points": 25
+      "points": 16
     },
     "starts": "2027-01"
   }
