@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:25:19.887710+00:00",
+  "generated_at": "2027-01-01T20:30:35.953788+00:00",
   "form": {
     "gws": [
       14,
@@ -546,29 +546,6 @@
       ]
     },
     {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 14
-        },
-        {
-          "name": "3xc",
-          "gw": 16
-        },
-        {
-          "name": "freehit",
-          "gw": 18
-        },
-        {
-          "name": "bboost",
-          "gw": 19
-        }
-      ]
-    },
-    {
       "entry_id": 500535,
       "team_name": "Jhol Momo",
       "manager": "Akash Shrestha",
@@ -588,6 +565,29 @@
         {
           "name": "freehit",
           "gw": 18
+        }
+      ]
+    },
+    {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 14
+        },
+        {
+          "name": "3xc",
+          "gw": 16
+        },
+        {
+          "name": "freehit",
+          "gw": 18
+        },
+        {
+          "name": "bboost",
+          "gw": 19
         }
       ]
     },
@@ -638,25 +638,6 @@
       ]
     },
     {
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "chips": [
-        {
-          "name": "wildcard",
-          "gw": 2
-        },
-        {
-          "name": "3xc",
-          "gw": 4
-        },
-        {
-          "name": "bboost",
-          "gw": 19
-        }
-      ]
-    },
-    {
       "entry_id": 1664566,
       "team_name": "Yo pali yestai bhayo",
       "manager": "Karna Karki",
@@ -676,6 +657,25 @@
         {
           "name": "bboost",
           "gw": 17
+        }
+      ]
+    },
+    {
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "chips": [
+        {
+          "name": "wildcard",
+          "gw": 2
+        },
+        {
+          "name": "3xc",
+          "gw": 4
+        },
+        {
+          "name": "bboost",
+          "gw": 19
         }
       ]
     },
@@ -833,6 +833,29 @@
       ]
     },
     {
+      "entry_id": 165293,
+      "team_name": "Power",
+      "manager": "Arjun Prasai",
+      "chips": [
+        {
+          "name": "freehit",
+          "gw": 4
+        },
+        {
+          "name": "wildcard",
+          "gw": 7
+        },
+        {
+          "name": "bboost",
+          "gw": 13
+        },
+        {
+          "name": "3xc",
+          "gw": 16
+        }
+      ]
+    },
+    {
       "entry_id": 2798038,
       "team_name": "CookedRice",
       "manager": "Abhishek Jaiswal",
@@ -863,29 +886,6 @@
         {
           "name": "bboost",
           "gw": 17
-        }
-      ]
-    },
-    {
-      "entry_id": 165293,
-      "team_name": "Power",
-      "manager": "Arjun Prasai",
-      "chips": [
-        {
-          "name": "freehit",
-          "gw": 4
-        },
-        {
-          "name": "wildcard",
-          "gw": 7
-        },
-        {
-          "name": "bboost",
-          "gw": 13
-        },
-        {
-          "name": "3xc",
-          "gw": 16
         }
       ]
     },
@@ -1262,30 +1262,6 @@
       ]
     },
     {
-      "entry_id": 3769764,
-      "team_name": "XabiBaby",
-      "manager": "Rikesh Puri",
-      "starters": [
-        "Verbruggen",
-        "De Cuyper",
-        "Hill",
-        "Gabriel",
-        "Wirtz",
-        "Gro\u00df",
-        "Gibbs-White",
-        "O.Dango",
-        "Haaland",
-        "Barry",
-        "Calvert-Lewin"
-      ],
-      "bench": [
-        "Trafford",
-        "Hall",
-        "Rudoni",
-        "Thomas"
-      ]
-    },
-    {
       "entry_id": 500535,
       "team_name": "Jhol Momo",
       "manager": "Akash Shrestha",
@@ -1306,6 +1282,30 @@
         "Verbruggen",
         "Rudoni",
         "De Cuyper",
+        "Thomas"
+      ]
+    },
+    {
+      "entry_id": 3769764,
+      "team_name": "XabiBaby",
+      "manager": "Rikesh Puri",
+      "starters": [
+        "Verbruggen",
+        "De Cuyper",
+        "Hill",
+        "Gabriel",
+        "Wirtz",
+        "Gro\u00df",
+        "Gibbs-White",
+        "O.Dango",
+        "Haaland",
+        "Barry",
+        "Calvert-Lewin"
+      ],
+      "bench": [
+        "Trafford",
+        "Hall",
+        "Rudoni",
         "Thomas"
       ]
     },
@@ -1358,30 +1358,6 @@
       ]
     },
     {
-      "entry_id": 2253554,
-      "team_name": "Soraaa",
-      "manager": "Subigya Shah",
-      "starters": [
-        "Verbruggen",
-        "Jacquet",
-        "Kayode",
-        "De Cuyper",
-        "Rogers",
-        "Gro\u00df",
-        "Wirtz",
-        "B.Fernandes",
-        "Haaland",
-        "Calvert-Lewin",
-        "Thiago"
-      ],
-      "bench": [
-        "Kelleher",
-        "Belloumi",
-        "Justin",
-        "Ajayi"
-      ]
-    },
-    {
       "entry_id": 1664566,
       "team_name": "Yo pali yestai bhayo",
       "manager": "Karna Karki",
@@ -1403,6 +1379,30 @@
         "Rogers",
         "Hall",
         "Hill"
+      ]
+    },
+    {
+      "entry_id": 2253554,
+      "team_name": "Soraaa",
+      "manager": "Subigya Shah",
+      "starters": [
+        "Verbruggen",
+        "Jacquet",
+        "Kayode",
+        "De Cuyper",
+        "Rogers",
+        "Gro\u00df",
+        "Wirtz",
+        "B.Fernandes",
+        "Haaland",
+        "Calvert-Lewin",
+        "Thiago"
+      ],
+      "bench": [
+        "Kelleher",
+        "Belloumi",
+        "Justin",
+        "Ajayi"
       ]
     },
     {
@@ -1574,6 +1574,30 @@
       ]
     },
     {
+      "entry_id": 165293,
+      "team_name": "Power",
+      "manager": "Arjun Prasai",
+      "starters": [
+        "Verbruggen",
+        "Jacquet",
+        "De Cuyper",
+        "Ajer",
+        "Rogers",
+        "Gro\u00df",
+        "Szoboszlai",
+        "Gibbs-White",
+        "Haaland",
+        "Havertz",
+        "Isak"
+      ],
+      "bench": [
+        "Kinsky",
+        "Rudoni",
+        "Coyle",
+        "Thomas"
+      ]
+    },
+    {
       "entry_id": 2798038,
       "team_name": "CookedRice",
       "manager": "Abhishek Jaiswal",
@@ -1619,30 +1643,6 @@
         "Tavernier",
         "Konsa",
         "Belloumi"
-      ]
-    },
-    {
-      "entry_id": 165293,
-      "team_name": "Power",
-      "manager": "Arjun Prasai",
-      "starters": [
-        "Verbruggen",
-        "Jacquet",
-        "De Cuyper",
-        "Ajer",
-        "Rogers",
-        "Gro\u00df",
-        "Szoboszlai",
-        "Gibbs-White",
-        "Haaland",
-        "Havertz",
-        "Isak"
-      ],
-      "bench": [
-        "Kinsky",
-        "Rudoni",
-        "Coyle",
-        "Thomas"
       ]
     },
     {
@@ -1929,21 +1929,21 @@
         "contribution": 0
       },
       {
-        "entry_id": 3769764,
-        "team_name": "XabiBaby",
-        "manager": "Rikesh Puri",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
         "entry_id": 500535,
         "team_name": "Jhol Momo",
         "manager": "Akash Shrestha",
         "element_id": 366,
         "player_name": "Wirtz",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
+        "entry_id": 3769764,
+        "team_name": "XabiBaby",
+        "manager": "Rikesh Puri",
+        "element_id": 411,
+        "player_name": "Haaland",
         "points": 0,
         "multiplier": 2,
         "contribution": 0
@@ -1969,9 +1969,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 2253554,
-        "team_name": "Soraaa",
-        "manager": "Subigya Shah",
+        "entry_id": 1664566,
+        "team_name": "Yo pali yestai bhayo",
+        "manager": "Karna Karki",
         "element_id": 366,
         "player_name": "Wirtz",
         "points": 0,
@@ -1979,9 +1979,9 @@
         "contribution": 0
       },
       {
-        "entry_id": 1664566,
-        "team_name": "Yo pali yestai bhayo",
-        "manager": "Karna Karki",
+        "entry_id": 2253554,
+        "team_name": "Soraaa",
+        "manager": "Subigya Shah",
         "element_id": 366,
         "player_name": "Wirtz",
         "points": 0,
@@ -2059,6 +2059,16 @@
         "contribution": 0
       },
       {
+        "entry_id": 165293,
+        "team_name": "Power",
+        "manager": "Arjun Prasai",
+        "element_id": 411,
+        "player_name": "Haaland",
+        "points": 0,
+        "multiplier": 2,
+        "contribution": 0
+      },
+      {
         "entry_id": 2798038,
         "team_name": "CookedRice",
         "manager": "Abhishek Jaiswal",
@@ -2072,16 +2082,6 @@
         "entry_id": 2659214,
         "team_name": "Yoro Wizard Harry",
         "manager": "Aayush Jha",
-        "element_id": 411,
-        "player_name": "Haaland",
-        "points": 0,
-        "multiplier": 2,
-        "contribution": 0
-      },
-      {
-        "entry_id": 165293,
-        "team_name": "Power",
-        "manager": "Arjun Prasai",
         "element_id": 411,
         "player_name": "Haaland",
         "points": 0,
